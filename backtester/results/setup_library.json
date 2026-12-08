@@ -1,0 +1,5783 @@
+{
+  "meta": {
+    "date_range": "2024-07-21 to 2026-02-21",
+    "total_setups": 317,
+    "setup_types_found": 7
+  },
+  "setup_counts": {
+    "BTC_DIVERGENCE_SOL_STRONG": 98,
+    "BTC_DIVERGENCE_SOL_WEAK": 128,
+    "ACCUMULATION": 15,
+    "DISTRIBUTION": 51,
+    "LONG_SQUEEZE_SETUP": 4,
+    "LIQUIDATION_CASCADE_SETUP": 5,
+    "SHORT_SQUEEZE_SETUP": 16
+  },
+  "analyses": {
+    "BTC_DIVERGENCE_SOL_STRONG": {
+      "count": 98,
+      "avg_strength": 0.622,
+      "outcome_5d": {
+        "mean": -0.03,
+        "median": 1.2,
+        "std": 7.47,
+        "positive_pct": 54.1,
+        "negative_pct": 45.9
+      },
+      "avg_abs_move_5d": 6.04,
+      "outcome_1d_mean": -0.18,
+      "outcome_7d_mean": -0.73,
+      "outcome_14d_mean": -0.46,
+      "strong_setups": {
+        "count": 62,
+        "outcome_5d_mean": 0.34
+      },
+      "sample_events": [
+        {
+          "date": "2025-01-18",
+          "strength": 1.0,
+          "desc": "SOL outperforming BTC by 28.5% over 7d (may revert)",
+          "5d": -3.34,
+          "14d": -18.68
+        },
+        {
+          "date": "2025-01-19",
+          "strength": 1.0,
+          "desc": "SOL outperforming BTC by 30.9% over 7d (may revert)",
+          "5d": 0.47,
+          "14d": -19.33
+        },
+        {
+          "date": "2025-01-20",
+          "strength": 1.0,
+          "desc": "SOL outperforming BTC by 23.1% over 7d (may revert)",
+          "5d": 6.04,
+          "14d": -10.44
+        },
+        {
+          "date": "2025-01-21",
+          "strength": 1.0,
+          "desc": "SOL outperforming BTC by 16.0% over 7d (may revert)",
+          "5d": -3.96,
+          "14d": -17.44
+        },
+        {
+          "date": "2025-01-22",
+          "strength": 1.0,
+          "desc": "SOL outperforming BTC by 18.2% over 7d (may revert)",
+          "5d": -8.71,
+          "14d": -23.78
+        }
+      ]
+    },
+    "BTC_DIVERGENCE_SOL_WEAK": {
+      "count": 128,
+      "avg_strength": 0.538,
+      "outcome_5d": {
+        "mean": 0.8,
+        "median": 0.13,
+        "std": 11.18,
+        "positive_pct": 50.0,
+        "negative_pct": 50.0
+      },
+      "avg_abs_move_5d": 8.68,
+      "outcome_1d_mean": -0.24,
+      "outcome_7d_mean": 1.3,
+      "outcome_14d_mean": 0.32,
+      "strong_setups": {
+        "count": 71,
+        "outcome_5d_mean": 0.98
+      },
+      "sample_events": [
+        {
+          "date": "2025-03-08",
+          "strength": 0.99,
+          "desc": "SOL underperforming BTC by 14.8% over 7d (may catch up)",
+          "5d": -9.95,
+          "14d": -6.18
+        },
+        {
+          "date": "2025-09-25",
+          "strength": 0.898,
+          "desc": "SOL underperforming BTC by 13.5% over 7d (may catch up)",
+          "5d": 8.26,
+          "14d": 14.62
+        },
+        {
+          "date": "2025-02-19",
+          "strength": 0.872,
+          "desc": "SOL underperforming BTC by 13.1% over 7d (may catch up)",
+          "5d": -16.03,
+          "14d": -13.37
+        },
+        {
+          "date": "2025-02-20",
+          "strength": 0.839,
+          "desc": "SOL underperforming BTC by 12.6% over 7d (may catch up)",
+          "5d": -18.12,
+          "14d": -18.61
+        },
+        {
+          "date": "2025-02-06",
+          "strength": 0.832,
+          "desc": "SOL underperforming BTC by 12.5% over 7d (may catch up)",
+          "5d": 4.42,
+          "14d": -7.12
+        }
+      ]
+    },
+    "ACCUMULATION": {
+      "count": 15,
+      "avg_strength": 0.667,
+      "outcome_5d": {
+        "mean": -0.51,
+        "median": -0.2,
+        "std": 7.27,
+        "positive_pct": 46.7,
+        "negative_pct": 53.3
+      },
+      "avg_abs_move_5d": 5.47,
+      "outcome_1d_mean": -1.24,
+      "outcome_7d_mean": -0.43,
+      "outcome_14d_mean": 2.17,
+      "strong_setups": {
+        "count": 15,
+        "outcome_5d_mean": -0.51
+      },
+      "sample_events": [
+        {
+          "date": "2024-09-19",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price flat + OI declining (smart money positioning)",
+          "5d": 6.87,
+          "14d": -4.28
+        },
+        {
+          "date": "2024-12-05",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price flat + OI declining (smart money positioning)",
+          "5d": -9.49,
+          "14d": -18.0
+        },
+        {
+          "date": "2025-03-03",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price flat + OI declining (smart money positioning)",
+          "5d": -3.58,
+          "14d": -9.86
+        },
+        {
+          "date": "2025-04-04",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price flat + OI declining (smart money positioning)",
+          "5d": -3.02,
+          "14d": 9.21
+        },
+        {
+          "date": "2025-04-09",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price flat + OI declining (smart money positioning)",
+          "5d": 8.69,
+          "14d": 26.99
+        }
+      ]
+    },
+    "DISTRIBUTION": {
+      "count": 51,
+      "avg_strength": 0.667,
+      "outcome_5d": {
+        "mean": 0.99,
+        "median": 0.89,
+        "std": 9.22,
+        "positive_pct": 52.9,
+        "negative_pct": 47.1
+      },
+      "avg_abs_move_5d": 7.4,
+      "outcome_1d_mean": 0.01,
+      "outcome_7d_mean": 1.08,
+      "outcome_14d_mean": 0.2,
+      "strong_setups": {
+        "count": 51,
+        "outcome_5d_mean": 0.99
+      },
+      "sample_events": [
+        {
+          "date": "2024-09-19",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price near highs + OI declining (smart money exiting)",
+          "5d": 6.87,
+          "14d": -4.28
+        },
+        {
+          "date": "2024-09-20",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price near highs + OI declining (smart money exiting)",
+          "5d": 0.89,
+          "14d": -2.37
+        },
+        {
+          "date": "2024-09-26",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price near highs + OI declining (smart money exiting)",
+          "5d": -6.7,
+          "14d": -10.7
+        },
+        {
+          "date": "2024-10-23",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price near highs + OI declining (smart money exiting)",
+          "5d": 4.38,
+          "14d": 9.44
+        },
+        {
+          "date": "2024-10-24",
+          "strength": 0.6666666666666666,
+          "desc": "Volume elevated + price near highs + OI declining (smart money exiting)",
+          "5d": 1.3,
+          "14d": 10.94
+        }
+      ]
+    },
+    "LONG_SQUEEZE_SETUP": {
+      "count": 4,
+      "avg_strength": 0.5,
+      "outcome_5d": {
+        "mean": -7.35,
+        "median": -7.83,
+        "std": 19.21,
+        "positive_pct": 50.0,
+        "negative_pct": 50.0
+      },
+      "avg_abs_move_5d": 16.43,
+      "outcome_1d_mean": -0.32,
+      "outcome_7d_mean": -7.51,
+      "outcome_14d_mean": -7.62,
+      "sample_events": [
+        {
+          "date": "2024-11-12",
+          "strength": 0.5,
+          "desc": "Positive funding (4.3bps) + longs crowded near highs",
+          "5d": 12.12,
+          "14d": 8.85
+        },
+        {
+          "date": "2026-01-30",
+          "strength": 0.5,
+          "desc": "Positive funding (-1.1bps) + longs crowded near highs",
+          "5d": -21.72,
+          "14d": -28.23
+        },
+        {
+          "date": "2026-01-31",
+          "strength": 0.5,
+          "desc": "Positive funding (-1.2bps) + longs crowded near highs",
+          "5d": -25.85,
+          "14d": -16.54
+        },
+        {
+          "date": "2026-02-05",
+          "strength": 0.5,
+          "desc": "Positive funding (-0.1bps) + longs crowded near highs",
+          "5d": 6.05,
+          "14d": 5.45
+        }
+      ]
+    },
+    "LIQUIDATION_CASCADE_SETUP": {
+      "count": 5,
+      "avg_strength": 0.5,
+      "outcome_5d": {
+        "mean": -14.88,
+        "median": -16.55,
+        "std": 9.49,
+        "positive_pct": 0.0,
+        "negative_pct": 100.0
+      },
+      "avg_abs_move_5d": 14.88,
+      "outcome_1d_mean": -3.66,
+      "outcome_7d_mean": -15.55,
+      "outcome_14d_mean": -23.09,
+      "sample_events": [
+        {
+          "date": "2024-12-04",
+          "strength": 0.5,
+          "desc": "OI building + positive funding extreme + vol compressed",
+          "5d": -5.52,
+          "14d": -10.04
+        },
+        {
+          "date": "2024-12-07",
+          "strength": 0.5,
+          "desc": "OI building + positive funding extreme + vol compressed",
+          "5d": -4.75,
+          "14d": -23.94
+        },
+        {
+          "date": "2026-01-28",
+          "strength": 0.5,
+          "desc": "OI building + positive funding extreme + vol compressed",
+          "5d": -16.55,
+          "14d": -36.69
+        },
+        {
+          "date": "2026-01-30",
+          "strength": 0.5,
+          "desc": "OI building + negative funding extreme + vol compressed",
+          "5d": -21.72,
+          "14d": -28.23
+        },
+        {
+          "date": "2026-01-31",
+          "strength": 0.5,
+          "desc": "OI building + negative funding extreme + vol compressed",
+          "5d": -25.85,
+          "14d": -16.54
+        }
+      ]
+    },
+    "SHORT_SQUEEZE_SETUP": {
+      "count": 16,
+      "avg_strength": 0.5,
+      "outcome_5d": {
+        "mean": -4.79,
+        "median": -4.04,
+        "std": 10.95,
+        "positive_pct": 31.2,
+        "negative_pct": 68.8
+      },
+      "avg_abs_move_5d": 9.15,
+      "outcome_1d_mean": -1.11,
+      "outcome_7d_mean": -6.1,
+      "outcome_14d_mean": -8.28,
+      "sample_events": [
+        {
+          "date": "2025-01-20",
+          "strength": 0.5,
+          "desc": "Negative funding (-2.3bps) + OI building + shorts crowded",
+          "5d": 6.04,
+          "14d": -10.44
+        },
+        {
+          "date": "2025-02-09",
+          "strength": 0.5,
+          "desc": "Negative funding (-1.2bps) + OI building + shorts crowded",
+          "5d": -0.53,
+          "14d": -16.24
+        },
+        {
+          "date": "2025-02-11",
+          "strength": 0.5,
+          "desc": "Negative funding (-1.9bps) + OI building + shorts crowded",
+          "5d": -4.86,
+          "14d": -27.17
+        },
+        {
+          "date": "2025-04-20",
+          "strength": 0.5,
+          "desc": "Negative funding (-1.3bps) + OI building + shorts crowded",
+          "5d": 9.47,
+          "14d": 4.45
+        },
+        {
+          "date": "2025-04-21",
+          "strength": 0.5,
+          "desc": "Negative funding (-1.5bps) + OI building + shorts crowded",
+          "5d": 9.31,
+          "14d": 7.4
+        }
+      ]
+    }
+  },
+  "rankings": [
+    {
+      "setup_type": "LIQUIDATION_CASCADE_SETUP",
+      "count": 5,
+      "directional_snr": 1.568,
+      "volatility_value": 14.88,
+      "directional_skew": 50.0,
+      "mean_5d": -14.88,
+      "use_case": "direction"
+    },
+    {
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "count": 16,
+      "directional_snr": 0.437,
+      "volatility_value": 9.15,
+      "directional_skew": 18.8,
+      "mean_5d": -4.79,
+      "use_case": "direction"
+    },
+    {
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "count": 128,
+      "directional_snr": 0.072,
+      "volatility_value": 8.68,
+      "directional_skew": 0.0,
+      "mean_5d": 0.8,
+      "use_case": "volatility"
+    },
+    {
+      "setup_type": "DISTRIBUTION",
+      "count": 51,
+      "directional_snr": 0.107,
+      "volatility_value": 7.4,
+      "directional_skew": 2.9,
+      "mean_5d": 0.99,
+      "use_case": "volatility"
+    },
+    {
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "count": 98,
+      "directional_snr": 0.004,
+      "volatility_value": 6.04,
+      "directional_skew": 4.1,
+      "mean_5d": -0.03,
+      "use_case": "volatility"
+    },
+    {
+      "setup_type": "ACCUMULATION",
+      "count": 15,
+      "directional_snr": 0.07,
+      "volatility_value": 5.47,
+      "directional_skew": 3.3,
+      "mean_5d": -0.51,
+      "use_case": "volatility"
+    }
+  ],
+  "all_setups": [
+    {
+      "date": "2024-07-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.692,
+      "description": "SOL outperforming BTC by 10.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 15.64,
+        "btc_7d_change_pct": 5.27,
+        "divergence_pct": 10.38
+      },
+      "outcome_1d": -2.99,
+      "outcome_3d": -3.51,
+      "outcome_5d": -0.77,
+      "outcome_7d": 0.22,
+      "outcome_14d": -25.07,
+      "outcome_abs_5d": 0.77
+    },
+    {
+      "date": "2024-07-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.507,
+      "description": "SOL outperforming BTC by 7.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.41,
+        "btc_7d_change_pct": 3.81,
+        "divergence_pct": 7.6
+      },
+      "outcome_1d": -3.38,
+      "outcome_3d": -3.99,
+      "outcome_5d": 2.68,
+      "outcome_7d": 1.98,
+      "outcome_14d": -27.47,
+      "outcome_abs_5d": 2.68
+    },
+    {
+      "date": "2024-07-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.556,
+      "description": "SOL outperforming BTC by 8.3% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.21,
+        "btc_7d_change_pct": 2.88,
+        "divergence_pct": 8.33
+      },
+      "outcome_1d": 2.95,
+      "outcome_3d": 5.87,
+      "outcome_5d": 6.93,
+      "outcome_7d": 3.57,
+      "outcome_14d": -16.43,
+      "outcome_abs_5d": 6.93
+    },
+    {
+      "date": "2024-07-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.643,
+      "description": "SOL outperforming BTC by 9.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.83,
+        "btc_7d_change_pct": 2.18,
+        "divergence_pct": 9.65
+      },
+      "outcome_1d": -3.48,
+      "outcome_3d": 3.22,
+      "outcome_5d": 2.52,
+      "outcome_7d": -3.59,
+      "outcome_14d": -18.72,
+      "outcome_abs_5d": 2.52
+    },
+    {
+      "date": "2024-08-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.495,
+      "description": "SOL underperforming BTC by 7.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -16.97,
+        "btc_7d_change_pct": -9.55,
+        "divergence_pct": -7.43
+      },
+      "outcome_1d": -6.63,
+      "outcome_3d": -14.92,
+      "outcome_5d": -5.16,
+      "outcome_7d": 2.45,
+      "outcome_14d": -8.83,
+      "outcome_abs_5d": 5.16
+    },
+    {
+      "date": "2024-08-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.791,
+      "description": "SOL underperforming BTC by 11.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -22.96,
+        "btc_7d_change_pct": -11.1,
+        "divergence_pct": -11.86
+      },
+      "outcome_1d": -2.96,
+      "outcome_3d": 1.44,
+      "outcome_5d": 14.54,
+      "outcome_7d": 8.14,
+      "outcome_14d": -0.37,
+      "outcome_abs_5d": 14.54
+    },
+    {
+      "date": "2024-08-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.754,
+      "description": "SOL underperforming BTC by 11.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -24.26,
+        "btc_7d_change_pct": -12.95,
+        "divergence_pct": -11.31
+      },
+      "outcome_1d": -6.1,
+      "outcome_3d": 4.68,
+      "outcome_5d": 13.08,
+      "outcome_7d": 2.41,
+      "outcome_14d": 3.05,
+      "outcome_abs_5d": 13.08
+    },
+    {
+      "date": "2024-08-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.611,
+      "description": "SOL underperforming BTC by 9.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -27.52,
+        "btc_7d_change_pct": -18.36,
+        "divergence_pct": -9.16
+      },
+      "outcome_1d": 11.32,
+      "outcome_3d": 25.71,
+      "outcome_5d": 18.67,
+      "outcome_7d": 12.76,
+      "outcome_14d": 11.19,
+      "outcome_abs_5d": 18.67
+    },
+    {
+      "date": "2024-08-08",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.432,
+      "description": "SOL outperforming BTC by 6.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.95,
+        "btc_7d_change_pct": 0.47,
+        "divergence_pct": 6.48
+      },
+      "outcome_1d": -4.2,
+      "outcome_3d": -13.24,
+      "outcome_5d": -10.09,
+      "outcome_7d": -12.63,
+      "outcome_14d": -12.21,
+      "outcome_abs_5d": 10.09
+    },
+    {
+      "date": "2024-08-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.628,
+      "description": "SOL outperforming BTC by 9.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 9.73,
+        "btc_7d_change_pct": 0.31,
+        "divergence_pct": 9.42
+      },
+      "outcome_1d": -1.45,
+      "outcome_3d": -6.37,
+      "outcome_5d": -8.02,
+      "outcome_7d": -11.02,
+      "outcome_14d": -1.89,
+      "outcome_abs_5d": 8.02
+    },
+    {
+      "date": "2024-08-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.441,
+      "description": "SOL outperforming BTC by 6.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.44,
+        "btc_7d_change_pct": 4.82,
+        "divergence_pct": 6.61
+      },
+      "outcome_1d": -8.1,
+      "outcome_3d": -4.76,
+      "outcome_5d": -7.45,
+      "outcome_7d": -7.86,
+      "outcome_14d": 4.33,
+      "outcome_abs_5d": 7.45
+    },
+    {
+      "date": "2024-08-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.57,
+      "description": "SOL underperforming BTC by 8.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 1.38,
+        "btc_7d_change_pct": 9.94,
+        "divergence_pct": -8.56
+      },
+      "outcome_1d": -1.99,
+      "outcome_3d": -5.19,
+      "outcome_5d": -2.9,
+      "outcome_7d": -3.01,
+      "outcome_14d": 0.1,
+      "outcome_abs_5d": 2.9
+    },
+    {
+      "date": "2024-08-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.467,
+      "description": "SOL underperforming BTC by 7.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.88,
+        "btc_7d_change_pct": -4.88,
+        "divergence_pct": -7.0
+      },
+      "outcome_1d": -0.85,
+      "outcome_3d": -1.29,
+      "outcome_5d": 0.38,
+      "outcome_7d": -0.69,
+      "outcome_14d": 0.1,
+      "outcome_abs_5d": 0.38
+    },
+    {
+      "date": "2024-08-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.423,
+      "description": "SOL underperforming BTC by 6.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.7,
+        "btc_7d_change_pct": -3.36,
+        "divergence_pct": -6.35
+      },
+      "outcome_1d": 2.04,
+      "outcome_3d": 3.77,
+      "outcome_5d": 2.66,
+      "outcome_7d": 10.25,
+      "outcome_14d": -0.79,
+      "outcome_abs_5d": 2.66
+    },
+    {
+      "date": "2024-08-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.408,
+      "description": "SOL underperforming BTC by 6.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 0.16,
+        "btc_7d_change_pct": 6.29,
+        "divergence_pct": -6.12
+      },
+      "outcome_1d": 0.32,
+      "outcome_3d": 12.55,
+      "outcome_5d": 10.05,
+      "outcome_7d": 0.79,
+      "outcome_14d": -6.44,
+      "outcome_abs_5d": 10.05
+    },
+    {
+      "date": "2024-08-27",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.378,
+      "description": "SOL outperforming BTC by 5.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 2.84,
+        "btc_7d_change_pct": -2.83,
+        "divergence_pct": 5.66
+      },
+      "outcome_1d": -1.99,
+      "outcome_3d": -6.03,
+      "outcome_5d": -12.48,
+      "outcome_7d": -13.16,
+      "outcome_14d": -7.64,
+      "outcome_abs_5d": 12.48
+    },
+    {
+      "date": "2024-08-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.418,
+      "description": "SOL underperforming BTC by 6.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.14,
+        "btc_7d_change_pct": -7.87,
+        "divergence_pct": -6.27
+      },
+      "outcome_1d": -1.93,
+      "outcome_3d": -2.2,
+      "outcome_5d": -3.18,
+      "outcome_7d": -9.41,
+      "outcome_14d": 0.83,
+      "outcome_abs_5d": 3.18
+    },
+    {
+      "date": "2024-08-31",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.444,
+      "description": "SOL underperforming BTC by 6.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.88,
+        "btc_7d_change_pct": -8.21,
+        "divergence_pct": -6.67
+      },
+      "outcome_1d": -5.03,
+      "outcome_3d": -5.78,
+      "outcome_5d": -4.4,
+      "outcome_7d": -5.65,
+      "outcome_14d": 1.35,
+      "outcome_abs_5d": 4.4
+    },
+    {
+      "date": "2024-09-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.627,
+      "description": "SOL underperforming BTC by 9.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -18.21,
+        "btc_7d_change_pct": -8.81,
+        "divergence_pct": -9.4
+      },
+      "outcome_1d": 5.0,
+      "outcome_3d": 3.95,
+      "outcome_5d": -2.73,
+      "outcome_7d": 1.22,
+      "outcome_14d": 2.25,
+      "outcome_abs_5d": 2.73
+    },
+    {
+      "date": "2024-09-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.507,
+      "description": "SOL underperforming BTC by 7.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.1,
+        "btc_7d_change_pct": -0.49,
+        "divergence_pct": -7.6
+      },
+      "outcome_1d": -5.51,
+      "outcome_3d": -4.13,
+      "outcome_5d": -5.38,
+      "outcome_7d": 0.09,
+      "outcome_14d": -2.6,
+      "outcome_abs_5d": 5.38
+    },
+    {
+      "date": "2024-09-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.584,
+      "description": "SOL underperforming BTC by 8.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.4,
+        "btc_7d_change_pct": -2.64,
+        "divergence_pct": -8.76
+      },
+      "outcome_1d": 4.78,
+      "outcome_3d": -1.96,
+      "outcome_5d": 2.02,
+      "outcome_7d": 6.36,
+      "outcome_14d": 3.17,
+      "outcome_abs_5d": 2.02
+    },
+    {
+      "date": "2024-09-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.445,
+      "description": "SOL outperforming BTC by 6.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 5.93,
+        "btc_7d_change_pct": -0.74,
+        "divergence_pct": 6.67
+      },
+      "outcome_1d": 0.41,
+      "outcome_3d": 0.73,
+      "outcome_5d": 1.55,
+      "outcome_7d": -2.69,
+      "outcome_14d": 7.17,
+      "outcome_abs_5d": 1.55
+    },
+    {
+      "date": "2024-09-15",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.424,
+      "description": "SOL underperforming BTC by 6.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -2.71,
+        "btc_7d_change_pct": 3.65,
+        "divergence_pct": -6.36
+      },
+      "outcome_1d": 0.02,
+      "outcome_3d": 2.22,
+      "outcome_5d": 11.6,
+      "outcome_7d": 10.09,
+      "outcome_14d": 20.62,
+      "outcome_abs_5d": 11.6
+    },
+    {
+      "date": "2024-09-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.389,
+      "description": "SOL underperforming BTC by 5.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -0.66,
+        "btc_7d_change_pct": 5.17,
+        "divergence_pct": -5.83
+      },
+      "outcome_1d": 2.11,
+      "outcome_3d": 11.48,
+      "outcome_5d": 9.97,
+      "outcome_7d": 16.08,
+      "outcome_14d": 10.33,
+      "outcome_abs_5d": 9.97
+    },
+    {
+      "date": "2024-09-18",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.502,
+      "description": "SOL underperforming BTC by 7.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -1.27,
+        "btc_7d_change_pct": 6.25,
+        "divergence_pct": -7.52
+      },
+      "outcome_1d": 6.37,
+      "outcome_3d": 11.26,
+      "outcome_5d": 7.76,
+      "outcome_7d": 10.15,
+      "outcome_14d": 4.34,
+      "outcome_abs_5d": 7.76
+    },
+    {
+      "date": "2024-09-19",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.318,
+        "price_change_7d_pct": 2.7
+      },
+      "outcome_1d": 2.63,
+      "outcome_3d": 1.25,
+      "outcome_5d": 6.87,
+      "outcome_7d": 8.87,
+      "outcome_14d": -4.28,
+      "outcome_abs_5d": 6.87
+    },
+    {
+      "date": "2024-09-19",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.318,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 2.63,
+      "outcome_3d": 1.25,
+      "outcome_5d": 6.87,
+      "outcome_7d": 8.87,
+      "outcome_14d": -4.28,
+      "outcome_abs_5d": 6.87
+    },
+    {
+      "date": "2024-09-20",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.441,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 1.91,
+      "outcome_3d": -1.29,
+      "outcome_5d": 0.89,
+      "outcome_7d": 7.49,
+      "outcome_14d": -2.37,
+      "outcome_abs_5d": 0.89
+    },
+    {
+      "date": "2024-09-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.439,
+      "description": "SOL outperforming BTC by 6.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 13.73,
+        "btc_7d_change_pct": 7.14,
+        "divergence_pct": 6.58
+      },
+      "outcome_1d": -3.2,
+      "outcome_3d": 2.18,
+      "outcome_5d": 4.09,
+      "outcome_7d": 4.9,
+      "outcome_14d": -4.56,
+      "outcome_abs_5d": 4.09
+    },
+    {
+      "date": "2024-09-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.336,
+      "description": "SOL outperforming BTC by 5.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 10.04,
+        "btc_7d_change_pct": 5.01,
+        "divergence_pct": 5.03
+      },
+      "outcome_1d": 5.49,
+      "outcome_3d": 7.47,
+      "outcome_5d": 8.3,
+      "outcome_7d": 5.37,
+      "outcome_14d": -0.57,
+      "outcome_abs_5d": 8.3
+    },
+    {
+      "date": "2024-09-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.642,
+      "description": "SOL outperforming BTC by 9.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 13.68,
+        "btc_7d_change_pct": 4.05,
+        "divergence_pct": 9.63
+      },
+      "outcome_1d": -3.11,
+      "outcome_3d": 3.22,
+      "outcome_5d": 3.8,
+      "outcome_7d": -4.96,
+      "outcome_14d": -6.09,
+      "outcome_abs_5d": 3.8
+    },
+    {
+      "date": "2024-09-26",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.324,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 1.32,
+      "outcome_3d": 1.89,
+      "outcome_5d": -6.7,
+      "outcome_7d": -12.08,
+      "outcome_14d": -10.7,
+      "outcome_abs_5d": 6.7
+    },
+    {
+      "date": "2024-09-29",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.394,
+      "description": "SOL outperforming BTC by 5.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 9.5,
+        "btc_7d_change_pct": 3.58,
+        "divergence_pct": 5.91
+      },
+      "outcome_1d": -3.77,
+      "outcome_3d": -11.58,
+      "outcome_5d": -9.67,
+      "outcome_7d": -7.6,
+      "outcome_14d": -6.84,
+      "outcome_abs_5d": 9.67
+    },
+    {
+      "date": "2024-10-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.371,
+      "description": "SOL underperforming BTC by 5.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.23,
+        "btc_7d_change_pct": -7.67,
+        "divergence_pct": -5.56
+      },
+      "outcome_1d": 4.68,
+      "outcome_3d": 7.08,
+      "outcome_5d": 4.85,
+      "outcome_7d": 1.56,
+      "outcome_14d": 9.97,
+      "outcome_abs_5d": 4.85
+    },
+    {
+      "date": "2024-10-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.462,
+      "description": "SOL outperforming BTC by 6.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.37,
+        "btc_7d_change_pct": 0.44,
+        "divergence_pct": 6.93
+      },
+      "outcome_1d": 0.78,
+      "outcome_3d": 6.58,
+      "outcome_5d": 2.73,
+      "outcome_7d": 7.23,
+      "outcome_14d": -4.98,
+      "outcome_abs_5d": 2.73
+    },
+    {
+      "date": "2024-10-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.594,
+      "description": "SOL outperforming BTC by 8.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 8.57,
+        "btc_7d_change_pct": -0.33,
+        "divergence_pct": 8.9
+      },
+      "outcome_1d": 1.93,
+      "outcome_3d": -1.67,
+      "outcome_5d": 5.39,
+      "outcome_7d": 7.13,
+      "outcome_14d": -0.47,
+      "outcome_abs_5d": 5.39
+    },
+    {
+      "date": "2024-10-23",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.429,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 3.75,
+      "outcome_3d": 0.0,
+      "outcome_5d": 4.38,
+      "outcome_7d": 2.45,
+      "outcome_14d": 9.44,
+      "outcome_abs_5d": 4.38
+    },
+    {
+      "date": "2024-10-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.976,
+      "description": "SOL outperforming BTC by 14.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 13.45,
+        "btc_7d_change_pct": -1.18,
+        "divergence_pct": 14.64
+      },
+      "outcome_1d": 3.75,
+      "outcome_3d": 0.0,
+      "outcome_5d": 4.38,
+      "outcome_7d": 2.45,
+      "outcome_14d": 9.44,
+      "outcome_abs_5d": 4.38
+    },
+    {
+      "date": "2024-10-24",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.365,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -7.01,
+      "outcome_3d": -0.34,
+      "outcome_5d": 1.3,
+      "outcome_7d": -4.87,
+      "outcome_14d": 10.94,
+      "outcome_abs_5d": 1.3
+    },
+    {
+      "date": "2024-10-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.979,
+      "description": "SOL outperforming BTC by 14.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 14.3,
+        "btc_7d_change_pct": -0.38,
+        "divergence_pct": 14.68
+      },
+      "outcome_1d": -7.01,
+      "outcome_3d": -0.34,
+      "outcome_5d": 1.3,
+      "outcome_7d": -4.87,
+      "outcome_14d": 10.94,
+      "outcome_abs_5d": 1.3
+    },
+    {
+      "date": "2024-10-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.382,
+      "description": "SOL outperforming BTC by 5.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 3.11,
+        "btc_7d_change_pct": -2.62,
+        "divergence_pct": 5.73
+      },
+      "outcome_1d": 3.66,
+      "outcome_3d": 8.2,
+      "outcome_5d": 6.19,
+      "outcome_7d": 0.85,
+      "outcome_14d": 21.46,
+      "outcome_abs_5d": 6.19
+    },
+    {
+      "date": "2024-10-27",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.356,
+      "description": "SOL outperforming BTC by 5.3% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.22,
+        "btc_7d_change_pct": 0.87,
+        "divergence_pct": 5.35
+      },
+      "outcome_1d": 0.95,
+      "outcome_3d": -0.92,
+      "outcome_5d": -5.9,
+      "outcome_7d": -7.95,
+      "outcome_14d": 19.13,
+      "outcome_abs_5d": 5.9
+    },
+    {
+      "date": "2024-10-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.491,
+      "description": "SOL underperforming BTC by 7.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -1.25,
+        "btc_7d_change_pct": 6.12,
+        "divergence_pct": -7.37
+      },
+      "outcome_1d": -3.66,
+      "outcome_3d": -5.0,
+      "outcome_5d": -9.71,
+      "outcome_7d": 6.82,
+      "outcome_14d": 23.22,
+      "outcome_abs_5d": 9.71
+    },
+    {
+      "date": "2024-11-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.425,
+      "description": "SOL underperforming BTC by 6.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -2.71,
+        "btc_7d_change_pct": 3.67,
+        "divergence_pct": -6.38
+      },
+      "outcome_1d": 0.03,
+      "outcome_3d": -4.93,
+      "outcome_5d": 12.48,
+      "outcome_7d": 20.43,
+      "outcome_14d": 31.59,
+      "outcome_abs_5d": 12.48
+    },
+    {
+      "date": "2024-11-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.53,
+      "description": "SOL underperforming BTC by 7.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.88,
+        "btc_7d_change_pct": 2.07,
+        "divergence_pct": -7.95
+      },
+      "outcome_1d": -2.2,
+      "outcome_3d": 0.33,
+      "outcome_5d": 18.27,
+      "outcome_7d": 20.42,
+      "outcome_14d": 29.9,
+      "outcome_abs_5d": 18.27
+    },
+    {
+      "date": "2024-11-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.476,
+      "description": "SOL underperforming BTC by 7.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.82,
+        "btc_7d_change_pct": -1.69,
+        "divergence_pct": -7.13
+      },
+      "outcome_1d": -2.81,
+      "outcome_3d": 14.98,
+      "outcome_5d": 23.11,
+      "outcome_7d": 29.42,
+      "outcome_14d": 46.23,
+      "outcome_abs_5d": 23.11
+    },
+    {
+      "date": "2024-11-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.349,
+      "description": "SOL underperforming BTC by 5.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.99,
+        "btc_7d_change_pct": -6.75,
+        "divergence_pct": -5.24
+      },
+      "outcome_1d": 5.56,
+      "outcome_3d": 24.43,
+      "outcome_5d": 26.7,
+      "outcome_7d": 40.89,
+      "outcome_14d": 51.99,
+      "outcome_abs_5d": 26.7
+    },
+    {
+      "date": "2024-11-06",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.513,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 5.17,
+      "outcome_3d": 7.09,
+      "outcome_5d": 19.08,
+      "outcome_7d": 15.35,
+      "outcome_14d": 26.16,
+      "outcome_abs_5d": 19.08
+    },
+    {
+      "date": "2024-11-07",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.688,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 1.8,
+      "outcome_3d": 7.02,
+      "outcome_5d": 7.85,
+      "outcome_7d": 6.67,
+      "outcome_14d": 30.69,
+      "outcome_abs_5d": 7.85
+    },
+    {
+      "date": "2024-11-07",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.601,
+      "description": "SOL outperforming BTC by 9.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 18.3,
+        "btc_7d_change_pct": 9.28,
+        "divergence_pct": 9.02
+      },
+      "outcome_1d": 1.8,
+      "outcome_3d": 7.02,
+      "outcome_5d": 7.85,
+      "outcome_7d": 6.67,
+      "outcome_14d": 30.69,
+      "outcome_abs_5d": 7.85
+    },
+    {
+      "date": "2024-11-08",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.764,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 0.02,
+      "outcome_3d": 11.22,
+      "outcome_5d": 7.74,
+      "outcome_7d": 9.27,
+      "outcome_14d": 28.62,
+      "outcome_abs_5d": 7.74
+    },
+    {
+      "date": "2024-11-08",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.667,
+      "description": "SOL outperforming BTC by 10.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 20.4,
+        "btc_7d_change_pct": 10.39,
+        "divergence_pct": 10.0
+      },
+      "outcome_1d": 0.02,
+      "outcome_3d": 11.22,
+      "outcome_5d": 7.74,
+      "outcome_7d": 9.27,
+      "outcome_14d": 28.62,
+      "outcome_abs_5d": 7.74
+    },
+    {
+      "date": "2024-11-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.769,
+      "description": "SOL outperforming BTC by 11.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 23.13,
+        "btc_7d_change_pct": 11.59,
+        "divergence_pct": 11.54
+      },
+      "outcome_1d": 5.1,
+      "outcome_3d": 5.92,
+      "outcome_5d": 4.76,
+      "outcome_7d": 7.87,
+      "outcome_14d": 27.56,
+      "outcome_abs_5d": 4.76
+    },
+    {
+      "date": "2024-11-10",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.356,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 5.8,
+      "outcome_3d": 2.48,
+      "outcome_5d": 3.94,
+      "outcome_7d": 12.99,
+      "outcome_14d": 20.33,
+      "outcome_abs_5d": 3.94
+    },
+    {
+      "date": "2024-11-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.971,
+      "description": "SOL outperforming BTC by 14.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 33.17,
+        "btc_7d_change_pct": 18.61,
+        "divergence_pct": 14.56
+      },
+      "outcome_1d": 5.8,
+      "outcome_3d": 2.48,
+      "outcome_5d": 3.94,
+      "outcome_7d": 12.99,
+      "outcome_14d": 20.33,
+      "outcome_abs_5d": 3.94
+    },
+    {
+      "date": "2024-11-11",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.487,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -4.75,
+      "outcome_3d": -5.79,
+      "outcome_5d": -2.99,
+      "outcome_7d": 7.88,
+      "outcome_14d": 5.27,
+      "outcome_abs_5d": 2.99
+    },
+    {
+      "date": "2024-11-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.369,
+      "description": "SOL outperforming BTC by 5.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 33.47,
+        "btc_7d_change_pct": 27.93,
+        "divergence_pct": 5.53
+      },
+      "outcome_1d": -4.75,
+      "outcome_3d": -5.79,
+      "outcome_5d": -2.99,
+      "outcome_7d": 7.88,
+      "outcome_14d": 5.27,
+      "outcome_abs_5d": 2.99
+    },
+    {
+      "date": "2024-11-12",
+      "setup_type": "LONG_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Positive funding (4.3bps) + longs crowded near highs",
+      "metrics": {
+        "funding_rate_bps": 4.28,
+        "range_position_14d": 0.836
+      },
+      "outcome_1d": 1.69,
+      "outcome_3d": 3.14,
+      "outcome_5d": 12.12,
+      "outcome_7d": 12.32,
+      "outcome_14d": 8.85,
+      "outcome_abs_5d": 12.12
+    },
+    {
+      "date": "2024-11-12",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.759,
+        "range_position_14d": 0.836
+      },
+      "outcome_1d": 1.69,
+      "outcome_3d": 3.14,
+      "outcome_5d": 12.12,
+      "outcome_7d": 12.32,
+      "outcome_14d": 8.85,
+      "outcome_abs_5d": 12.12
+    },
+    {
+      "date": "2024-11-13",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.756,
+        "range_position_14d": 0.892
+      },
+      "outcome_1d": -2.74,
+      "outcome_3d": 0.15,
+      "outcome_5d": 11.37,
+      "outcome_7d": 9.38,
+      "outcome_14d": 12.44,
+      "outcome_abs_5d": 11.37
+    },
+    {
+      "date": "2024-11-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.635,
+      "description": "SOL underperforming BTC by 9.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 9.68,
+        "btc_7d_change_pct": 19.2,
+        "divergence_pct": -9.52
+      },
+      "outcome_1d": -2.74,
+      "outcome_3d": 0.15,
+      "outcome_5d": 11.37,
+      "outcome_7d": 9.38,
+      "outcome_14d": 12.44,
+      "outcome_abs_5d": 11.37
+    },
+    {
+      "date": "2024-11-14",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.626,
+        "range_position_14d": 0.8
+      },
+      "outcome_1d": 4.28,
+      "outcome_3d": 13.36,
+      "outcome_5d": 13.56,
+      "outcome_7d": 22.52,
+      "outcome_14d": 13.41,
+      "outcome_abs_5d": 13.56
+    },
+    {
+      "date": "2024-11-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.619,
+      "description": "SOL underperforming BTC by 9.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 4.78,
+        "btc_7d_change_pct": 14.07,
+        "divergence_pct": -9.29
+      },
+      "outcome_1d": 4.28,
+      "outcome_3d": 13.36,
+      "outcome_5d": 13.56,
+      "outcome_7d": 22.52,
+      "outcome_14d": 13.41,
+      "outcome_abs_5d": 13.56
+    },
+    {
+      "date": "2024-11-15",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.379,
+        "range_position_14d": 0.939
+      },
+      "outcome_1d": -1.25,
+      "outcome_3d": 9.81,
+      "outcome_5d": 7.84,
+      "outcome_7d": 17.71,
+      "outcome_14d": 11.42,
+      "outcome_abs_5d": 7.84
+    },
+    {
+      "date": "2024-11-15",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.63,
+      "description": "SOL underperforming BTC by 9.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 9.24,
+        "btc_7d_change_pct": 18.7,
+        "divergence_pct": -9.45
+      },
+      "outcome_1d": -1.25,
+      "outcome_3d": 9.81,
+      "outcome_5d": 7.84,
+      "outcome_7d": 17.71,
+      "outcome_14d": 11.42,
+      "outcome_abs_5d": 7.84
+    },
+    {
+      "date": "2024-11-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.67,
+      "description": "SOL underperforming BTC by 10.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 2.64,
+        "btc_7d_change_pct": 12.68,
+        "divergence_pct": -10.05
+      },
+      "outcome_1d": 10.09,
+      "outcome_3d": 10.28,
+      "outcome_5d": 18.98,
+      "outcome_7d": 18.25,
+      "outcome_14d": 10.19,
+      "outcome_abs_5d": 18.98
+    },
+    {
+      "date": "2024-11-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.369,
+      "description": "SOL outperforming BTC by 5.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.8,
+        "btc_7d_change_pct": 1.26,
+        "divergence_pct": 5.54
+      },
+      "outcome_1d": 1.01,
+      "outcome_3d": -0.8,
+      "outcome_5d": 8.28,
+      "outcome_7d": 6.5,
+      "outcome_14d": -0.24,
+      "outcome_abs_5d": 8.28
+    },
+    {
+      "date": "2024-11-18",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.696,
+      "description": "SOL outperforming BTC by 10.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 13.25,
+        "btc_7d_change_pct": 2.81,
+        "divergence_pct": 10.44
+      },
+      "outcome_1d": -0.83,
+      "outcome_3d": 6.99,
+      "outcome_5d": 6.34,
+      "outcome_7d": -2.41,
+      "outcome_14d": -5.89,
+      "outcome_abs_5d": 6.34
+    },
+    {
+      "date": "2024-11-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.555,
+      "description": "SOL outperforming BTC by 8.3% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 10.45,
+        "btc_7d_change_pct": 2.12,
+        "divergence_pct": 8.33
+      },
+      "outcome_1d": -0.97,
+      "outcome_3d": 8.09,
+      "outcome_5d": 6.31,
+      "outcome_7d": -3.08,
+      "outcome_14d": -1.62,
+      "outcome_abs_5d": 6.31
+    },
+    {
+      "date": "2024-11-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.626,
+      "description": "SOL outperforming BTC by 9.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 17.49,
+        "btc_7d_change_pct": 8.1,
+        "divergence_pct": 9.38
+      },
+      "outcome_1d": 0.19,
+      "outcome_3d": -1.46,
+      "outcome_5d": -10.17,
+      "outcome_7d": -7.44,
+      "outcome_14d": -8.0,
+      "outcome_abs_5d": 10.17
+    },
+    {
+      "date": "2024-11-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.664,
+      "description": "SOL outperforming BTC by 10.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 19.21,
+        "btc_7d_change_pct": 9.25,
+        "divergence_pct": 9.96
+      },
+      "outcome_1d": -0.8,
+      "outcome_3d": -8.97,
+      "outcome_5d": -5.81,
+      "outcome_7d": -5.35,
+      "outcome_14d": -7.79,
+      "outcome_abs_5d": 5.81
+    },
+    {
+      "date": "2024-12-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.426,
+      "description": "SOL underperforming BTC by 6.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -2.09,
+        "btc_7d_change_pct": 4.3,
+        "divergence_pct": -6.39
+      },
+      "outcome_1d": 3.68,
+      "outcome_3d": 4.59,
+      "outcome_5d": 5.55,
+      "outcome_7d": -3.99,
+      "outcome_14d": -4.23,
+      "outcome_abs_5d": 5.55
+    },
+    {
+      "date": "2024-12-04",
+      "setup_type": "LIQUIDATION_CASCADE_SETUP",
+      "strength": 0.5,
+      "description": "OI building + positive funding extreme + vol compressed",
+      "metrics": {
+        "funding_rate_bps": 3.17,
+        "avg_daily_vol_pct": 2.486
+      },
+      "outcome_1d": 2.92,
+      "outcome_3d": 3.86,
+      "outcome_5d": -5.52,
+      "outcome_7d": -0.9,
+      "outcome_14d": -10.04,
+      "outcome_abs_5d": 5.52
+    },
+    {
+      "date": "2024-12-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.443,
+      "description": "SOL underperforming BTC by 6.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -3.43,
+        "btc_7d_change_pct": 3.22,
+        "divergence_pct": -6.65
+      },
+      "outcome_1d": 2.92,
+      "outcome_3d": 3.86,
+      "outcome_5d": -5.52,
+      "outcome_7d": -0.9,
+      "outcome_14d": -10.04,
+      "outcome_abs_5d": 5.52
+    },
+    {
+      "date": "2024-12-05",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.357,
+        "price_change_7d_pct": -2.99
+      },
+      "outcome_1d": 0.43,
+      "outcome_3d": 0.44,
+      "outcome_5d": -9.49,
+      "outcome_7d": -3.88,
+      "outcome_14d": -18.0,
+      "outcome_abs_5d": 9.49
+    },
+    {
+      "date": "2024-12-07",
+      "setup_type": "LIQUIDATION_CASCADE_SETUP",
+      "strength": 0.5,
+      "description": "OI building + positive funding extreme + vol compressed",
+      "metrics": {
+        "funding_rate_bps": 3.82,
+        "avg_daily_vol_pct": 2.075
+      },
+      "outcome_1d": -0.48,
+      "outcome_3d": -10.32,
+      "outcome_5d": -4.75,
+      "outcome_7d": -7.75,
+      "outcome_14d": -23.94,
+      "outcome_abs_5d": 4.75
+    },
+    {
+      "date": "2024-12-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.591,
+      "description": "SOL underperforming BTC by 8.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -7.39,
+        "btc_7d_change_pct": 1.47,
+        "divergence_pct": -8.86
+      },
+      "outcome_1d": -1.41,
+      "outcome_3d": 4.7,
+      "outcome_5d": 1.41,
+      "outcome_7d": -0.26,
+      "outcome_14d": -12.41,
+      "outcome_abs_5d": 1.41
+    },
+    {
+      "date": "2024-12-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.532,
+      "description": "SOL underperforming BTC by 8.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -3.7,
+        "btc_7d_change_pct": 4.28,
+        "divergence_pct": -7.98
+      },
+      "outcome_1d": -0.18,
+      "outcome_3d": -3.32,
+      "outcome_5d": -4.91,
+      "outcome_7d": -9.22,
+      "outcome_14d": -13.23,
+      "outcome_abs_5d": 4.91
+    },
+    {
+      "date": "2024-12-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.478,
+      "description": "SOL underperforming BTC by 7.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.66,
+        "btc_7d_change_pct": 1.5,
+        "divergence_pct": -7.17
+      },
+      "outcome_1d": -2.21,
+      "outcome_3d": -3.82,
+      "outcome_5d": -8.18,
+      "outcome_7d": -13.51,
+      "outcome_14d": -18.19,
+      "outcome_abs_5d": 8.18
+    },
+    {
+      "date": "2024-12-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.501,
+      "description": "SOL underperforming BTC by 7.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -7.31,
+        "btc_7d_change_pct": 0.21,
+        "divergence_pct": -7.52
+      },
+      "outcome_1d": 1.98,
+      "outcome_3d": 1.51,
+      "outcome_5d": -11.92,
+      "outcome_7d": -17.55,
+      "outcome_14d": -11.24,
+      "outcome_abs_5d": 11.92
+    },
+    {
+      "date": "2024-12-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.573,
+      "description": "SOL underperforming BTC by 8.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 1.17,
+        "btc_7d_change_pct": 9.76,
+        "divergence_pct": -8.59
+      },
+      "outcome_1d": 3.2,
+      "outcome_3d": -10.44,
+      "outcome_5d": -16.17,
+      "outcome_7d": -12.18,
+      "outcome_14d": -11.66,
+      "outcome_abs_5d": 16.17
+    },
+    {
+      "date": "2024-12-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.45,
+      "description": "SOL underperforming BTC by 6.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -1.86,
+        "btc_7d_change_pct": 4.88,
+        "divergence_pct": -6.74
+      },
+      "outcome_1d": -7.5,
+      "outcome_3d": -12.87,
+      "outcome_5d": -19.2,
+      "outcome_7d": -11.75,
+      "outcome_14d": -15.37,
+      "outcome_abs_5d": 19.2
+    },
+    {
+      "date": "2024-12-18",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.611,
+      "description": "SOL underperforming BTC by 9.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.06,
+        "btc_7d_change_pct": 0.11,
+        "divergence_pct": -9.16
+      },
+      "outcome_1d": -6.19,
+      "outcome_3d": -12.19,
+      "outcome_5d": -8.01,
+      "outcome_7d": -4.42,
+      "outcome_14d": -6.1,
+      "outcome_abs_5d": 8.01
+    },
+    {
+      "date": "2024-12-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.658,
+      "description": "SOL underperforming BTC by 9.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.86,
+        "btc_7d_change_pct": -3.99,
+        "divergence_pct": -9.87
+      },
+      "outcome_1d": 0.41,
+      "outcome_3d": -6.88,
+      "outcome_5d": 1.7,
+      "outcome_7d": -2.8,
+      "outcome_14d": 7.43,
+      "outcome_abs_5d": 1.7
+    },
+    {
+      "date": "2024-12-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.532,
+      "description": "SOL underperforming BTC by 8.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.56,
+        "btc_7d_change_pct": -3.58,
+        "divergence_pct": -7.97
+      },
+      "outcome_1d": -6.78,
+      "outcome_3d": -2.34,
+      "outcome_5d": 1.48,
+      "outcome_7d": -5.41,
+      "outcome_14d": 12.05,
+      "outcome_abs_5d": 1.48
+    },
+    {
+      "date": "2024-12-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.817,
+      "description": "SOL underperforming BTC by 12.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -19.15,
+        "btc_7d_change_pct": -6.9,
+        "divergence_pct": -12.26
+      },
+      "outcome_1d": -0.52,
+      "outcome_3d": 8.65,
+      "outcome_5d": 3.84,
+      "outcome_7d": 7.65,
+      "outcome_14d": 19.51,
+      "outcome_abs_5d": 3.84
+    },
+    {
+      "date": "2024-12-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.416,
+      "description": "SOL underperforming BTC by 6.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -16.61,
+        "btc_7d_change_pct": -10.36,
+        "divergence_pct": -6.25
+      },
+      "outcome_1d": 5.31,
+      "outcome_3d": 9.42,
+      "outcome_5d": 2.0,
+      "outcome_7d": 5.14,
+      "outcome_14d": 18.31,
+      "outcome_abs_5d": 2.0
+    },
+    {
+      "date": "2024-12-28",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.545,
+      "description": "SOL outperforming BTC by 8.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 8.21,
+        "btc_7d_change_pct": 0.04,
+        "divergence_pct": 8.17
+      },
+      "outcome_1d": -2.84,
+      "outcome_3d": -3.22,
+      "outcome_5d": 6.62,
+      "outcome_7d": 11.02,
+      "outcome_14d": -3.65,
+      "outcome_abs_5d": 6.62
+    },
+    {
+      "date": "2025-01-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.681,
+      "description": "SOL outperforming BTC by 10.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 13.11,
+        "btc_7d_change_pct": 2.9,
+        "divergence_pct": 10.21
+      },
+      "outcome_1d": 4.72,
+      "outcome_3d": 2.55,
+      "outcome_5d": -2.85,
+      "outcome_7d": -11.09,
+      "outcome_14d": 1.46,
+      "outcome_abs_5d": 2.85
+    },
+    {
+      "date": "2025-01-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.567,
+      "description": "SOL outperforming BTC by 8.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.65,
+        "btc_7d_change_pct": 3.15,
+        "divergence_pct": 8.5
+      },
+      "outcome_1d": -0.57,
+      "outcome_3d": 0.22,
+      "outcome_5d": -9.38,
+      "outcome_7d": -13.89,
+      "outcome_14d": 0.77,
+      "outcome_abs_5d": 9.38
+    },
+    {
+      "date": "2025-01-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.619,
+      "description": "SOL outperforming BTC by 9.3% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 14.26,
+        "btc_7d_change_pct": 4.97,
+        "divergence_pct": 9.29
+      },
+      "outcome_1d": -1.52,
+      "outcome_3d": -6.7,
+      "outcome_5d": -14.61,
+      "outcome_7d": -13.21,
+      "outcome_14d": 20.87,
+      "outcome_abs_5d": 14.61
+    },
+    {
+      "date": "2025-01-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.369,
+      "description": "SOL outperforming BTC by 5.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.68,
+        "btc_7d_change_pct": 6.15,
+        "divergence_pct": 5.53
+      },
+      "outcome_1d": 2.34,
+      "outcome_3d": -7.46,
+      "outcome_5d": -12.06,
+      "outcome_7d": -11.69,
+      "outcome_14d": 18.2,
+      "outcome_abs_5d": 12.06
+    },
+    {
+      "date": "2025-01-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.406,
+      "description": "SOL outperforming BTC by 6.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 15.61,
+        "btc_7d_change_pct": 9.52,
+        "divergence_pct": 6.09
+      },
+      "outcome_1d": -7.43,
+      "outcome_3d": -15.28,
+      "outcome_5d": -13.89,
+      "outcome_7d": -16.31,
+      "outcome_14d": 10.7,
+      "outcome_abs_5d": 13.89
+    },
+    {
+      "date": "2025-01-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.627,
+      "description": "SOL underperforming BTC by 9.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.1,
+        "btc_7d_change_pct": -5.69,
+        "divergence_pct": -9.41
+      },
+      "outcome_1d": 1.42,
+      "outcome_3d": 1.85,
+      "outcome_5d": 1.36,
+      "outcome_7d": 14.11,
+      "outcome_14d": 36.83,
+      "outcome_abs_5d": 1.36
+    },
+    {
+      "date": "2025-01-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.655,
+      "description": "SOL underperforming BTC by 9.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.4,
+        "btc_7d_change_pct": -3.57,
+        "divergence_pct": -9.83
+      },
+      "outcome_1d": 0.21,
+      "outcome_3d": -2.6,
+      "outcome_5d": 9.74,
+      "outcome_7d": 17.03,
+      "outcome_14d": 35.04,
+      "outcome_abs_5d": 9.74
+    },
+    {
+      "date": "2025-01-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.536,
+      "description": "SOL underperforming BTC by 8.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.88,
+        "btc_7d_change_pct": -3.84,
+        "divergence_pct": -8.04
+      },
+      "outcome_1d": 0.21,
+      "outcome_3d": -0.28,
+      "outcome_5d": 12.27,
+      "outcome_7d": 39.28,
+      "outcome_14d": 36.33,
+      "outcome_abs_5d": 12.27
+    },
+    {
+      "date": "2025-01-12",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.407,
+      "description": "SOL underperforming BTC by 6.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.71,
+        "btc_7d_change_pct": -7.6,
+        "divergence_pct": -6.11
+      },
+      "outcome_1d": -3.01,
+      "outcome_3d": 9.28,
+      "outcome_5d": 16.53,
+      "outcome_7d": 33.84,
+      "outcome_14d": 27.61,
+      "outcome_abs_5d": 16.53
+    },
+    {
+      "date": "2025-01-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.473,
+      "description": "SOL underperforming BTC by 7.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.59,
+        "btc_7d_change_pct": -2.5,
+        "divergence_pct": -7.09
+      },
+      "outcome_1d": 2.6,
+      "outcome_3d": 15.51,
+      "outcome_5d": 43.29,
+      "outcome_7d": 32.27,
+      "outcome_14d": 28.54,
+      "outcome_abs_5d": 43.29
+    },
+    {
+      "date": "2025-01-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.439,
+      "description": "SOL underperforming BTC by 6.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.04,
+        "btc_7d_change_pct": 1.55,
+        "divergence_pct": -6.59
+      },
+      "outcome_1d": 9.81,
+      "outcome_3d": 17.1,
+      "outcome_5d": 34.5,
+      "outcome_7d": 33.53,
+      "outcome_14d": 21.03,
+      "outcome_abs_5d": 34.5
+    },
+    {
+      "date": "2025-01-15",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.441,
+        "range_position_14d": 0.65
+      },
+      "outcome_1d": 2.52,
+      "outcome_3d": 27.18,
+      "outcome_5d": 17.4,
+      "outcome_7d": 24.97,
+      "outcome_14d": 10.8,
+      "outcome_abs_5d": 17.4
+    },
+    {
+      "date": "2025-01-16",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.396,
+        "range_position_14d": 0.796
+      },
+      "outcome_1d": 4.02,
+      "outcome_3d": 19.47,
+      "outcome_5d": 18.6,
+      "outcome_7d": 19.92,
+      "outcome_14d": 12.92,
+      "outcome_abs_5d": 18.6
+    },
+    {
+      "date": "2025-01-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.463,
+      "description": "SOL outperforming BTC by 6.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 12.51,
+        "btc_7d_change_pct": 5.56,
+        "divergence_pct": 6.95
+      },
+      "outcome_1d": 4.02,
+      "outcome_3d": 19.47,
+      "outcome_5d": 18.6,
+      "outcome_7d": 19.92,
+      "outcome_14d": 12.92,
+      "outcome_abs_5d": 18.6
+    },
+    {
+      "date": "2025-01-17",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.579,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 19.26,
+      "outcome_3d": 10.09,
+      "outcome_5d": 17.19,
+      "outcome_7d": 15.39,
+      "outcome_14d": 5.53,
+      "outcome_abs_5d": 17.19
+    },
+    {
+      "date": "2025-01-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.446,
+      "description": "SOL outperforming BTC by 6.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 16.78,
+        "btc_7d_change_pct": 10.09,
+        "divergence_pct": 6.69
+      },
+      "outcome_1d": 19.26,
+      "outcome_3d": 10.09,
+      "outcome_5d": 17.19,
+      "outcome_7d": 15.39,
+      "outcome_14d": 5.53,
+      "outcome_abs_5d": 17.19
+    },
+    {
+      "date": "2025-01-18",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.456,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -3.7,
+      "outcome_3d": -4.4,
+      "outcome_5d": -3.34,
+      "outcome_7d": -2.12,
+      "outcome_14d": -18.68,
+      "outcome_abs_5d": 3.34
+    },
+    {
+      "date": "2025-01-18",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 28.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 38.98,
+        "btc_7d_change_pct": 10.5,
+        "divergence_pct": 28.48
+      },
+      "outcome_1d": -3.7,
+      "outcome_3d": -4.4,
+      "outcome_5d": -3.34,
+      "outcome_7d": -2.12,
+      "outcome_14d": -18.68,
+      "outcome_abs_5d": 3.34
+    },
+    {
+      "date": "2025-01-19",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 3.131,
+        "range_position_14d": 0.878
+      },
+      "outcome_1d": -4.15,
+      "outcome_3d": 2.03,
+      "outcome_5d": 0.47,
+      "outcome_7d": -4.66,
+      "outcome_14d": -19.33,
+      "outcome_abs_5d": 0.47
+    },
+    {
+      "date": "2025-01-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 30.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 38.0,
+        "btc_7d_change_pct": 7.08,
+        "divergence_pct": 30.91
+      },
+      "outcome_1d": -4.15,
+      "outcome_3d": 2.03,
+      "outcome_5d": 0.47,
+      "outcome_7d": -4.66,
+      "outcome_14d": -19.33,
+      "outcome_abs_5d": 0.47
+    },
+    {
+      "date": "2025-01-20",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-2.3bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -2.33,
+        "price_change_3d_pct": 10.09
+      },
+      "outcome_1d": 3.57,
+      "outcome_3d": 4.72,
+      "outcome_5d": 6.04,
+      "outcome_7d": -2.82,
+      "outcome_14d": -10.44,
+      "outcome_abs_5d": 6.04
+    },
+    {
+      "date": "2025-01-20",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 3.401,
+        "range_position_14d": 0.745
+      },
+      "outcome_1d": 3.57,
+      "outcome_3d": 4.72,
+      "outcome_5d": 6.04,
+      "outcome_7d": -2.82,
+      "outcome_14d": -10.44,
+      "outcome_abs_5d": 6.04
+    },
+    {
+      "date": "2025-01-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 23.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 28.92,
+        "btc_7d_change_pct": 5.82,
+        "divergence_pct": 23.09
+      },
+      "outcome_1d": 3.57,
+      "outcome_3d": 4.72,
+      "outcome_5d": 6.04,
+      "outcome_7d": -2.82,
+      "outcome_14d": -10.44,
+      "outcome_abs_5d": 6.04
+    },
+    {
+      "date": "2025-01-21",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.598,
+        "range_position_14d": 0.855
+      },
+      "outcome_1d": 2.78,
+      "outcome_3d": 1.2,
+      "outcome_5d": -3.96,
+      "outcome_7d": -9.35,
+      "outcome_14d": -17.44,
+      "outcome_abs_5d": 3.96
+    },
+    {
+      "date": "2025-01-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 16.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 21.59,
+        "btc_7d_change_pct": 5.62,
+        "divergence_pct": 15.98
+      },
+      "outcome_1d": 2.78,
+      "outcome_3d": 1.2,
+      "outcome_5d": -3.96,
+      "outcome_7d": -9.35,
+      "outcome_14d": -17.44,
+      "outcome_abs_5d": 3.96
+    },
+    {
+      "date": "2025-01-22",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.71,
+        "range_position_14d": 0.942
+      },
+      "outcome_1d": -1.62,
+      "outcome_3d": -0.38,
+      "outcome_5d": -8.71,
+      "outcome_7d": -11.34,
+      "outcome_14d": -23.78,
+      "outcome_abs_5d": 8.71
+    },
+    {
+      "date": "2025-01-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 18.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 21.9,
+        "btc_7d_change_pct": 3.69,
+        "divergence_pct": 18.21
+      },
+      "outcome_1d": -1.62,
+      "outcome_3d": -0.38,
+      "outcome_5d": -8.71,
+      "outcome_7d": -11.34,
+      "outcome_14d": -23.78,
+      "outcome_abs_5d": 8.71
+    },
+    {
+      "date": "2025-01-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 15.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 15.28,
+        "btc_7d_change_pct": -0.17,
+        "divergence_pct": 15.45
+      },
+      "outcome_1d": 0.09,
+      "outcome_3d": -5.01,
+      "outcome_5d": -10.35,
+      "outcome_7d": -5.83,
+      "outcome_14d": -25.11,
+      "outcome_abs_5d": 10.35
+    },
+    {
+      "date": "2025-01-28",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.634,
+      "description": "SOL underperforming BTC by 9.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.8,
+        "btc_7d_change_pct": -2.3,
+        "divergence_pct": -9.5
+      },
+      "outcome_1d": 0.52,
+      "outcome_3d": 2.1,
+      "outcome_5d": -10.36,
+      "outcome_7d": -8.92,
+      "outcome_14d": -12.77,
+      "outcome_abs_5d": 10.36
+    },
+    {
+      "date": "2025-01-29",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.646,
+      "description": "SOL underperforming BTC by 9.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.88,
+        "btc_7d_change_pct": -0.18,
+        "divergence_pct": -9.69
+      },
+      "outcome_1d": 4.48,
+      "outcome_3d": -6.65,
+      "outcome_5d": -5.11,
+      "outcome_7d": -14.04,
+      "outcome_14d": -13.74,
+      "outcome_abs_5d": 5.11
+    },
+    {
+      "date": "2025-01-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.388,
+      "description": "SOL underperforming BTC by 5.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.92,
+        "btc_7d_change_pct": -0.11,
+        "divergence_pct": -5.81
+      },
+      "outcome_1d": -2.79,
+      "outcome_3d": -14.65,
+      "outcome_5d": -13.28,
+      "outcome_7d": -20.47,
+      "outcome_14d": -18.48,
+      "outcome_abs_5d": 13.28
+    },
+    {
+      "date": "2025-01-31",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.493,
+      "description": "SOL underperforming BTC by 7.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.6,
+        "btc_7d_change_pct": -2.22,
+        "divergence_pct": -7.39
+      },
+      "outcome_1d": -8.1,
+      "outcome_3d": -6.57,
+      "outcome_5d": -15.36,
+      "outcome_7d": -17.1,
+      "outcome_14d": -13.92,
+      "outcome_abs_5d": 15.36
+    },
+    {
+      "date": "2025-02-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.635,
+      "description": "SOL underperforming BTC by 9.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.44,
+        "btc_7d_change_pct": -1.91,
+        "divergence_pct": -9.53
+      },
+      "outcome_1d": -4.47,
+      "outcome_3d": -2.93,
+      "outcome_5d": -10.98,
+      "outcome_7d": -6.32,
+      "outcome_14d": -8.65,
+      "outcome_abs_5d": 10.98
+    },
+    {
+      "date": "2025-02-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.606,
+      "description": "SOL underperforming BTC by 9.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.4,
+        "btc_7d_change_pct": -4.31,
+        "divergence_pct": -9.09
+      },
+      "outcome_1d": 6.41,
+      "outcome_3d": -3.6,
+      "outcome_5d": -5.57,
+      "outcome_7d": -1.43,
+      "outcome_14d": -7.43,
+      "outcome_abs_5d": 5.57
+    },
+    {
+      "date": "2025-02-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.666,
+      "description": "SOL underperforming BTC by 10.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -17.73,
+        "btc_7d_change_pct": -7.74,
+        "divergence_pct": -9.99
+      },
+      "outcome_1d": -3.33,
+      "outcome_3d": 1.72,
+      "outcome_5d": 2.25,
+      "outcome_7d": 0.35,
+      "outcome_14d": -13.87,
+      "outcome_abs_5d": 2.25
+    },
+    {
+      "date": "2025-02-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.832,
+      "description": "SOL underperforming BTC by 12.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -18.19,
+        "btc_7d_change_pct": -5.71,
+        "divergence_pct": -12.48
+      },
+      "outcome_1d": 1.33,
+      "outcome_3d": 5.78,
+      "outcome_5d": 4.42,
+      "outcome_7d": 2.5,
+      "outcome_14d": -7.12,
+      "outcome_abs_5d": 4.42
+    },
+    {
+      "date": "2025-02-07",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.382,
+      "description": "SOL underperforming BTC by 5.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.8,
+        "btc_7d_change_pct": -4.06,
+        "divergence_pct": -5.73
+      },
+      "outcome_1d": 3.85,
+      "outcome_3d": 4.39,
+      "outcome_5d": 2.45,
+      "outcome_7d": 3.84,
+      "outcome_14d": -12.11,
+      "outcome_abs_5d": 2.45
+    },
+    {
+      "date": "2025-02-09",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.2bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.21,
+        "price_change_3d_pct": 5.78
+      },
+      "outcome_1d": 0.0,
+      "outcome_3d": -1.86,
+      "outcome_5d": -0.53,
+      "outcome_7d": -6.08,
+      "outcome_14d": -16.24,
+      "outcome_abs_5d": 0.53
+    },
+    {
+      "date": "2025-02-11",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.9bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.93,
+        "price_change_3d_pct": -0.77
+      },
+      "outcome_1d": -0.59,
+      "outcome_3d": 0.76,
+      "outcome_5d": -4.86,
+      "outcome_7d": -14.51,
+      "outcome_14d": -27.17,
+      "outcome_abs_5d": 4.86
+    },
+    {
+      "date": "2025-02-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.689,
+      "description": "SOL underperforming BTC by 10.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -10.32,
+        "btc_7d_change_pct": 0.01,
+        "divergence_pct": -10.33
+      },
+      "outcome_1d": -4.67,
+      "outcome_3d": -0.82,
+      "outcome_5d": -3.06,
+      "outcome_7d": -20.1,
+      "outcome_14d": -19.99,
+      "outcome_abs_5d": 3.06
+    },
+    {
+      "date": "2025-02-18",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.781,
+      "description": "SOL underperforming BTC by 11.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.0,
+        "btc_7d_change_pct": -2.29,
+        "divergence_pct": -11.71
+      },
+      "outcome_1d": -0.2,
+      "outcome_3d": -0.24,
+      "outcome_5d": -0.75,
+      "outcome_7d": -14.81,
+      "outcome_14d": -14.44,
+      "outcome_abs_5d": 0.75
+    },
+    {
+      "date": "2025-02-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.872,
+      "description": "SOL underperforming BTC by 13.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.07,
+        "btc_7d_change_pct": 0.01,
+        "divergence_pct": -13.08
+      },
+      "outcome_1d": 4.25,
+      "outcome_3d": 1.89,
+      "outcome_5d": -16.03,
+      "outcome_7d": -20.01,
+      "outcome_14d": -13.37,
+      "outcome_abs_5d": 16.03
+    },
+    {
+      "date": "2025-02-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.839,
+      "description": "SOL underperforming BTC by 12.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.73,
+        "btc_7d_change_pct": 0.86,
+        "divergence_pct": -12.58
+      },
+      "outcome_1d": -4.11,
+      "outcome_3d": -4.61,
+      "outcome_5d": -18.12,
+      "outcome_7d": -21.87,
+      "outcome_14d": -18.61,
+      "outcome_abs_5d": 18.12
+    },
+    {
+      "date": "2025-02-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.782,
+      "description": "SOL underperforming BTC by 11.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.21,
+        "btc_7d_change_pct": -1.48,
+        "divergence_pct": -11.73
+      },
+      "outcome_1d": 1.93,
+      "outcome_3d": -15.99,
+      "outcome_5d": -19.97,
+      "outcome_7d": -12.27,
+      "outcome_14d": -17.47,
+      "outcome_abs_5d": 19.97
+    },
+    {
+      "date": "2025-02-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.606,
+      "description": "SOL underperforming BTC by 9.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.62,
+        "btc_7d_change_pct": 0.47,
+        "divergence_pct": -9.08
+      },
+      "outcome_1d": -2.4,
+      "outcome_3d": -16.22,
+      "outcome_5d": -20.07,
+      "outcome_7d": -16.55,
+      "outcome_14d": -20.42,
+      "outcome_abs_5d": 20.07
+    },
+    {
+      "date": "2025-02-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.393,
+      "description": "SOL underperforming BTC by 5.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.39,
+        "btc_7d_change_pct": 0.51,
+        "divergence_pct": -5.89
+      },
+      "outcome_1d": -15.56,
+      "outcome_3d": -19.56,
+      "outcome_5d": -11.82,
+      "outcome_7d": 6.42,
+      "outcome_14d": -24.7,
+      "outcome_abs_5d": 11.82
+    },
+    {
+      "date": "2025-02-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.794,
+      "description": "SOL underperforming BTC by 11.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -16.19,
+        "btc_7d_change_pct": -4.28,
+        "divergence_pct": -11.91
+      },
+      "outcome_1d": 1.65,
+      "outcome_3d": -3.01,
+      "outcome_5d": 1.26,
+      "outcome_7d": 0.15,
+      "outcome_14d": -16.63,
+      "outcome_abs_5d": 1.26
+    },
+    {
+      "date": "2025-02-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.422,
+      "description": "SOL underperforming BTC by 6.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.64,
+        "btc_7d_change_pct": -8.31,
+        "divergence_pct": -6.33
+      },
+      "outcome_1d": -6.28,
+      "outcome_3d": 2.73,
+      "outcome_5d": 23.99,
+      "outcome_7d": 0.43,
+      "outcome_14d": -13.06,
+      "outcome_abs_5d": 23.99
+    },
+    {
+      "date": "2025-02-26",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.587,
+      "description": "SOL underperforming BTC by 8.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -23.26,
+        "btc_7d_change_pct": -14.46,
+        "divergence_pct": -8.81
+      },
+      "outcome_1d": 1.81,
+      "outcome_3d": 6.29,
+      "outcome_5d": 5.13,
+      "outcome_7d": 8.3,
+      "outcome_14d": -6.28,
+      "outcome_abs_5d": 5.13
+    },
+    {
+      "date": "2025-02-27",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.438,
+      "description": "SOL underperforming BTC by 6.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -18.52,
+        "btc_7d_change_pct": -11.95,
+        "divergence_pct": -6.57
+      },
+      "outcome_1d": 7.67,
+      "outcome_3d": 29.94,
+      "outcome_5d": 5.26,
+      "outcome_7d": 4.17,
+      "outcome_14d": -10.35,
+      "outcome_abs_5d": 5.26
+    },
+    {
+      "date": "2025-03-02",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.656,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -20.54,
+      "outcome_3d": -18.14,
+      "outcome_5d": -22.05,
+      "outcome_7d": -29.25,
+      "outcome_14d": -29.45,
+      "outcome_abs_5d": 22.05
+    },
+    {
+      "date": "2025-03-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 23.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 26.03,
+        "btc_7d_change_pct": 2.99,
+        "divergence_pct": 23.04
+      },
+      "outcome_1d": -20.54,
+      "outcome_3d": -18.14,
+      "outcome_5d": -22.05,
+      "outcome_7d": -29.25,
+      "outcome_14d": -29.45,
+      "outcome_abs_5d": 22.05
+    },
+    {
+      "date": "2025-03-03",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.699,
+        "price_change_7d_pct": -1.48
+      },
+      "outcome_1d": 1.94,
+      "outcome_3d": 0.89,
+      "outcome_5d": -3.58,
+      "outcome_7d": -16.76,
+      "outcome_14d": -9.86,
+      "outcome_abs_5d": 3.58
+    },
+    {
+      "date": "2025-03-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.66,
+      "description": "SOL underperforming BTC by 9.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -3.25,
+        "btc_7d_change_pct": 6.65,
+        "divergence_pct": -9.9
+      },
+      "outcome_1d": -2.76,
+      "outcome_3d": -11.74,
+      "outcome_5d": -12.53,
+      "outcome_7d": -13.94,
+      "outcome_14d": -11.03,
+      "outcome_abs_5d": 12.53
+    },
+    {
+      "date": "2025-03-08",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.99,
+      "description": "SOL underperforming BTC by 14.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -23.38,
+        "btc_7d_change_pct": -8.54,
+        "divergence_pct": -14.85
+      },
+      "outcome_1d": -7.65,
+      "outcome_3d": -8.48,
+      "outcome_5d": -9.95,
+      "outcome_7d": -0.77,
+      "outcome_14d": -6.18,
+      "outcome_abs_5d": 9.95
+    },
+    {
+      "date": "2025-03-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.558,
+      "description": "SOL underperforming BTC by 8.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -18.34,
+        "btc_7d_change_pct": -9.96,
+        "divergence_pct": -8.37
+      },
+      "outcome_1d": 6.0,
+      "outcome_3d": 4.3,
+      "outcome_5d": 14.94,
+      "outcome_7d": 8.29,
+      "outcome_14d": 19.27,
+      "outcome_abs_5d": 14.94
+    },
+    {
+      "date": "2025-03-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.39,
+      "description": "SOL underperforming BTC by 5.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.34,
+        "btc_7d_change_pct": -8.49,
+        "divergence_pct": -5.85
+      },
+      "outcome_1d": 1.02,
+      "outcome_3d": 6.56,
+      "outcome_5d": 0.61,
+      "outcome_7d": -0.02,
+      "outcome_14d": 14.65,
+      "outcome_abs_5d": 0.61
+    },
+    {
+      "date": "2025-03-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.342,
+      "description": "SOL underperforming BTC by 5.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.48,
+        "btc_7d_change_pct": -0.35,
+        "divergence_pct": -5.13
+      },
+      "outcome_1d": 0.03,
+      "outcome_3d": 9.79,
+      "outcome_5d": 6.94,
+      "outcome_7d": 0.76,
+      "outcome_14d": -4.44,
+      "outcome_abs_5d": 6.94
+    },
+    {
+      "date": "2025-03-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.448,
+      "description": "SOL outperforming BTC by 6.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 12.53,
+        "btc_7d_change_pct": 5.81,
+        "divergence_pct": 6.72
+      },
+      "outcome_1d": 1.9,
+      "outcome_3d": -1.85,
+      "outcome_5d": -11.69,
+      "outcome_7d": -11.68,
+      "outcome_14d": -24.17,
+      "outcome_abs_5d": 11.69
+    },
+    {
+      "date": "2025-03-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.366,
+      "description": "SOL outperforming BTC by 5.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.14,
+        "btc_7d_change_pct": 0.65,
+        "divergence_pct": 5.49
+      },
+      "outcome_1d": -4.41,
+      "outcome_3d": -9.93,
+      "outcome_5d": -13.15,
+      "outcome_7d": -11.84,
+      "outcome_14d": -26.68,
+      "outcome_abs_5d": 13.15
+    },
+    {
+      "date": "2025-03-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.375,
+      "description": "SOL underperforming BTC by 5.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.5,
+        "btc_7d_change_pct": -5.87,
+        "divergence_pct": -5.63
+      },
+      "outcome_1d": -0.2,
+      "outcome_3d": -5.94,
+      "outcome_5d": -1.64,
+      "outcome_7d": -15.2,
+      "outcome_14d": 2.81,
+      "outcome_abs_5d": 1.64
+    },
+    {
+      "date": "2025-03-31",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.515,
+      "description": "SOL underperforming BTC by 7.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.33,
+        "btc_7d_change_pct": -5.6,
+        "divergence_pct": -7.72
+      },
+      "outcome_1d": 1.72,
+      "outcome_3d": -5.97,
+      "outcome_5d": -3.44,
+      "outcome_7d": -14.14,
+      "outcome_14d": 3.88,
+      "outcome_abs_5d": 3.44
+    },
+    {
+      "date": "2025-04-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.384,
+      "description": "SOL underperforming BTC by 5.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -7.77,
+        "btc_7d_change_pct": -2.01,
+        "divergence_pct": -5.76
+      },
+      "outcome_1d": -7.34,
+      "outcome_3d": -3.11,
+      "outcome_5d": -16.47,
+      "outcome_7d": -16.84,
+      "outcome_14d": -0.47,
+      "outcome_abs_5d": 16.47
+    },
+    {
+      "date": "2025-04-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.651,
+      "description": "SOL underperforming BTC by 9.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.19,
+        "btc_7d_change_pct": -5.42,
+        "divergence_pct": -9.77
+      },
+      "outcome_1d": -0.24,
+      "outcome_3d": 2.44,
+      "outcome_5d": -8.9,
+      "outcome_7d": 1.41,
+      "outcome_14d": 11.87,
+      "outcome_abs_5d": 8.9
+    },
+    {
+      "date": "2025-04-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.538,
+      "description": "SOL underperforming BTC by 8.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.52,
+        "btc_7d_change_pct": -1.46,
+        "divergence_pct": -8.06
+      },
+      "outcome_1d": 4.82,
+      "outcome_3d": -9.63,
+      "outcome_5d": -10.03,
+      "outcome_7d": -3.71,
+      "outcome_14d": 15.14,
+      "outcome_abs_5d": 10.03
+    },
+    {
+      "date": "2025-04-04",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.849,
+        "price_change_7d_pct": -1.43
+      },
+      "outcome_1d": -2.03,
+      "outcome_3d": -12.88,
+      "outcome_5d": -3.02,
+      "outcome_7d": -1.13,
+      "outcome_14d": 9.21,
+      "outcome_abs_5d": 3.02
+    },
+    {
+      "date": "2025-04-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.333,
+      "description": "SOL underperforming BTC by 5.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -3.64,
+        "btc_7d_change_pct": 1.36,
+        "divergence_pct": -5.0
+      },
+      "outcome_1d": -12.0,
+      "outcome_3d": -12.39,
+      "outcome_5d": -6.24,
+      "outcome_7d": 9.95,
+      "outcome_14d": 16.3,
+      "outcome_abs_5d": 6.24
+    },
+    {
+      "date": "2025-04-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.665,
+      "description": "SOL underperforming BTC by 10.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.03,
+        "btc_7d_change_pct": -5.06,
+        "divergence_pct": -9.97
+      },
+      "outcome_1d": 1.05,
+      "outcome_3d": 12.48,
+      "outcome_5d": 14.67,
+      "outcome_7d": 21.24,
+      "outcome_14d": 30.27,
+      "outcome_abs_5d": 14.67
+    },
+    {
+      "date": "2025-04-07",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.567,
+      "description": "SOL underperforming BTC by 8.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.59,
+        "btc_7d_change_pct": -7.08,
+        "divergence_pct": -8.51
+      },
+      "outcome_1d": -1.48,
+      "outcome_3d": 5.44,
+      "outcome_5d": 23.65,
+      "outcome_7d": 20.98,
+      "outcome_14d": 27.71,
+      "outcome_abs_5d": 23.65
+    },
+    {
+      "date": "2025-04-09",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.16,
+        "price_change_7d_pct": 1.65
+      },
+      "outcome_1d": -5.28,
+      "outcome_3d": 11.08,
+      "outcome_5d": 8.69,
+      "outcome_7d": 10.32,
+      "outcome_14d": 26.99,
+      "outcome_abs_5d": 8.69
+    },
+    {
+      "date": "2025-04-12",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 16.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 24.95,
+        "btc_7d_change_pct": 8.81,
+        "divergence_pct": 16.13
+      },
+      "outcome_1d": -2.96,
+      "outcome_3d": -4.64,
+      "outcome_5d": 1.97,
+      "outcome_7d": 5.77,
+      "outcome_14d": 12.89,
+      "outcome_abs_5d": 1.97
+    },
+    {
+      "date": "2025-04-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.946,
+      "description": "SOL outperforming BTC by 14.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 19.98,
+        "btc_7d_change_pct": 5.8,
+        "divergence_pct": 14.19
+      },
+      "outcome_1d": 0.83,
+      "outcome_3d": 2.35,
+      "outcome_5d": 4.47,
+      "outcome_7d": 7.44,
+      "outcome_14d": 15.38,
+      "outcome_abs_5d": 4.47
+    },
+    {
+      "date": "2025-04-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.792,
+      "description": "SOL outperforming BTC by 11.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 22.8,
+        "btc_7d_change_pct": 10.91,
+        "divergence_pct": 11.89
+      },
+      "outcome_1d": -2.54,
+      "outcome_3d": 4.22,
+      "outcome_5d": 8.1,
+      "outcome_7d": 5.56,
+      "outcome_14d": 14.3,
+      "outcome_abs_5d": 8.1
+    },
+    {
+      "date": "2025-04-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.722,
+      "description": "SOL outperforming BTC by 10.8% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 16.46,
+        "btc_7d_change_pct": 5.62,
+        "divergence_pct": 10.84
+      },
+      "outcome_1d": 2.68,
+      "outcome_3d": 6.5,
+      "outcome_5d": 4.0,
+      "outcome_7d": 15.12,
+      "outcome_14d": 12.37,
+      "outcome_abs_5d": 4.0
+    },
+    {
+      "date": "2025-04-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.616,
+      "description": "SOL outperforming BTC by 9.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.11,
+        "btc_7d_change_pct": 1.87,
+        "divergence_pct": 9.24
+      },
+      "outcome_1d": -0.59,
+      "outcome_3d": 2.24,
+      "outcome_5d": 10.38,
+      "outcome_7d": 13.16,
+      "outcome_14d": 11.91,
+      "outcome_abs_5d": 10.38
+    },
+    {
+      "date": "2025-04-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.494,
+      "description": "SOL outperforming BTC by 7.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 9.0,
+        "btc_7d_change_pct": 1.59,
+        "divergence_pct": 7.41
+      },
+      "outcome_1d": -1.43,
+      "outcome_3d": 6.42,
+      "outcome_5d": 9.1,
+      "outcome_7d": 6.74,
+      "outcome_14d": 4.93,
+      "outcome_abs_5d": 9.1
+    },
+    {
+      "date": "2025-04-20",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.3bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.28,
+        "price_change_3d_pct": 2.24
+      },
+      "outcome_1d": -0.94,
+      "outcome_3d": 9.65,
+      "outcome_5d": 9.47,
+      "outcome_7d": 7.38,
+      "outcome_14d": 4.45,
+      "outcome_abs_5d": 9.47
+    },
+    {
+      "date": "2025-04-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.39,
+      "description": "SOL outperforming BTC by 5.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.55,
+        "btc_7d_change_pct": 0.7,
+        "divergence_pct": 5.86
+      },
+      "outcome_1d": -0.94,
+      "outcome_3d": 9.65,
+      "outcome_5d": 9.47,
+      "outcome_7d": 7.38,
+      "outcome_14d": 4.45,
+      "outcome_abs_5d": 9.47
+    },
+    {
+      "date": "2025-04-21",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.5bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.54,
+        "price_change_3d_pct": 1.88
+      },
+      "outcome_1d": 8.98,
+      "outcome_3d": 11.73,
+      "outcome_5d": 9.31,
+      "outcome_7d": 8.28,
+      "outcome_14d": 7.4,
+      "outcome_abs_5d": 9.31
+    },
+    {
+      "date": "2025-05-09",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.357,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 2.97,
+      "outcome_3d": 0.82,
+      "outcome_5d": 2.25,
+      "outcome_7d": -3.08,
+      "outcome_14d": 0.71,
+      "outcome_abs_5d": 2.25
+    },
+    {
+      "date": "2025-05-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.691,
+      "description": "SOL outperforming BTC by 10.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 17.74,
+        "btc_7d_change_pct": 7.38,
+        "divergence_pct": 10.36
+      },
+      "outcome_1d": 2.97,
+      "outcome_3d": 0.82,
+      "outcome_5d": 2.25,
+      "outcome_7d": -3.08,
+      "outcome_14d": 0.71,
+      "outcome_abs_5d": 2.25
+    },
+    {
+      "date": "2025-05-10",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.42,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -2.64,
+      "outcome_3d": 3.28,
+      "outcome_5d": -4.92,
+      "outcome_7d": -6.69,
+      "outcome_14d": -1.11,
+      "outcome_abs_5d": 4.92
+    },
+    {
+      "date": "2025-05-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.835,
+      "description": "SOL outperforming BTC by 12.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 23.57,
+        "btc_7d_change_pct": 11.04,
+        "divergence_pct": 12.53
+      },
+      "outcome_1d": -2.64,
+      "outcome_3d": 3.28,
+      "outcome_5d": -4.92,
+      "outcome_7d": -6.69,
+      "outcome_14d": -1.11,
+      "outcome_abs_5d": 4.92
+    },
+    {
+      "date": "2025-05-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.549,
+      "description": "SOL outperforming BTC by 8.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 18.11,
+        "btc_7d_change_pct": 9.87,
+        "divergence_pct": 8.24
+      },
+      "outcome_1d": 0.57,
+      "outcome_3d": 1.99,
+      "outcome_5d": -3.32,
+      "outcome_7d": 0.09,
+      "outcome_14d": 1.49,
+      "outcome_abs_5d": 3.32
+    },
+    {
+      "date": "2025-05-12",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.325,
+        "range_position_14d": 0.891
+      },
+      "outcome_1d": 5.48,
+      "outcome_3d": -2.9,
+      "outcome_5d": -4.71,
+      "outcome_7d": -4.21,
+      "outcome_14d": 0.44,
+      "outcome_abs_5d": 4.71
+    },
+    {
+      "date": "2025-05-12",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.83,
+      "description": "SOL outperforming BTC by 12.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 18.61,
+        "btc_7d_change_pct": 6.16,
+        "divergence_pct": 12.45
+      },
+      "outcome_1d": 5.48,
+      "outcome_3d": -2.9,
+      "outcome_5d": -4.71,
+      "outcome_7d": -4.21,
+      "outcome_14d": 0.44,
+      "outcome_abs_5d": 4.71
+    },
+    {
+      "date": "2025-05-13",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.512,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -3.86,
+      "outcome_3d": -8.86,
+      "outcome_5d": -5.65,
+      "outcome_7d": -8.23,
+      "outcome_14d": -3.79,
+      "outcome_abs_5d": 5.65
+    },
+    {
+      "date": "2025-05-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 17.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 24.71,
+        "btc_7d_change_pct": 7.3,
+        "divergence_pct": 17.41
+      },
+      "outcome_1d": -3.86,
+      "outcome_3d": -8.86,
+      "outcome_5d": -5.65,
+      "outcome_7d": -8.23,
+      "outcome_14d": -3.79,
+      "outcome_abs_5d": 5.65
+    },
+    {
+      "date": "2025-05-14",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.557,
+        "range_position_14d": 0.822
+      },
+      "outcome_1d": -4.25,
+      "outcome_3d": -6.03,
+      "outcome_5d": -5.55,
+      "outcome_7d": -1.74,
+      "outcome_14d": -2.49,
+      "outcome_abs_5d": 5.55
+    },
+    {
+      "date": "2025-05-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.478,
+      "description": "SOL outperforming BTC by 7.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.44,
+        "btc_7d_change_pct": 0.28,
+        "divergence_pct": 7.17
+      },
+      "outcome_1d": -4.25,
+      "outcome_3d": -6.03,
+      "outcome_5d": -5.55,
+      "outcome_7d": -1.74,
+      "outcome_14d": -2.49,
+      "outcome_abs_5d": 5.55
+    },
+    {
+      "date": "2025-05-15",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.351,
+        "price_change_7d_pct": -2.1
+      },
+      "outcome_1d": -1.0,
+      "outcome_3d": 2.49,
+      "outcome_5d": -0.31,
+      "outcome_7d": 6.24,
+      "outcome_14d": -1.45,
+      "outcome_abs_5d": 0.31
+    },
+    {
+      "date": "2025-05-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.708,
+      "description": "SOL underperforming BTC by 10.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.19,
+        "btc_7d_change_pct": 1.42,
+        "divergence_pct": -10.61
+      },
+      "outcome_1d": 1.05,
+      "outcome_3d": 7.69,
+      "outcome_5d": 5.44,
+      "outcome_7d": 4.85,
+      "outcome_14d": -5.97,
+      "outcome_abs_5d": 5.44
+    },
+    {
+      "date": "2025-05-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.518,
+      "description": "SOL underperforming BTC by 7.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -4.55,
+        "btc_7d_change_pct": 3.22,
+        "divergence_pct": -7.77
+      },
+      "outcome_1d": 2.95,
+      "outcome_3d": 3.2,
+      "outcome_5d": 4.25,
+      "outcome_7d": 4.84,
+      "outcome_14d": -7.91,
+      "outcome_abs_5d": 4.25
+    },
+    {
+      "date": "2025-05-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.515,
+      "description": "SOL underperforming BTC by 7.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.2,
+        "btc_7d_change_pct": -3.47,
+        "divergence_pct": -7.73
+      },
+      "outcome_1d": 0.17,
+      "outcome_3d": 0.42,
+      "outcome_5d": -1.89,
+      "outcome_7d": -5.32,
+      "outcome_14d": -4.86,
+      "outcome_abs_5d": 1.89
+    },
+    {
+      "date": "2025-05-31",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.463,
+      "description": "SOL underperforming BTC by 6.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -10.97,
+        "btc_7d_change_pct": -4.02,
+        "divergence_pct": -6.94
+      },
+      "outcome_1d": 0.79,
+      "outcome_3d": -0.79,
+      "outcome_5d": -7.76,
+      "outcome_7d": -4.07,
+      "outcome_14d": -7.54,
+      "outcome_abs_5d": 7.76
+    },
+    {
+      "date": "2025-06-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.427,
+      "description": "SOL underperforming BTC by 6.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.84,
+        "btc_7d_change_pct": -3.43,
+        "divergence_pct": -6.4
+      },
+      "outcome_1d": -0.55,
+      "outcome_3d": -2.83,
+      "outcome_5d": -6.22,
+      "outcome_7d": -3.32,
+      "outcome_14d": -3.04,
+      "outcome_abs_5d": 6.22
+    },
+    {
+      "date": "2025-06-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.562,
+      "description": "SOL underperforming BTC by 8.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.25,
+        "btc_7d_change_pct": -2.81,
+        "divergence_pct": -8.44
+      },
+      "outcome_1d": -1.03,
+      "outcome_3d": -7.99,
+      "outcome_5d": -4.3,
+      "outcome_7d": 2.75,
+      "outcome_14d": -3.93,
+      "outcome_abs_5d": 4.3
+    },
+    {
+      "date": "2025-06-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.51,
+      "description": "SOL underperforming BTC by 7.7% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -9.86,
+        "btc_7d_change_pct": -2.2,
+        "divergence_pct": -7.65
+      },
+      "outcome_1d": -1.28,
+      "outcome_3d": -4.73,
+      "outcome_5d": -1.78,
+      "outcome_7d": 6.34,
+      "outcome_14d": -4.95,
+      "outcome_abs_5d": 1.78
+    },
+    {
+      "date": "2025-06-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.483,
+      "description": "SOL underperforming BTC by 7.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.04,
+        "btc_7d_change_pct": -0.8,
+        "divergence_pct": -7.24
+      },
+      "outcome_1d": -5.82,
+      "outcome_3d": -2.05,
+      "outcome_5d": 5.17,
+      "outcome_7d": 5.03,
+      "outcome_14d": -4.5,
+      "outcome_abs_5d": 5.17
+    },
+    {
+      "date": "2025-06-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.349,
+      "description": "SOL underperforming BTC by 5.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -7.6,
+        "btc_7d_change_pct": -2.36,
+        "divergence_pct": -5.24
+      },
+      "outcome_1d": 2.47,
+      "outcome_3d": 5.64,
+      "outcome_5d": 14.38,
+      "outcome_7d": 5.56,
+      "outcome_14d": 1.86,
+      "outcome_abs_5d": 14.38
+    },
+    {
+      "date": "2025-06-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.349,
+      "description": "SOL underperforming BTC by 5.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -5.48,
+        "btc_7d_change_pct": -0.25,
+        "divergence_pct": -5.23
+      },
+      "outcome_1d": 1.49,
+      "outcome_3d": 8.98,
+      "outcome_5d": 8.83,
+      "outcome_7d": 0.48,
+      "outcome_14d": -5.27,
+      "outcome_abs_5d": 8.83
+    },
+    {
+      "date": "2025-06-13",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.539,
+        "price_change_7d_pct": -1.0
+      },
+      "outcome_1d": -2.65,
+      "outcome_3d": 1.4,
+      "outcome_5d": -1.51,
+      "outcome_7d": -5.72,
+      "outcome_14d": -4.37,
+      "outcome_abs_5d": 1.51
+    },
+    {
+      "date": "2025-06-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.373,
+      "description": "SOL underperforming BTC by 5.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.72,
+        "btc_7d_change_pct": -3.12,
+        "divergence_pct": -5.6
+      },
+      "outcome_1d": -2.08,
+      "outcome_3d": -2.44,
+      "outcome_5d": -10.13,
+      "outcome_7d": -4.07,
+      "outcome_14d": 2.75,
+      "outcome_abs_5d": 10.13
+    },
+    {
+      "date": "2025-06-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.545,
+      "description": "SOL underperforming BTC by 8.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.45,
+        "btc_7d_change_pct": -3.28,
+        "divergence_pct": -8.17
+      },
+      "outcome_1d": -2.72,
+      "outcome_3d": 7.76,
+      "outcome_5d": 2.72,
+      "outcome_7d": 11.32,
+      "outcome_14d": 8.97,
+      "outcome_abs_5d": 2.72
+    },
+    {
+      "date": "2025-06-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.474,
+      "description": "SOL underperforming BTC by 7.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -12.58,
+        "btc_7d_change_pct": -5.47,
+        "divergence_pct": -7.11
+      },
+      "outcome_1d": 9.73,
+      "outcome_3d": 9.01,
+      "outcome_5d": 7.88,
+      "outcome_7d": 16.38,
+      "outcome_14d": 15.28,
+      "outcome_abs_5d": 7.88
+    },
+    {
+      "date": "2025-06-23",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.314,
+        "price_change_7d_pct": -2.04
+      },
+      "outcome_1d": 0.95,
+      "outcome_3d": -3.77,
+      "outcome_5d": 4.29,
+      "outcome_7d": 7.11,
+      "outcome_14d": 2.98,
+      "outcome_abs_5d": 4.29
+    },
+    {
+      "date": "2025-06-24",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.361,
+        "price_change_7d_pct": -0.29
+      },
+      "outcome_1d": -1.6,
+      "outcome_3d": -2.61,
+      "outcome_5d": 5.06,
+      "outcome_7d": 0.65,
+      "outcome_14d": 3.94,
+      "outcome_abs_5d": 5.06
+    },
+    {
+      "date": "2025-06-28",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.545,
+      "description": "SOL outperforming BTC by 8.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 14.44,
+        "btc_7d_change_pct": 6.27,
+        "divergence_pct": 8.17
+      },
+      "outcome_1d": 1.69,
+      "outcome_3d": -2.57,
+      "outcome_5d": 1.05,
+      "outcome_7d": -2.12,
+      "outcome_14d": 6.6,
+      "outcome_abs_5d": 1.05
+    },
+    {
+      "date": "2025-06-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.341,
+      "description": "SOL outperforming BTC by 5.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.1,
+        "btc_7d_change_pct": 0.98,
+        "divergence_pct": 5.12
+      },
+      "outcome_1d": -5.13,
+      "outcome_3d": -1.6,
+      "outcome_5d": -4.69,
+      "outcome_7d": -3.85,
+      "outcome_14d": 4.76,
+      "outcome_abs_5d": 4.69
+    },
+    {
+      "date": "2025-07-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.516,
+      "description": "SOL outperforming BTC by 7.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 9.49,
+        "btc_7d_change_pct": 1.75,
+        "divergence_pct": 7.73
+      },
+      "outcome_1d": 0.03,
+      "outcome_3d": -3.1,
+      "outcome_5d": -2.26,
+      "outcome_7d": 3.12,
+      "outcome_14d": 14.03,
+      "outcome_abs_5d": 2.26
+    },
+    {
+      "date": "2025-07-16",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.522,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 1.31,
+      "outcome_3d": 1.91,
+      "outcome_5d": 12.72,
+      "outcome_7d": 9.08,
+      "outcome_14d": 2.33,
+      "outcome_abs_5d": 12.72
+    },
+    {
+      "date": "2025-07-17",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.559,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 0.77,
+      "outcome_3d": 3.15,
+      "outcome_5d": 16.93,
+      "outcome_7d": 3.96,
+      "outcome_14d": -2.15,
+      "outcome_abs_5d": 16.93
+    },
+    {
+      "date": "2025-07-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.436,
+      "description": "SOL outperforming BTC by 6.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.99,
+        "btc_7d_change_pct": 1.45,
+        "divergence_pct": 6.54
+      },
+      "outcome_1d": 0.77,
+      "outcome_3d": 3.15,
+      "outcome_5d": 16.93,
+      "outcome_7d": 3.96,
+      "outcome_14d": -2.15,
+      "outcome_abs_5d": 16.93
+    },
+    {
+      "date": "2025-07-18",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.784,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -0.17,
+      "outcome_3d": 10.41,
+      "outcome_5d": 6.84,
+      "outcome_7d": 5.32,
+      "outcome_14d": -8.28,
+      "outcome_abs_5d": 6.84
+    },
+    {
+      "date": "2025-07-18",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.657,
+      "description": "SOL outperforming BTC by 9.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 10.33,
+        "btc_7d_change_pct": 0.47,
+        "divergence_pct": 9.85
+      },
+      "outcome_1d": -0.17,
+      "outcome_3d": 10.41,
+      "outcome_5d": 6.84,
+      "outcome_7d": 5.32,
+      "outcome_14d": -8.28,
+      "outcome_abs_5d": 6.84
+    },
+    {
+      "date": "2025-07-19",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.482,
+        "range_position_14d": 0.989
+      },
+      "outcome_1d": 2.54,
+      "outcome_3d": 16.24,
+      "outcome_5d": 3.34,
+      "outcome_7d": 4.45,
+      "outcome_14d": -10.49,
+      "outcome_abs_5d": 3.34
+    },
+    {
+      "date": "2025-07-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.723,
+      "description": "SOL outperforming BTC by 10.8% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 9.82,
+        "btc_7d_change_pct": -1.02,
+        "divergence_pct": 10.84
+      },
+      "outcome_1d": 2.54,
+      "outcome_3d": 16.24,
+      "outcome_5d": 3.34,
+      "outcome_7d": 4.45,
+      "outcome_14d": -10.49,
+      "outcome_abs_5d": 3.34
+    },
+    {
+      "date": "2025-07-20",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.46,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 7.87,
+      "outcome_3d": 4.38,
+      "outcome_5d": 2.9,
+      "outcome_7d": 3.95,
+      "outcome_14d": -10.76,
+      "outcome_abs_5d": 2.9
+    },
+    {
+      "date": "2025-07-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.933,
+      "description": "SOL outperforming BTC by 14.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.88,
+        "btc_7d_change_pct": -2.12,
+        "divergence_pct": 14.0
+      },
+      "outcome_1d": 7.87,
+      "outcome_3d": 4.38,
+      "outcome_5d": 2.9,
+      "outcome_7d": 3.95,
+      "outcome_14d": -10.76,
+      "outcome_abs_5d": 2.9
+    },
+    {
+      "date": "2025-07-21",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.591,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 5.1,
+      "outcome_3d": -6.56,
+      "outcome_5d": -5.57,
+      "outcome_7d": -6.48,
+      "outcome_14d": -13.41,
+      "outcome_abs_5d": 5.57
+    },
+    {
+      "date": "2025-07-21",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 19.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 19.38,
+        "btc_7d_change_pct": -0.29,
+        "divergence_pct": 19.67
+      },
+      "outcome_1d": 5.1,
+      "outcome_3d": -6.56,
+      "outcome_5d": -5.57,
+      "outcome_7d": -6.48,
+      "outcome_14d": -13.41,
+      "outcome_abs_5d": 5.57
+    },
+    {
+      "date": "2025-07-22",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.978,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -7.92,
+      "outcome_3d": -9.23,
+      "outcome_5d": -8.3,
+      "outcome_7d": -11.82,
+      "outcome_14d": -20.28,
+      "outcome_abs_5d": 8.3
+    },
+    {
+      "date": "2025-07-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 17.3% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 18.46,
+        "btc_7d_change_pct": 1.11,
+        "divergence_pct": 17.34
+      },
+      "outcome_1d": -7.92,
+      "outcome_3d": -9.23,
+      "outcome_5d": -8.3,
+      "outcome_7d": -11.82,
+      "outcome_14d": -20.28,
+      "outcome_abs_5d": 8.3
+    },
+    {
+      "date": "2025-07-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.538,
+      "description": "SOL outperforming BTC by 8.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.67,
+        "btc_7d_change_pct": -0.4,
+        "divergence_pct": 8.07
+      },
+      "outcome_1d": -3.45,
+      "outcome_3d": -2.42,
+      "outcome_5d": -3.36,
+      "outcome_7d": -6.19,
+      "outcome_14d": -11.26,
+      "outcome_abs_5d": 3.36
+    },
+    {
+      "date": "2025-07-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.382,
+      "description": "SOL outperforming BTC by 5.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 5.51,
+        "btc_7d_change_pct": -0.23,
+        "divergence_pct": 5.74
+      },
+      "outcome_1d": -1.01,
+      "outcome_3d": -1.96,
+      "outcome_5d": -4.83,
+      "outcome_7d": -12.92,
+      "outcome_14d": -5.34,
+      "outcome_abs_5d": 4.83
+    },
+    {
+      "date": "2025-07-27",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.357,
+      "description": "SOL underperforming BTC by 5.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -3.63,
+        "btc_7d_change_pct": 1.73,
+        "divergence_pct": -5.36
+      },
+      "outcome_1d": -2.96,
+      "outcome_3d": -5.8,
+      "outcome_5d": -13.8,
+      "outcome_7d": -14.15,
+      "outcome_14d": -3.17,
+      "outcome_abs_5d": 13.8
+    },
+    {
+      "date": "2025-07-28",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.625,
+      "description": "SOL underperforming BTC by 9.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.02,
+        "btc_7d_change_pct": -1.64,
+        "divergence_pct": -9.38
+      },
+      "outcome_1d": -0.91,
+      "outcome_3d": -5.96,
+      "outcome_5d": -13.46,
+      "outcome_7d": -7.4,
+      "outcome_14d": -4.5,
+      "outcome_abs_5d": 13.46
+    },
+    {
+      "date": "2025-07-31",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.414,
+      "description": "SOL underperforming BTC by 6.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -7.81,
+        "btc_7d_change_pct": -1.6,
+        "divergence_pct": -6.21
+      },
+      "outcome_1d": -5.55,
+      "outcome_3d": -5.93,
+      "outcome_5d": -4.73,
+      "outcome_7d": 1.87,
+      "outcome_14d": 11.84,
+      "outcome_abs_5d": 4.73
+    },
+    {
+      "date": "2025-08-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.536,
+      "description": "SOL underperforming BTC by 8.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -12.03,
+        "btc_7d_change_pct": -3.99,
+        "divergence_pct": -8.04
+      },
+      "outcome_1d": -2.58,
+      "outcome_3d": 4.24,
+      "outcome_5d": 3.37,
+      "outcome_7d": 8.7,
+      "outcome_14d": 14.27,
+      "outcome_abs_5d": 3.37
+    },
+    {
+      "date": "2025-08-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.682,
+      "description": "SOL underperforming BTC by 10.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -16.02,
+        "btc_7d_change_pct": -5.79,
+        "divergence_pct": -10.22
+      },
+      "outcome_1d": 2.23,
+      "outcome_3d": 3.53,
+      "outcome_5d": 10.7,
+      "outcome_7d": 13.57,
+      "outcome_14d": 19.72,
+      "outcome_abs_5d": 10.7
+    },
+    {
+      "date": "2025-08-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.553,
+      "description": "SOL underperforming BTC by 8.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.53,
+        "btc_7d_change_pct": -3.24,
+        "divergence_pct": -8.3
+      },
+      "outcome_1d": 4.67,
+      "outcome_3d": 3.8,
+      "outcome_5d": 9.15,
+      "outcome_7d": 12.79,
+      "outcome_14d": 17.99,
+      "outcome_abs_5d": 9.15
+    },
+    {
+      "date": "2025-08-08",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.526,
+      "description": "SOL outperforming BTC by 7.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.58,
+        "btc_7d_change_pct": 3.68,
+        "divergence_pct": 7.89
+      },
+      "outcome_1d": 1.79,
+      "outcome_3d": -1.1,
+      "outcome_5d": 14.02,
+      "outcome_7d": 5.12,
+      "outcome_14d": 13.46,
+      "outcome_abs_5d": 14.02
+    },
+    {
+      "date": "2025-08-09",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.608,
+      "description": "SOL outperforming BTC by 9.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 11.1,
+        "btc_7d_change_pct": 1.98,
+        "divergence_pct": 9.12
+      },
+      "outcome_1d": 1.52,
+      "outcome_3d": 6.52,
+      "outcome_5d": 7.01,
+      "outcome_7d": 5.42,
+      "outcome_14d": 13.38,
+      "outcome_abs_5d": 7.01
+    },
+    {
+      "date": "2025-08-12",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.639,
+      "description": "SOL outperforming BTC by 9.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 14.01,
+        "btc_7d_change_pct": 4.42,
+        "divergence_pct": 9.59
+      },
+      "outcome_1d": 5.16,
+      "outcome_3d": -3.04,
+      "outcome_5d": -0.3,
+      "outcome_7d": -8.09,
+      "outcome_14d": 2.17,
+      "outcome_abs_5d": 0.3
+    },
+    {
+      "date": "2025-08-13",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.685,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -4.47,
+      "outcome_3d": -5.89,
+      "outcome_5d": -9.24,
+      "outcome_7d": -6.77,
+      "outcome_14d": 0.65,
+      "outcome_abs_5d": 9.24
+    },
+    {
+      "date": "2025-08-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.663,
+      "description": "SOL outperforming BTC by 9.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 14.92,
+        "btc_7d_change_pct": 4.98,
+        "divergence_pct": 9.94
+      },
+      "outcome_1d": -4.47,
+      "outcome_3d": -5.89,
+      "outcome_5d": -9.24,
+      "outcome_7d": -6.77,
+      "outcome_14d": 0.65,
+      "outcome_abs_5d": 9.24
+    },
+    {
+      "date": "2025-08-14",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.183,
+        "range_position_14d": 0.791
+      },
+      "outcome_1d": -3.49,
+      "outcome_3d": -0.76,
+      "outcome_5d": -8.51,
+      "outcome_7d": -6.4,
+      "outcome_14d": 11.34,
+      "outcome_abs_5d": 8.51
+    },
+    {
+      "date": "2025-08-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.498,
+      "description": "SOL outperforming BTC by 7.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 8.92,
+        "btc_7d_change_pct": 1.46,
+        "divergence_pct": 7.47
+      },
+      "outcome_1d": -3.49,
+      "outcome_3d": -0.76,
+      "outcome_5d": -8.51,
+      "outcome_7d": -6.4,
+      "outcome_14d": 11.34,
+      "outcome_abs_5d": 8.51
+    },
+    {
+      "date": "2025-08-16",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.472,
+        "range_position_14d": 0.7
+      },
+      "outcome_1d": 0.74,
+      "outcome_3d": -7.13,
+      "outcome_5d": -4.99,
+      "outcome_7d": 7.55,
+      "outcome_14d": 6.85,
+      "outcome_abs_5d": 4.99
+    },
+    {
+      "date": "2025-08-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.359,
+      "description": "SOL outperforming BTC by 5.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 3.84,
+        "btc_7d_change_pct": -1.54,
+        "divergence_pct": 5.38
+      },
+      "outcome_1d": 0.74,
+      "outcome_3d": -7.13,
+      "outcome_5d": -4.99,
+      "outcome_7d": 7.55,
+      "outcome_14d": 6.85,
+      "outcome_abs_5d": 4.99
+    },
+    {
+      "date": "2025-08-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.689,
+      "description": "SOL outperforming BTC by 10.3% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 9.3,
+        "btc_7d_change_pct": -1.03,
+        "divergence_pct": 10.34
+      },
+      "outcome_1d": -4.26,
+      "outcome_3d": -1.66,
+      "outcome_5d": 4.96,
+      "outcome_7d": 7.75,
+      "outcome_14d": 4.98,
+      "outcome_abs_5d": 4.96
+    },
+    {
+      "date": "2025-08-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.415,
+      "description": "SOL outperforming BTC by 6.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 5.74,
+        "btc_7d_change_pct": -0.48,
+        "divergence_pct": 6.22
+      },
+      "outcome_1d": 1.71,
+      "outcome_3d": -6.69,
+      "outcome_5d": 1.15,
+      "outcome_7d": 2.24,
+      "outcome_14d": 1.37,
+      "outcome_abs_5d": 1.15
+    },
+    {
+      "date": "2025-08-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.57,
+      "description": "SOL outperforming BTC by 8.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.76,
+        "btc_7d_change_pct": -1.78,
+        "divergence_pct": 8.54
+      },
+      "outcome_1d": 0.93,
+      "outcome_3d": -4.01,
+      "outcome_5d": 5.09,
+      "outcome_7d": -0.65,
+      "outcome_14d": -1.9,
+      "outcome_abs_5d": 5.09
+    },
+    {
+      "date": "2025-08-24",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.393,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -9.1,
+      "outcome_3d": -1.47,
+      "outcome_5d": -0.4,
+      "outcome_7d": -2.57,
+      "outcome_14d": 0.19,
+      "outcome_abs_5d": 0.4
+    },
+    {
+      "date": "2025-08-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.997,
+      "description": "SOL outperforming BTC by 15.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 12.55,
+        "btc_7d_change_pct": -2.41,
+        "divergence_pct": 14.96
+      },
+      "outcome_1d": -9.1,
+      "outcome_3d": -1.47,
+      "outcome_5d": -0.4,
+      "outcome_7d": -2.57,
+      "outcome_14d": 0.19,
+      "outcome_abs_5d": 0.4
+    },
+    {
+      "date": "2025-08-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.577,
+      "description": "SOL outperforming BTC by 8.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.25,
+        "btc_7d_change_pct": -2.41,
+        "divergence_pct": 8.66
+      },
+      "outcome_1d": 4.63,
+      "outcome_3d": 14.54,
+      "outcome_5d": 8.29,
+      "outcome_7d": 5.39,
+      "outcome_14d": 14.38,
+      "outcome_abs_5d": 8.29
+    },
+    {
+      "date": "2025-08-26",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.454,
+        "range_position_14d": 0.661
+      },
+      "outcome_1d": 3.6,
+      "outcome_3d": 4.72,
+      "outcome_5d": 2.45,
+      "outcome_7d": 7.02,
+      "outcome_14d": 10.9,
+      "outcome_abs_5d": 2.45
+    },
+    {
+      "date": "2025-08-26",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.426,
+      "description": "SOL outperforming BTC by 6.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 4.21,
+        "btc_7d_change_pct": -2.17,
+        "divergence_pct": 6.38
+      },
+      "outcome_1d": 3.6,
+      "outcome_3d": 4.72,
+      "outcome_5d": 2.45,
+      "outcome_7d": 7.02,
+      "outcome_14d": 10.9,
+      "outcome_abs_5d": 2.45
+    },
+    {
+      "date": "2025-08-27",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.529,
+        "range_position_14d": 0.898
+      },
+      "outcome_1d": 5.67,
+      "outcome_3d": -0.1,
+      "outcome_5d": -2.77,
+      "outcome_7d": 3.89,
+      "outcome_14d": 10.44,
+      "outcome_abs_5d": 2.77
+    },
+    {
+      "date": "2025-08-27",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.91,
+      "description": "SOL outperforming BTC by 13.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 12.57,
+        "btc_7d_change_pct": -1.08,
+        "divergence_pct": 13.65
+      },
+      "outcome_1d": 5.67,
+      "outcome_3d": -0.1,
+      "outcome_5d": -2.77,
+      "outcome_7d": 3.89,
+      "outcome_14d": 10.44,
+      "outcome_abs_5d": 2.77
+    },
+    {
+      "date": "2025-08-28",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.43,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -4.35,
+      "outcome_3d": -6.43,
+      "outcome_5d": -2.25,
+      "outcome_7d": -5.65,
+      "outcome_14d": 6.71,
+      "outcome_abs_5d": 2.25
+    },
+    {
+      "date": "2025-08-28",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.706,
+      "description": "SOL outperforming BTC by 10.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 6.88,
+        "btc_7d_change_pct": -3.7,
+        "divergence_pct": 10.58
+      },
+      "outcome_1d": -4.35,
+      "outcome_3d": -6.43,
+      "outcome_5d": -2.25,
+      "outcome_7d": -5.65,
+      "outcome_14d": 6.71,
+      "outcome_abs_5d": 2.25
+    },
+    {
+      "date": "2025-08-29",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.7,
+        "price_change_7d_pct": 0.52
+      },
+      "outcome_1d": -1.17,
+      "outcome_3d": -3.81,
+      "outcome_5d": 2.78,
+      "outcome_7d": -0.85,
+      "outcome_14d": 18.15,
+      "outcome_abs_5d": 2.78
+    },
+    {
+      "date": "2025-08-29",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.7,
+        "range_position_14d": 0.756
+      },
+      "outcome_1d": -1.17,
+      "outcome_3d": -3.81,
+      "outcome_5d": 2.78,
+      "outcome_7d": -0.85,
+      "outcome_14d": 18.15,
+      "outcome_abs_5d": 2.78
+    },
+    {
+      "date": "2025-08-29",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.439,
+      "description": "SOL outperforming BTC by 6.6% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 0.52,
+        "btc_7d_change_pct": -6.07,
+        "divergence_pct": 6.58
+      },
+      "outcome_1d": -1.17,
+      "outcome_3d": -3.81,
+      "outcome_5d": 2.78,
+      "outcome_7d": -0.85,
+      "outcome_14d": 18.15,
+      "outcome_abs_5d": 2.78
+    },
+    {
+      "date": "2025-08-30",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.349,
+        "price_change_7d_pct": -1.56
+      },
+      "outcome_1d": -1.02,
+      "outcome_3d": 3.4,
+      "outcome_5d": -0.2,
+      "outcome_7d": -1.26,
+      "outcome_14d": 19.61,
+      "outcome_abs_5d": 0.2
+    },
+    {
+      "date": "2025-08-30",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.349,
+        "range_position_14d": 0.694
+      },
+      "outcome_1d": -1.02,
+      "outcome_3d": 3.4,
+      "outcome_5d": -0.2,
+      "outcome_7d": -1.26,
+      "outcome_14d": 19.61,
+      "outcome_abs_5d": 0.2
+    },
+    {
+      "date": "2025-08-31",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.593,
+      "description": "SOL outperforming BTC by 8.9% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.18,
+        "btc_7d_change_pct": -1.7,
+        "divergence_pct": 8.89
+      },
+      "outcome_1d": -1.67,
+      "outcome_3d": 5.06,
+      "outcome_5d": 1.36,
+      "outcome_7d": 2.84,
+      "outcome_14d": 19.54,
+      "outcome_abs_5d": 1.36
+    },
+    {
+      "date": "2025-09-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.522,
+      "description": "SOL outperforming BTC by 7.8% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 10.77,
+        "btc_7d_change_pct": 2.94,
+        "divergence_pct": 7.83
+      },
+      "outcome_1d": 2.11,
+      "outcome_3d": 8.19,
+      "outcome_5d": 4.58,
+      "outcome_7d": 9.28,
+      "outcome_14d": -5.55,
+      "outcome_abs_5d": 4.58
+    },
+    {
+      "date": "2025-09-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.542,
+      "description": "SOL outperforming BTC by 8.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 12.52,
+        "btc_7d_change_pct": 4.39,
+        "divergence_pct": 8.13
+      },
+      "outcome_1d": 5.9,
+      "outcome_3d": 4.82,
+      "outcome_5d": 3.56,
+      "outcome_7d": 8.19,
+      "outcome_14d": -15.74,
+      "outcome_abs_5d": 3.56
+    },
+    {
+      "date": "2025-09-12",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 1.0,
+      "description": "SOL outperforming BTC by 15.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 21.06,
+        "btc_7d_change_pct": 5.34,
+        "divergence_pct": 15.73
+      },
+      "outcome_1d": 0.05,
+      "outcome_3d": -3.29,
+      "outcome_5d": 1.06,
+      "outcome_7d": -1.53,
+      "outcome_14d": -15.3,
+      "outcome_abs_5d": 1.06
+    },
+    {
+      "date": "2025-09-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.878,
+      "description": "SOL outperforming BTC by 13.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 17.51,
+        "btc_7d_change_pct": 4.34,
+        "divergence_pct": 13.16
+      },
+      "outcome_1d": -1.07,
+      "outcome_3d": -2.26,
+      "outcome_5d": 2.11,
+      "outcome_7d": -1.19,
+      "outcome_14d": -16.05,
+      "outcome_abs_5d": 2.11
+    },
+    {
+      "date": "2025-09-14",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.608,
+      "description": "SOL outperforming BTC by 9.1% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 12.02,
+        "btc_7d_change_pct": 2.91,
+        "divergence_pct": 9.11
+      },
+      "outcome_1d": -2.29,
+      "outcome_3d": 2.1,
+      "outcome_5d": -0.51,
+      "outcome_7d": -1.49,
+      "outcome_14d": -12.08,
+      "outcome_abs_5d": 0.51
+    },
+    {
+      "date": "2025-09-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.413,
+      "description": "SOL outperforming BTC by 6.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.02,
+        "btc_7d_change_pct": 0.82,
+        "divergence_pct": 6.2
+      },
+      "outcome_1d": 1.09,
+      "outcome_3d": -2.17,
+      "outcome_5d": -9.95,
+      "outcome_7d": -13.57,
+      "outcome_14d": -9.29,
+      "outcome_abs_5d": 9.95
+    },
+    {
+      "date": "2025-09-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.605,
+      "description": "SOL underperforming BTC by 9.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -12.89,
+        "btc_7d_change_pct": -3.82,
+        "divergence_pct": -9.08
+      },
+      "outcome_1d": -0.77,
+      "outcome_3d": -3.78,
+      "outcome_5d": -1.13,
+      "outcome_7d": -2.15,
+      "outcome_14d": 3.17,
+      "outcome_abs_5d": 1.13
+    },
+    {
+      "date": "2025-09-24",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.753,
+      "description": "SOL underperforming BTC by 11.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.5,
+        "btc_7d_change_pct": -3.22,
+        "divergence_pct": -11.29
+      },
+      "outcome_1d": -8.91,
+      "outcome_3d": -3.83,
+      "outcome_5d": 0.58,
+      "outcome_7d": 4.95,
+      "outcome_14d": 8.23,
+      "outcome_abs_5d": 0.58
+    },
+    {
+      "date": "2025-09-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.898,
+      "description": "SOL underperforming BTC by 13.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -19.2,
+        "btc_7d_change_pct": -5.74,
+        "divergence_pct": -13.46
+      },
+      "outcome_1d": 6.46,
+      "outcome_3d": 9.38,
+      "outcome_5d": 8.26,
+      "outcome_7d": 21.82,
+      "outcome_14d": 14.62,
+      "outcome_abs_5d": 8.26
+    },
+    {
+      "date": "2025-09-26",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.608,
+      "description": "SOL underperforming BTC by 9.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.32,
+        "btc_7d_change_pct": -5.21,
+        "divergence_pct": -9.11
+      },
+      "outcome_1d": -0.83,
+      "outcome_3d": 3.72,
+      "outcome_5d": 8.22,
+      "outcome_7d": 13.48,
+      "outcome_14d": -7.98,
+      "outcome_abs_5d": 8.22
+    },
+    {
+      "date": "2025-09-27",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.601,
+      "description": "SOL underperforming BTC by 9.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.85,
+        "btc_7d_change_pct": -4.83,
+        "divergence_pct": -9.02
+      },
+      "outcome_1d": 3.61,
+      "outcome_3d": 2.54,
+      "outcome_5d": 15.38,
+      "outcome_7d": 11.99,
+      "outcome_14d": -12.64,
+      "outcome_abs_5d": 15.38
+    },
+    {
+      "date": "2025-10-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.427,
+      "description": "SOL outperforming BTC by 6.4% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 15.21,
+        "btc_7d_change_pct": 8.81,
+        "divergence_pct": 6.4
+      },
+      "outcome_1d": 5.73,
+      "outcome_3d": 2.62,
+      "outcome_5d": 4.64,
+      "outcome_7d": 3.13,
+      "outcome_14d": -12.7,
+      "outcome_abs_5d": 4.64
+    },
+    {
+      "date": "2025-10-10",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.628,
+      "description": "SOL underperforming BTC by 9.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -17.15,
+        "btc_7d_change_pct": -7.72,
+        "divergence_pct": -9.42
+      },
+      "outcome_1d": -5.85,
+      "outcome_3d": 10.57,
+      "outcome_5d": 2.67,
+      "outcome_7d": -3.63,
+      "outcome_14d": 2.5,
+      "outcome_abs_5d": 2.67
+    },
+    {
+      "date": "2025-10-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.794,
+      "description": "SOL underperforming BTC by 11.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -22.23,
+        "btc_7d_change_pct": -10.33,
+        "divergence_pct": -11.9
+      },
+      "outcome_1d": 10.9,
+      "outcome_3d": 13.89,
+      "outcome_5d": 3.95,
+      "outcome_7d": 5.52,
+      "outcome_14d": 9.02,
+      "outcome_abs_5d": 3.95
+    },
+    {
+      "date": "2025-10-12",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.495,
+      "description": "SOL underperforming BTC by 7.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.16,
+        "btc_7d_change_pct": -7.73,
+        "divergence_pct": -7.43
+      },
+      "outcome_1d": 5.9,
+      "outcome_3d": -1.66,
+      "outcome_5d": -7.7,
+      "outcome_7d": -4.71,
+      "outcome_14d": 1.44,
+      "outcome_abs_5d": 7.7
+    },
+    {
+      "date": "2025-10-13",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-3.0bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -2.97,
+        "price_change_3d_pct": 10.57
+      },
+      "outcome_1d": -3.03,
+      "outcome_3d": -11.49,
+      "outcome_5d": -10.16,
+      "outcome_7d": -9.14,
+      "outcome_14d": -4.86,
+      "outcome_abs_5d": 10.16
+    },
+    {
+      "date": "2025-10-16",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.363,
+        "price_change_7d_pct": -2.13
+      },
+      "outcome_1d": -1.53,
+      "outcome_3d": 1.67,
+      "outcome_5d": 0.47,
+      "outcome_7d": 3.54,
+      "outcome_14d": -0.1,
+      "outcome_abs_5d": 0.47
+    },
+    {
+      "date": "2025-10-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.416,
+      "description": "SOL outperforming BTC by 6.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 2.37,
+        "btc_7d_change_pct": -3.88,
+        "divergence_pct": 6.24
+      },
+      "outcome_1d": 3.08,
+      "outcome_3d": 4.25,
+      "outcome_5d": -1.04,
+      "outcome_7d": 6.36,
+      "outcome_14d": 2.81,
+      "outcome_abs_5d": 1.04
+    },
+    {
+      "date": "2025-11-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.592,
+      "description": "SOL underperforming BTC by 8.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.51,
+        "btc_7d_change_pct": -5.62,
+        "divergence_pct": -8.89
+      },
+      "outcome_1d": -6.64,
+      "outcome_3d": -6.52,
+      "outcome_5d": -4.86,
+      "outcome_7d": 0.75,
+      "outcome_14d": -21.2,
+      "outcome_abs_5d": 4.86
+    },
+    {
+      "date": "2025-11-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.819,
+      "description": "SOL underperforming BTC by 12.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -20.08,
+        "btc_7d_change_pct": -7.79,
+        "divergence_pct": -12.29
+      },
+      "outcome_1d": 4.74,
+      "outcome_3d": 4.32,
+      "outcome_5d": 6.12,
+      "outcome_7d": -0.31,
+      "outcome_14d": -9.28,
+      "outcome_abs_5d": 6.12
+    },
+    {
+      "date": "2025-11-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.533,
+      "description": "SOL underperforming BTC by 8.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -12.08,
+        "btc_7d_change_pct": -4.09,
+        "divergence_pct": -7.99
+      },
+      "outcome_1d": -4.41,
+      "outcome_3d": -2.71,
+      "outcome_5d": 3.03,
+      "outcome_7d": -5.55,
+      "outcome_14d": -15.67,
+      "outcome_abs_5d": 3.03
+    },
+    {
+      "date": "2025-11-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.634,
+      "description": "SOL underperforming BTC by 9.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -17.07,
+        "btc_7d_change_pct": -7.55,
+        "divergence_pct": -9.51
+      },
+      "outcome_1d": 4.19,
+      "outcome_3d": 5.99,
+      "outcome_5d": -0.43,
+      "outcome_7d": -6.78,
+      "outcome_14d": -13.99,
+      "outcome_abs_5d": 0.43
+    },
+    {
+      "date": "2025-11-07",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.468,
+      "description": "SOL underperforming BTC by 7.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -13.19,
+        "btc_7d_change_pct": -6.18,
+        "divergence_pct": -7.02
+      },
+      "outcome_1d": -2.31,
+      "outcome_3d": 3.45,
+      "outcome_5d": -5.16,
+      "outcome_7d": -14.17,
+      "outcome_14d": -20.49,
+      "outcome_abs_5d": 5.16
+    },
+    {
+      "date": "2025-11-08",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.559,
+      "description": "SOL underperforming BTC by 8.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.86,
+        "btc_7d_change_pct": -7.47,
+        "divergence_pct": -8.39
+      },
+      "outcome_1d": 4.14,
+      "outcome_3d": -2.17,
+      "outcome_5d": -8.41,
+      "outcome_7d": -11.67,
+      "outcome_14d": -19.27,
+      "outcome_abs_5d": 8.41
+    },
+    {
+      "date": "2025-11-13",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.466,
+      "description": "SOL underperforming BTC by 7.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -10.53,
+        "btc_7d_change_pct": -3.54,
+        "divergence_pct": -6.99
+      },
+      "outcome_1d": -4.07,
+      "outcome_3d": -5.26,
+      "outcome_5d": -2.8,
+      "outcome_7d": -7.73,
+      "outcome_14d": -2.65,
+      "outcome_abs_5d": 2.8
+    },
+    {
+      "date": "2025-11-15",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.429,
+      "description": "SOL underperforming BTC by 6.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -15.18,
+        "btc_7d_change_pct": -8.75,
+        "divergence_pct": -6.43
+      },
+      "outcome_1d": -1.76,
+      "outcome_3d": 0.79,
+      "outcome_5d": -4.32,
+      "outcome_7d": -8.61,
+      "outcome_14d": -2.57,
+      "outcome_abs_5d": 4.32
+    },
+    {
+      "date": "2025-11-16",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.466,
+      "description": "SOL underperforming BTC by 7.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -18.06,
+        "btc_7d_change_pct": -11.08,
+        "divergence_pct": -6.98
+      },
+      "outcome_1d": -4.55,
+      "outcome_3d": -0.11,
+      "outcome_5d": -6.19,
+      "outcome_7d": -4.76,
+      "outcome_14d": -2.62,
+      "outcome_abs_5d": 6.19
+    },
+    {
+      "date": "2025-11-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.37,
+      "description": "SOL outperforming BTC by 5.5% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": -0.22,
+        "btc_7d_change_pct": -5.77,
+        "divergence_pct": 5.55
+      },
+      "outcome_1d": 6.02,
+      "outcome_3d": 9.55,
+      "outcome_5d": 5.22,
+      "outcome_7d": 2.25,
+      "outcome_14d": 1.33,
+      "outcome_abs_5d": 5.22
+    },
+    {
+      "date": "2025-11-25",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.398,
+      "description": "SOL outperforming BTC by 6.0% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 1.45,
+        "btc_7d_change_pct": -4.53,
+        "divergence_pct": 5.97
+      },
+      "outcome_1d": 2.96,
+      "outcome_3d": -1.11,
+      "outcome_5d": -3.9,
+      "outcome_7d": -0.15,
+      "outcome_14d": -0.73,
+      "outcome_abs_5d": 3.9
+    },
+    {
+      "date": "2025-11-30",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.395,
+      "description": "SOL underperforming BTC by 5.9% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -3.55,
+        "btc_7d_change_pct": 2.37,
+        "divergence_pct": -5.93
+      },
+      "outcome_1d": -5.11,
+      "outcome_3d": 8.41,
+      "outcome_5d": -0.12,
+      "outcome_7d": -0.9,
+      "outcome_14d": -3.06,
+      "outcome_abs_5d": 0.12
+    },
+    {
+      "date": "2025-12-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.508,
+      "description": "SOL underperforming BTC by 7.6% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.81,
+        "btc_7d_change_pct": -1.19,
+        "divergence_pct": -7.62
+      },
+      "outcome_1d": 9.5,
+      "outcome_3d": 9.78,
+      "outcome_5d": 4.4,
+      "outcome_7d": 5.21,
+      "outcome_14d": 0.88,
+      "outcome_abs_5d": 4.4
+    },
+    {
+      "date": "2026-01-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.416,
+      "description": "SOL outperforming BTC by 6.2% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 13.32,
+        "btc_7d_change_pct": 7.09,
+        "divergence_pct": 6.24
+      },
+      "outcome_1d": -3.38,
+      "outcome_3d": -3.71,
+      "outcome_5d": -1.08,
+      "outcome_7d": 3.11,
+      "outcome_14d": -10.89,
+      "outcome_abs_5d": 1.08
+    },
+    {
+      "date": "2026-01-07",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.464,
+        "range_position_14d": 0.774
+      },
+      "outcome_1d": 1.46,
+      "outcome_3d": -0.44,
+      "outcome_5d": 2.05,
+      "outcome_7d": 7.65,
+      "outcome_14d": -5.01,
+      "outcome_abs_5d": 2.05
+    },
+    {
+      "date": "2026-01-08",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.444,
+        "range_position_14d": 0.853
+      },
+      "outcome_1d": -1.78,
+      "outcome_3d": 0.9,
+      "outcome_5d": 5.18,
+      "outcome_7d": 2.97,
+      "outcome_14d": -7.17,
+      "outcome_abs_5d": 5.18
+    },
+    {
+      "date": "2026-01-13",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.418,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": 0.87,
+      "outcome_3d": -0.4,
+      "outcome_5d": -5.23,
+      "outcome_7d": -13.58,
+      "outcome_14d": -12.65,
+      "outcome_abs_5d": 5.23
+    },
+    {
+      "date": "2026-01-14",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.616,
+        "range_position_14d": 1.0
+      },
+      "outcome_1d": -2.94,
+      "outcome_3d": -2.05,
+      "outcome_5d": -9.08,
+      "outcome_7d": -11.76,
+      "outcome_14d": -14.67,
+      "outcome_abs_5d": 9.08
+    },
+    {
+      "date": "2026-01-15",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 1.468,
+        "range_position_14d": 0.701
+      },
+      "outcome_1d": 1.73,
+      "outcome_3d": -3.2,
+      "outcome_5d": -11.73,
+      "outcome_7d": -9.85,
+      "outcome_14d": -17.38,
+      "outcome_abs_5d": 11.73
+    },
+    {
+      "date": "2026-01-19",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.356,
+      "description": "SOL underperforming BTC by 5.3% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -8.29,
+        "btc_7d_change_pct": -2.94,
+        "divergence_pct": -5.35
+      },
+      "outcome_1d": -5.77,
+      "outcome_3d": -3.76,
+      "outcome_5d": -4.75,
+      "outcome_7d": -6.94,
+      "outcome_14d": -21.68,
+      "outcome_abs_5d": 4.75
+    },
+    {
+      "date": "2026-01-20",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.363,
+      "description": "SOL underperforming BTC by 5.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -14.33,
+        "btc_7d_change_pct": -8.89,
+        "divergence_pct": -5.44
+      },
+      "outcome_1d": 3.0,
+      "outcome_3d": 1.29,
+      "outcome_5d": -5.51,
+      "outcome_7d": 1.08,
+      "outcome_14d": -22.21,
+      "outcome_abs_5d": 5.51
+    },
+    {
+      "date": "2026-01-22",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.338,
+      "description": "SOL underperforming BTC by 5.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.38,
+        "btc_7d_change_pct": -6.32,
+        "divergence_pct": -5.06
+      },
+      "outcome_1d": -0.83,
+      "outcome_3d": -7.48,
+      "outcome_5d": -1.03,
+      "outcome_7d": -8.36,
+      "outcome_14d": -39.07,
+      "outcome_abs_5d": 1.03
+    },
+    {
+      "date": "2026-01-23",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.367,
+      "description": "SOL underperforming BTC by 5.5% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -11.41,
+        "btc_7d_change_pct": -5.9,
+        "divergence_pct": -5.51
+      },
+      "outcome_1d": -0.2,
+      "outcome_3d": -2.5,
+      "outcome_5d": -1.67,
+      "outcome_7d": -7.75,
+      "outcome_14d": -31.33,
+      "outcome_abs_5d": 1.67
+    },
+    {
+      "date": "2026-01-27",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (0.6bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": 0.61,
+        "oi_change_3d_pct": 4.59,
+        "price_change_3d_pct": 0.0,
+        "ls_ratio": 2.007
+      },
+      "outcome_1d": -1.46,
+      "outcome_3d": -7.56,
+      "outcome_5d": -20.75,
+      "outcome_7d": -23.04,
+      "outcome_14d": -34.71,
+      "outcome_abs_5d": 20.75
+    },
+    {
+      "date": "2026-01-28",
+      "setup_type": "LIQUIDATION_CASCADE_SETUP",
+      "strength": 0.5,
+      "description": "OI building + positive funding extreme + vol compressed",
+      "metrics": {
+        "funding_rate_bps": 0.6,
+        "avg_daily_vol_pct": 2.389,
+        "ls_ratio": 2.039
+      },
+      "outcome_1d": -6.03,
+      "outcome_3d": -15.74,
+      "outcome_5d": -16.55,
+      "outcome_7d": -26.56,
+      "outcome_14d": -36.69,
+      "outcome_abs_5d": 16.55
+    },
+    {
+      "date": "2026-01-30",
+      "setup_type": "LIQUIDATION_CASCADE_SETUP",
+      "strength": 0.5,
+      "description": "OI building + negative funding extreme + vol compressed",
+      "metrics": {
+        "oi_change_7d_pct": 10.52,
+        "funding_rate_bps": -1.06,
+        "avg_daily_vol_pct": 3.035,
+        "ls_ratio": 2.346
+      },
+      "outcome_1d": -10.18,
+      "outcome_3d": -11.04,
+      "outcome_5d": -21.72,
+      "outcome_7d": -25.56,
+      "outcome_14d": -28.23,
+      "outcome_abs_5d": 21.72
+    },
+    {
+      "date": "2026-01-30",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.1bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.06,
+        "oi_change_3d_pct": 7.59,
+        "price_change_3d_pct": -7.56,
+        "ls_ratio": 2.346
+      },
+      "outcome_1d": -10.18,
+      "outcome_3d": -11.04,
+      "outcome_5d": -21.72,
+      "outcome_7d": -25.56,
+      "outcome_14d": -28.23,
+      "outcome_abs_5d": 21.72
+    },
+    {
+      "date": "2026-01-30",
+      "setup_type": "LONG_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Positive funding (-1.1bps) + longs crowded near highs",
+      "metrics": {
+        "funding_rate_bps": -1.06,
+        "oi_change_7d_pct": 10.52,
+        "range_position_14d": 0.0,
+        "ls_ratio": 2.346
+      },
+      "outcome_1d": -10.18,
+      "outcome_3d": -11.04,
+      "outcome_5d": -21.72,
+      "outcome_7d": -25.56,
+      "outcome_14d": -28.23,
+      "outcome_abs_5d": 21.72
+    },
+    {
+      "date": "2026-01-31",
+      "setup_type": "LIQUIDATION_CASCADE_SETUP",
+      "strength": 0.5,
+      "description": "OI building + negative funding extreme + vol compressed",
+      "metrics": {
+        "oi_change_7d_pct": 11.87,
+        "funding_rate_bps": -1.17,
+        "avg_daily_vol_pct": 4.461,
+        "ls_ratio": 2.169
+      },
+      "outcome_1d": -4.55,
+      "outcome_3d": -7.31,
+      "outcome_5d": -25.85,
+      "outcome_7d": -16.97,
+      "outcome_14d": -16.54,
+      "outcome_abs_5d": 25.85
+    },
+    {
+      "date": "2026-01-31",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.2bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.17,
+        "oi_change_3d_pct": 8.86,
+        "price_change_3d_pct": -15.74,
+        "ls_ratio": 2.169
+      },
+      "outcome_1d": -4.55,
+      "outcome_3d": -7.31,
+      "outcome_5d": -25.85,
+      "outcome_7d": -16.97,
+      "outcome_14d": -16.54,
+      "outcome_abs_5d": 25.85
+    },
+    {
+      "date": "2026-01-31",
+      "setup_type": "LONG_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Positive funding (-1.2bps) + longs crowded near highs",
+      "metrics": {
+        "funding_rate_bps": -1.17,
+        "oi_change_7d_pct": 11.87,
+        "range_position_14d": 0.0,
+        "ls_ratio": 2.169
+      },
+      "outcome_1d": -4.55,
+      "outcome_3d": -7.31,
+      "outcome_5d": -25.85,
+      "outcome_7d": -16.97,
+      "outcome_14d": -16.54,
+      "outcome_abs_5d": 25.85
+    },
+    {
+      "date": "2026-02-01",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.401,
+      "description": "SOL underperforming BTC by 6.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -18.89,
+        "btc_7d_change_pct": -12.87,
+        "divergence_pct": -6.01
+      },
+      "outcome_1d": 3.76,
+      "outcome_3d": -8.68,
+      "outcome_5d": -13.17,
+      "outcome_7d": -13.64,
+      "outcome_14d": -14.47,
+      "outcome_abs_5d": 13.17
+    },
+    {
+      "date": "2026-02-02",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.161,
+        "price_change_7d_pct": -17.77,
+        "oi_change_7d_pct": -3.59
+      },
+      "outcome_1d": -6.41,
+      "outcome_3d": -25.13,
+      "outcome_5d": -16.17,
+      "outcome_7d": -16.98,
+      "outcome_14d": -17.28,
+      "outcome_abs_5d": 16.17
+    },
+    {
+      "date": "2026-02-02",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.161,
+        "range_position_14d": 0.132,
+        "oi_change_7d_pct": -3.59
+      },
+      "outcome_1d": -6.41,
+      "outcome_3d": -25.13,
+      "outcome_5d": -16.17,
+      "outcome_7d": -16.98,
+      "outcome_14d": -17.28,
+      "outcome_abs_5d": 16.17
+    },
+    {
+      "date": "2026-02-02",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.403,
+      "description": "SOL underperforming BTC by 6.0% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -17.77,
+        "btc_7d_change_pct": -11.72,
+        "divergence_pct": -6.05
+      },
+      "outcome_1d": -6.41,
+      "outcome_3d": -25.13,
+      "outcome_5d": -16.17,
+      "outcome_7d": -16.98,
+      "outcome_14d": -17.28,
+      "outcome_abs_5d": 16.17
+    },
+    {
+      "date": "2026-02-03",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.45,
+      "description": "SOL underperforming BTC by 6.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -21.9,
+        "btc_7d_change_pct": -15.14,
+        "divergence_pct": -6.76
+      },
+      "outcome_1d": -5.96,
+      "outcome_3d": -10.59,
+      "outcome_5d": -11.07,
+      "outcome_7d": -15.16,
+      "outcome_14d": -13.0,
+      "outcome_abs_5d": 11.07
+    },
+    {
+      "date": "2026-02-04",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-3.3bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -3.27,
+        "oi_change_3d_pct": 3.3,
+        "price_change_3d_pct": -8.68,
+        "ls_ratio": 1.754
+      },
+      "outcome_1d": -14.92,
+      "outcome_3d": -4.74,
+      "outcome_5d": -5.67,
+      "outcome_7d": -13.8,
+      "outcome_14d": -11.27,
+      "outcome_abs_5d": 5.67
+    },
+    {
+      "date": "2026-02-04",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.549,
+      "description": "SOL underperforming BTC by 8.2% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -21.84,
+        "btc_7d_change_pct": -13.61,
+        "divergence_pct": -8.23
+      },
+      "outcome_1d": -14.92,
+      "outcome_3d": -4.74,
+      "outcome_5d": -5.67,
+      "outcome_7d": -13.8,
+      "outcome_14d": -11.27,
+      "outcome_abs_5d": 5.67
+    },
+    {
+      "date": "2026-02-05",
+      "setup_type": "LONG_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Positive funding (-0.1bps) + longs crowded near highs",
+      "metrics": {
+        "funding_rate_bps": -0.14,
+        "oi_change_7d_pct": 8.3,
+        "range_position_14d": 0.0,
+        "ls_ratio": 1.693
+      },
+      "outcome_1d": 11.76,
+      "outcome_3d": 11.16,
+      "outcome_5d": 6.05,
+      "outcome_7d": 0.15,
+      "outcome_14d": 5.45,
+      "outcome_abs_5d": 6.05
+    },
+    {
+      "date": "2026-02-05",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.537,
+      "description": "SOL underperforming BTC by 8.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -33.4,
+        "btc_7d_change_pct": -25.34,
+        "divergence_pct": -8.05
+      },
+      "outcome_1d": 11.76,
+      "outcome_3d": 11.16,
+      "outcome_5d": 6.05,
+      "outcome_7d": 0.15,
+      "outcome_14d": 5.45,
+      "outcome_abs_5d": 6.05
+    },
+    {
+      "date": "2026-02-06",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-3.8bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -3.83,
+        "oi_change_3d_pct": 9.76,
+        "price_change_3d_pct": -10.59,
+        "ls_ratio": 1.438
+      },
+      "outcome_1d": 0.18,
+      "outcome_3d": -0.79,
+      "outcome_5d": -9.35,
+      "outcome_7d": -3.58,
+      "outcome_14d": -3.17,
+      "outcome_abs_5d": 9.35
+    },
+    {
+      "date": "2026-02-06",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.453,
+      "description": "SOL underperforming BTC by 6.8% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -17.12,
+        "btc_7d_change_pct": -10.33,
+        "divergence_pct": -6.79
+      },
+      "outcome_1d": 0.18,
+      "outcome_3d": -0.79,
+      "outcome_5d": -9.35,
+      "outcome_7d": -3.58,
+      "outcome_14d": -3.17,
+      "outcome_abs_5d": 9.35
+    },
+    {
+      "date": "2026-02-07",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.303,
+        "price_change_7d_pct": -13.01,
+        "oi_change_7d_pct": -5.39
+      },
+      "outcome_1d": -0.72,
+      "outcome_3d": -5.29,
+      "outcome_5d": -10.55,
+      "outcome_7d": 0.53,
+      "outcome_14d": -1.67,
+      "outcome_abs_5d": 10.55
+    },
+    {
+      "date": "2026-02-07",
+      "setup_type": "DISTRIBUTION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price near highs + OI declining (smart money exiting)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 2.303,
+        "range_position_14d": 0.192,
+        "oi_change_7d_pct": -5.39
+      },
+      "outcome_1d": -0.72,
+      "outcome_3d": -5.29,
+      "outcome_5d": -10.55,
+      "outcome_7d": 0.53,
+      "outcome_14d": -1.67,
+      "outcome_abs_5d": 10.55
+    },
+    {
+      "date": "2026-02-08",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-3.3bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -3.29,
+        "oi_change_3d_pct": -12.85,
+        "price_change_3d_pct": 11.16,
+        "ls_ratio": 1.22
+      },
+      "outcome_1d": -0.25,
+      "outcome_3d": -8.86,
+      "outcome_5d": -3.06,
+      "outcome_7d": -0.97,
+      "outcome_14d": -0.95,
+      "outcome_abs_5d": 3.06
+    },
+    {
+      "date": "2026-02-08",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.407,
+      "description": "SOL underperforming BTC by 6.1% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": -16.77,
+        "btc_7d_change_pct": -10.67,
+        "divergence_pct": -6.11
+      },
+      "outcome_1d": -0.25,
+      "outcome_3d": -8.86,
+      "outcome_5d": -3.06,
+      "outcome_7d": -0.97,
+      "outcome_14d": -0.95,
+      "outcome_abs_5d": 3.06
+    },
+    {
+      "date": "2026-02-09",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.2bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.21,
+        "oi_change_3d_pct": -11.16,
+        "price_change_3d_pct": -0.79,
+        "ls_ratio": 1.159
+      },
+      "outcome_1d": -4.36,
+      "outcome_3d": -9.67,
+      "outcome_5d": 1.51,
+      "outcome_7d": -0.36,
+      "outcome_14d": -0.7,
+      "outcome_abs_5d": 1.51
+    },
+    {
+      "date": "2026-02-11",
+      "setup_type": "ACCUMULATION",
+      "strength": 0.6666666666666666,
+      "description": "Volume elevated + price flat + OI declining (smart money positioning)",
+      "metrics": {
+        "vol_ratio_3d_vs_20d": 0.821,
+        "price_change_7d_pct": 1.32,
+        "oi_change_7d_pct": -5.62
+      },
+      "outcome_1d": -1.15,
+      "outcome_3d": 11.09,
+      "outcome_5d": 9.05,
+      "outcome_7d": 2.94,
+      "outcome_14d": 8.67,
+      "outcome_abs_5d": 9.05
+    },
+    {
+      "date": "2026-02-11",
+      "setup_type": "BTC_DIVERGENCE_SOL_WEAK",
+      "strength": 0.361,
+      "description": "SOL underperforming BTC by 5.4% over 7d (may catch up)",
+      "metrics": {
+        "sol_7d_change_pct": 1.32,
+        "btc_7d_change_pct": 6.73,
+        "divergence_pct": -5.41
+      },
+      "outcome_1d": -1.15,
+      "outcome_3d": 11.09,
+      "outcome_5d": 9.05,
+      "outcome_7d": 2.94,
+      "outcome_14d": 8.67,
+      "outcome_abs_5d": 9.05
+    },
+    {
+      "date": "2026-02-12",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-1.4bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -1.44,
+        "oi_change_3d_pct": 4.0,
+        "price_change_3d_pct": -9.67,
+        "ls_ratio": 1.235
+      },
+      "outcome_1d": 7.6,
+      "outcome_3d": 9.92,
+      "outcome_5d": 8.58,
+      "outcome_7d": 5.29,
+      "outcome_14d": 9.93,
+      "outcome_abs_5d": 8.58
+    },
+    {
+      "date": "2026-02-13",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-0.1bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -0.13,
+        "oi_change_3d_pct": 6.63,
+        "price_change_3d_pct": 1.62,
+        "ls_ratio": 1.172
+      },
+      "outcome_1d": 4.45,
+      "outcome_3d": 2.53,
+      "outcome_5d": -3.22,
+      "outcome_7d": 0.43,
+      "outcome_14d": 2.17,
+      "outcome_abs_5d": 3.22
+    },
+    {
+      "date": "2026-02-14",
+      "setup_type": "SHORT_SQUEEZE_SETUP",
+      "strength": 0.5,
+      "description": "Negative funding (-0.3bps) + OI building + shorts crowded",
+      "metrics": {
+        "funding_rate_bps": -0.35,
+        "oi_change_3d_pct": 4.44,
+        "price_change_3d_pct": 11.09,
+        "ls_ratio": 1.097
+      },
+      "outcome_1d": -2.19,
+      "outcome_3d": -3.39,
+      "outcome_5d": -6.32,
+      "outcome_7d": -2.18,
+      "outcome_14d": -2.18,
+      "outcome_abs_5d": 6.32
+    },
+    {
+      "date": "2026-02-17",
+      "setup_type": "BTC_DIVERGENCE_SOL_STRONG",
+      "strength": 0.445,
+      "description": "SOL outperforming BTC by 6.7% over 7d (may revert)",
+      "metrics": {
+        "sol_7d_change_pct": 7.33,
+        "btc_7d_change_pct": 0.65,
+        "divergence_pct": 6.68
+      },
+      "outcome_1d": -4.09,
+      "outcome_3d": -0.48,
+      "outcome_5d": 1.25,
+      "outcome_7d": 1.25,
+      "outcome_14d": 1.25,
+      "outcome_abs_5d": 1.25
+    }
+  ]
+}

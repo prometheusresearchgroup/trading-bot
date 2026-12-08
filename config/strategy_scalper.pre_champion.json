@@ -1,0 +1,164 @@
+{
+  "_description": "Scalper Bot — S21 Polished Gem. 10x base (dynamic via confidence/regime). 4.0% TP (trailing) / 2.0% SL. 15-min signals.",
+  "_timeframe": "scalper",
+  "_trade_style": "S21 strategy lab champion: +$1,246 combined over 407 days, 0 liquidations. Scalper Sharpe 4.60, Sortino 7.10, 72% WR, 11% DD.",
+  "_s21_result": "S21: $50→$748, 118 trades, 72.0% WR, 11.3% DD, Sharpe 4.60, Sortino 7.10",
+  "_prev_v4_result": "V4: +10,992% ($200→$22,184), 986 trades, 58.1% WR, 23.1% DD, Sharpe 4.66",
+  "weights": {
+    "technical": 0.0,
+    "derivatives": 0.20,
+    "rangefinder": 0.60,
+    "sentiment_grok": 0.10,
+    "drift_liquidations": 0.0,
+    "exchange_flows": 0.0,
+    "whale_activity": 0.0,
+    "stock_market": 0.0,
+    "qqq": 0.0,
+    "domestic_market": 0.10,
+    "geopolitical": 0.0,
+    "intl_relations": 0.0,
+    "intl_trade": 0.0,
+    "orderbook_imbalance": 0.0,
+    "volume_anomaly": 0.0
+  },
+  "signal_thresholds": {
+    "strong_buy": 0.64,
+    "buy": 0.56,
+    "neutral_low": 0.44,
+    "sell": 0.36,
+    "strong_sell": 0.28,
+    "_note": "Symmetric around 0.50. Prevents all-LONG bias."
+  },
+  "position_sizing": {
+    "strong_buy_pct": 0.7,
+    "buy_pct": 0.3,
+    "strong_sell_pct": 0.7,
+    "sell_pct": 0.3,
+    "min_confidence": 0.55,
+    "_s21_note": "S21: STRONG 70% / WEAK 30% sizing. Concentrate capital on highest-conviction signals."
+  },
+  "risk": {
+    "sl_pct": 2.0,
+    "tp_pct": 4.0,
+    "leverage": 10,
+    "liq_wall_buffer_pct": 1.5,
+    "max_concurrent_positions": 1,
+    "max_loss_per_trade_pct": 0.30,
+    "_s21_note": "S21: 10x base leverage (dynamic via confidence_leverage/regime_leverage). 4%TP/2%SL. At 10x, liquidation at 7.5% — well above 2% SL."
+  },
+  "trailing_tp": {
+    "enabled": true,
+    "trigger_pct": 3.5,
+    "trail_distance_pct": 0.5,
+    "extended_timeout_mult": 3.0,
+    "_s21_note": "S21: trigger raised to 3.5% (from 2.75%). Tighter 0.5% trail distance captures more upside."
+  },
+  "s21": {
+    "_note": "S21 Polished Gem modifiers — applied by funds/s21_modifiers.py",
+    "confidence_leverage": {
+      "enabled": true,
+      "strong_mult": 1.5,
+      "weak_mult": 0.5,
+      "_note": "STRONG_BULL/BEAR: 10x×1.5=15x. BULL/BEAR: 10x×0.5=5x."
+    },
+    "regime_leverage": {
+      "enabled": true,
+      "trending_up_mult": 1.2,
+      "trending_down_mult": 1.0,
+      "choppy_mult": 0.5,
+      "_note": "Choppy cuts effective leverage in half. Trending up gets 20% boost."
+    },
+    "choppy_skip": true,
+    "asymmetric_beta": {
+      "enabled": true,
+      "short_tp_sl_mult": 1.30,
+      "_note": "SOL downside beta 1.49x (confirmed multi-year quarterly data). Short positions get 1.30x wider TP/SL."
+    },
+    "geometric_sizing": {
+      "enabled": true,
+      "base_capital": 50.0,
+      "cap": 2.5,
+      "_note": "Scale position size with account growth. At $125 balance → 2.5x max."
+    },
+    "vol_scaling": {
+      "enabled": true,
+      "target_pct": 0.025,
+      "_note": "Target 2.5% daily vol. Scale position inversely to realized vol."
+    },
+    "offpeak_sizing": {
+      "enabled": true,
+      "offpeak_mult": 0.6,
+      "_note": "Reduce to 60% size during offpeak hours."
+    },
+    "correlation_gate": {
+      "enabled": true,
+      "high_corr_threshold": 0.85,
+      "low_corr_threshold": 0.70,
+      "high_corr_btc_mult": 0.50,
+      "low_corr_btc_mult": 1.30,
+      "_note": "R3: Modulate BTC edge by 20d SOL-BTC correlation. r>0.85=dampen, r<0.70=boost."
+    },
+    "vol_regime_tpsl": {
+      "enabled": true,
+      "median_atr_pct": 0.35,
+      "max_widen_mult": 1.30,
+      "max_tighten_mult": 0.75,
+      "_note": "R3: Adjust TP/SL by realized vol vs median. Widen in high vol, tighten in low vol."
+    },
+    "post_chop_caution": {
+      "enabled": true,
+      "duration_hours": 48,
+      "long_capital_mult": 0.70,
+      "short_sl_widen_mult": 1.15,
+      "_note": "R3: SOL choppy→bear 100% (N=3, -15.5% avg 10d). Reduce longs 30%, widen short SL 15% for 48h."
+    },
+    "halving_cycle_bias": {
+      "enabled": true,
+      "last_halving_date": "2024-04-20",
+      "bull_phase_months": 18,
+      "bear_end_months": 30,
+      "bull_short_capital_mult": 0.87,
+      "bear_long_capital_mult": 0.87,
+      "_note": "R3: Weak directional nudge from BTC 4-year halving cycle. Currently ~22mo = bear phase."
+    }
+  },
+  "btc_edge": {
+    "enabled": true,
+    "large_move_threshold_pct": 2.0,
+    "divergence_reversal": true,
+    "_note": "V3: BTC edge ON = +71% avg vs OFF +11%."
+  },
+  "schedule": {
+    "signal_interval_sec": 900,
+    "position_check_sec": 60
+  },
+  "peak_hours": {
+    "peak_utc": [13, 14, 15, 16],
+    "reduced_utc": [0, 1, 2, 3, 4, 5, 6, 7]
+  },
+  "exhaustion_gate": {
+    "threshold_12h_pct": 4.0,
+    "threshold_4h_pct": 2.5
+  },
+  "cooldown": {
+    "same_direction_hours": 4
+  },
+  "daily_risk": {
+    "profit_target_pct": 0.15,
+    "loss_tiers": [
+      {"up_to": 500, "loss_limit_pct": 0.20},
+      {"up_to": 2000, "loss_limit_pct": 0.12},
+      {"up_to": 5000, "loss_limit_pct": 0.08},
+      {"above": 5000, "loss_limit_pct": 0.05}
+    ]
+  },
+  "_optimization_meta": {
+    "optimized_at": "2026-02-27",
+    "optimizer": "realistic_simulator S21 strategy lab",
+    "mode": "S21 Polished Gem — Memory Cortex informed",
+    "base": "S9 MAX_SHARPE → micro-tuned → S21",
+    "data": "105,120 SOL 5m candles, 407 days real indicator composites",
+    "s21_result": "Scalper: $50→$748, 72% WR, 11% DD, Sharpe 4.60, 0 liquidations",
+    "prev_backup": "strategy_scalper.bak.json"
+  }
+}

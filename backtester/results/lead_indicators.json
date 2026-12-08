@@ -1,0 +1,1686 @@
+{
+  "meta": {
+    "date_range": "2024-06-21 to 2026-02-21",
+    "total_days": 611,
+    "total_transitions": 22
+  },
+  "transition_counts": {
+    "trending_up -> choppy": 6,
+    "choppy -> trending_down": 6,
+    "trending_down -> choppy": 5,
+    "choppy -> trending_up": 5
+  },
+  "transitions": [
+    {
+      "date": "2024-08-16",
+      "from_regime": "trending_up",
+      "to_regime": "choppy",
+      "price": 139.1
+    },
+    {
+      "date": "2024-08-17",
+      "from_regime": "choppy",
+      "to_regime": "trending_down",
+      "price": 141.94
+    },
+    {
+      "date": "2024-09-27",
+      "from_regime": "trending_down",
+      "to_regime": "choppy",
+      "price": 157.64
+    },
+    {
+      "date": "2024-09-29",
+      "from_regime": "choppy",
+      "to_regime": "trending_up",
+      "price": 158.52
+    },
+    {
+      "date": "2024-12-21",
+      "from_regime": "trending_up",
+      "to_regime": "choppy",
+      "price": 181.28
+    },
+    {
+      "date": "2024-12-23",
+      "from_regime": "choppy",
+      "to_regime": "trending_down",
+      "price": 189.91
+    },
+    {
+      "date": "2025-01-20",
+      "from_regime": "trending_down",
+      "to_regime": "choppy",
+      "price": 241.72
+    },
+    {
+      "date": "2025-01-22",
+      "from_regime": "choppy",
+      "to_regime": "trending_up",
+      "price": 257.31
+    },
+    {
+      "date": "2025-02-13",
+      "from_regime": "trending_up",
+      "to_regime": "choppy",
+      "price": 194.3
+    },
+    {
+      "date": "2025-02-15",
+      "from_regime": "choppy",
+      "to_regime": "trending_down",
+      "price": 194.52
+    },
+    {
+      "date": "2025-04-24",
+      "from_regime": "trending_down",
+      "to_regime": "choppy",
+      "price": 152.59
+    },
+    {
+      "date": "2025-04-26",
+      "from_regime": "choppy",
+      "to_regime": "trending_up",
+      "price": 149.28
+    },
+    {
+      "date": "2025-06-11",
+      "from_regime": "trending_up",
+      "to_regime": "choppy",
+      "price": 161.02
+    },
+    {
+      "date": "2025-06-14",
+      "from_regime": "choppy",
+      "to_regime": "trending_down",
+      "price": 144.72
+    },
+    {
+      "date": "2025-07-13",
+      "from_regime": "trending_down",
+      "to_regime": "choppy",
+      "price": 161.22
+    },
+    {
+      "date": "2025-07-16",
+      "from_regime": "choppy",
+      "to_regime": "trending_up",
+      "price": 173.73
+    },
+    {
+      "date": "2025-10-10",
+      "from_regime": "trending_up",
+      "to_regime": "choppy",
+      "price": 188.9
+    },
+    {
+      "date": "2025-10-12",
+      "from_regime": "choppy",
+      "to_regime": "trending_down",
+      "price": 197.23
+    },
+    {
+      "date": "2026-01-12",
+      "from_regime": "trending_down",
+      "to_regime": "choppy",
+      "price": 139.07
+    },
+    {
+      "date": "2026-01-15",
+      "from_regime": "choppy",
+      "to_regime": "trending_up",
+      "price": 142.37
+    },
+    {
+      "date": "2026-01-31",
+      "from_regime": "trending_up",
+      "to_regime": "choppy",
+      "price": 105.47
+    },
+    {
+      "date": "2026-02-02",
+      "from_regime": "choppy",
+      "to_regime": "trending_down",
+      "price": 104.46
+    }
+  ],
+  "transition_summary": {
+    "trending_up_to_choppy": {
+      "count": 6,
+      "metrics": {
+        "pre_14d_btc_lead_pct": {
+          "mean": 10.715,
+          "median": 10.02,
+          "std": 5.66,
+          "n": 6
+        },
+        "pre_14d_fng_change": {
+          "mean": -3,
+          "median": -2,
+          "std": 25.278,
+          "n": 5
+        },
+        "pre_14d_fng_value": {
+          "mean": 58.8,
+          "median": 70,
+          "std": 19.766,
+          "n": 5
+        },
+        "pre_14d_funding_rate": {
+          "mean": 0.873,
+          "median": 0.509,
+          "std": 1.499,
+          "n": 6
+        },
+        "pre_14d_sol_change_pct": {
+          "mean": -15.395,
+          "median": -13.66,
+          "std": 8.769,
+          "n": 6
+        },
+        "pre_14d_spy_change_pct": {
+          "mean": 0.569,
+          "median": 0.41,
+          "std": 2.357,
+          "n": 6
+        },
+        "pre_14d_vol_anomaly": {
+          "mean": 1.03,
+          "median": 1.028,
+          "std": 0.106,
+          "n": 6
+        },
+        "pre_1d_btc_lead_pct": {
+          "mean": 3.844,
+          "median": 4.223,
+          "std": 2.889,
+          "n": 6
+        },
+        "pre_1d_fng_change": {
+          "mean": 0.4,
+          "median": 1,
+          "std": 4.159,
+          "n": 5
+        },
+        "pre_1d_fng_value": {
+          "mean": 55.4,
+          "median": 70,
+          "std": 24.714,
+          "n": 5
+        },
+        "pre_1d_funding_rate": {
+          "mean": -0.083,
+          "median": -0.139,
+          "std": 0.67,
+          "n": 6
+        },
+        "pre_1d_sol_change_pct": {
+          "mean": -6.282,
+          "median": -4.636,
+          "std": 5.252,
+          "n": 6
+        },
+        "pre_1d_spy_change_pct": {
+          "mean": -0.285,
+          "median": 0.0,
+          "std": 1.27,
+          "n": 6
+        },
+        "pre_1d_vol_anomaly": {
+          "mean": 1.22,
+          "median": 1.079,
+          "std": 0.446,
+          "n": 6
+        },
+        "pre_3d_btc_lead_pct": {
+          "mean": 3.708,
+          "median": 3.15,
+          "std": 4.246,
+          "n": 6
+        },
+        "pre_3d_fng_change": {
+          "mean": -1.2,
+          "median": -6,
+          "std": 8.983,
+          "n": 5
+        },
+        "pre_3d_fng_value": {
+          "mean": 57,
+          "median": 62,
+          "std": 20.917,
+          "n": 5
+        },
+        "pre_3d_funding_rate": {
+          "mean": 0.12,
+          "median": 0.245,
+          "std": 0.562,
+          "n": 6
+        },
+        "pre_3d_sol_change_pct": {
+          "mean": -7.472,
+          "median": -8.69,
+          "std": 8.122,
+          "n": 6
+        },
+        "pre_3d_spy_change_pct": {
+          "mean": 0.285,
+          "median": 0.589,
+          "std": 1.602,
+          "n": 6
+        },
+        "pre_3d_vol_anomaly": {
+          "mean": 0.75,
+          "median": 0.755,
+          "std": 0.197,
+          "n": 6
+        },
+        "pre_5d_btc_lead_pct": {
+          "mean": 3.479,
+          "median": 3.449,
+          "std": 4.862,
+          "n": 6
+        },
+        "pre_5d_fng_change": {
+          "mean": 2.6,
+          "median": 0,
+          "std": 15.258,
+          "n": 5
+        },
+        "pre_5d_fng_value": {
+          "mean": 53.2,
+          "median": 45,
+          "std": 25.371,
+          "n": 5
+        },
+        "pre_5d_funding_rate": {
+          "mean": 0.004,
+          "median": 0.042,
+          "std": 0.606,
+          "n": 6
+        },
+        "pre_5d_sol_change_pct": {
+          "mean": -7.349,
+          "median": -8.81,
+          "std": 10.52,
+          "n": 6
+        },
+        "pre_5d_spy_change_pct": {
+          "mean": 0.181,
+          "median": 0.131,
+          "std": 2.412,
+          "n": 6
+        },
+        "pre_5d_vol_anomaly": {
+          "mean": 0.816,
+          "median": 0.802,
+          "std": 0.084,
+          "n": 6
+        },
+        "pre_7d_btc_lead_pct": {
+          "mean": 5.675,
+          "median": 6.511,
+          "std": 6.484,
+          "n": 6
+        },
+        "pre_7d_fng_change": {
+          "mean": -0.6,
+          "median": 1,
+          "std": 7.503,
+          "n": 5
+        },
+        "pre_7d_fng_value": {
+          "mean": 56.4,
+          "median": 62,
+          "std": 21.349,
+          "n": 5
+        },
+        "pre_7d_funding_rate": {
+          "mean": 0.232,
+          "median": 0.1,
+          "std": 0.391,
+          "n": 6
+        },
+        "pre_7d_sol_change_pct": {
+          "mean": -9.488,
+          "median": -13.994,
+          "std": 10.644,
+          "n": 6
+        },
+        "pre_7d_spy_change_pct": {
+          "mean": 0.27,
+          "median": 0.48,
+          "std": 2.284,
+          "n": 6
+        },
+        "pre_7d_vol_anomaly": {
+          "mean": 0.975,
+          "median": 0.867,
+          "std": 0.315,
+          "n": 6
+        }
+      }
+    },
+    "choppy_to_trending_down": {
+      "count": 6,
+      "metrics": {
+        "pre_14d_btc_lead_pct": {
+          "mean": 6.316,
+          "median": 7.509,
+          "std": 4.156,
+          "n": 6
+        },
+        "pre_14d_fng_change": {
+          "mean": -11.2,
+          "median": -13,
+          "std": 15.802,
+          "n": 5
+        },
+        "pre_14d_fng_value": {
+          "mean": 55.4,
+          "median": 50,
+          "std": 17.082,
+          "n": 5
+        },
+        "pre_14d_funding_rate": {
+          "mean": 0.443,
+          "median": 0.19,
+          "std": 0.804,
+          "n": 6
+        },
+        "pre_14d_sol_change_pct": {
+          "mean": -9.523,
+          "median": -8.1,
+          "std": 7.124,
+          "n": 6
+        },
+        "pre_14d_spy_change_pct": {
+          "mean": 0.751,
+          "median": 0.916,
+          "std": 1.997,
+          "n": 6
+        },
+        "pre_14d_vol_anomaly": {
+          "mean": 1.0,
+          "median": 1.002,
+          "std": 0.051,
+          "n": 6
+        },
+        "pre_1d_btc_lead_pct": {
+          "mean": -1.754,
+          "median": -1.234,
+          "std": 3.915,
+          "n": 6
+        },
+        "pre_1d_fng_change": {
+          "mean": -0.4,
+          "median": 0,
+          "std": 2.51,
+          "n": 5
+        },
+        "pre_1d_fng_value": {
+          "mean": 44.6,
+          "median": 48,
+          "std": 24.152,
+          "n": 5
+        },
+        "pre_1d_funding_rate": {
+          "mean": -4.358,
+          "median": -0.491,
+          "std": 8.824,
+          "n": 6
+        },
+        "pre_1d_sol_change_pct": {
+          "mean": 2.815,
+          "median": 2.904,
+          "std": 5.119,
+          "n": 6
+        },
+        "pre_1d_spy_change_pct": {
+          "mean": 0.183,
+          "median": 0.0,
+          "std": 0.285,
+          "n": 6
+        },
+        "pre_1d_vol_anomaly": {
+          "mean": 1.2,
+          "median": 1.155,
+          "std": 0.595,
+          "n": 6
+        },
+        "pre_3d_btc_lead_pct": {
+          "mean": 3.312,
+          "median": 3.611,
+          "std": 2.943,
+          "n": 6
+        },
+        "pre_3d_fng_change": {
+          "mean": -11.4,
+          "median": -4,
+          "std": 19.895,
+          "n": 5
+        },
+        "pre_3d_fng_value": {
+          "mean": 55.6,
+          "median": 70,
+          "std": 24.876,
+          "n": 5
+        },
+        "pre_3d_funding_rate": {
+          "mean": -0.015,
+          "median": -0.119,
+          "std": 0.761,
+          "n": 6
+        },
+        "pre_3d_sol_change_pct": {
+          "mean": -6.12,
+          "median": -6.231,
+          "std": 4.984,
+          "n": 6
+        },
+        "pre_3d_spy_change_pct": {
+          "mean": 0.11,
+          "median": 0.548,
+          "std": 1.627,
+          "n": 6
+        },
+        "pre_3d_vol_anomaly": {
+          "mean": 1.01,
+          "median": 1.058,
+          "std": 0.311,
+          "n": 6
+        },
+        "pre_5d_btc_lead_pct": {
+          "mean": 4.144,
+          "median": 4.019,
+          "std": 1.304,
+          "n": 6
+        },
+        "pre_5d_fng_change": {
+          "mean": -12.8,
+          "median": -11,
+          "std": 20.572,
+          "n": 5
+        },
+        "pre_5d_fng_value": {
+          "mean": 57,
+          "median": 62,
+          "std": 20.917,
+          "n": 5
+        },
+        "pre_5d_funding_rate": {
+          "mean": 0.19,
+          "median": 0.456,
+          "std": 0.584,
+          "n": 6
+        },
+        "pre_5d_sol_change_pct": {
+          "mean": -8.535,
+          "median": -9.126,
+          "std": 5.134,
+          "n": 6
+        },
+        "pre_5d_spy_change_pct": {
+          "mean": 0.611,
+          "median": 0.401,
+          "std": 2.15,
+          "n": 6
+        },
+        "pre_5d_vol_anomaly": {
+          "mean": 0.784,
+          "median": 0.81,
+          "std": 0.055,
+          "n": 6
+        },
+        "pre_7d_btc_lead_pct": {
+          "mean": 4.338,
+          "median": 4.314,
+          "std": 1.872,
+          "n": 6
+        },
+        "pre_7d_fng_change": {
+          "mean": -10.4,
+          "median": -6,
+          "std": 24.089,
+          "n": 5
+        },
+        "pre_7d_fng_value": {
+          "mean": 54.6,
+          "median": 52,
+          "std": 24.996,
+          "n": 5
+        },
+        "pre_7d_funding_rate": {
+          "mean": 0.17,
+          "median": 0.171,
+          "std": 0.506,
+          "n": 6
+        },
+        "pre_7d_sol_change_pct": {
+          "mean": -9.29,
+          "median": -10.021,
+          "std": 5.503,
+          "n": 6
+        },
+        "pre_7d_spy_change_pct": {
+          "mean": 0.239,
+          "median": 0.015,
+          "std": 2.314,
+          "n": 6
+        },
+        "pre_7d_vol_anomaly": {
+          "mean": 1.02,
+          "median": 0.959,
+          "std": 0.275,
+          "n": 6
+        }
+      }
+    },
+    "trending_down_to_choppy": {
+      "count": 5,
+      "metrics": {
+        "pre_14d_btc_lead_pct": {
+          "mean": -7.222,
+          "median": -8.288,
+          "std": 8.111,
+          "n": 5
+        },
+        "pre_14d_fng_change": {
+          "mean": 8.25,
+          "median": 4.5,
+          "std": 10.782,
+          "n": 4
+        },
+        "pre_14d_fng_value": {
+          "mean": 51.75,
+          "median": 53.5,
+          "std": 24.391,
+          "n": 4
+        },
+        "pre_14d_funding_rate": {
+          "mean": 0.462,
+          "median": 0.403,
+          "std": 0.307,
+          "n": 5
+        },
+        "pre_14d_sol_change_pct": {
+          "mean": 15.479,
+          "median": 12.955,
+          "std": 11.565,
+          "n": 5
+        },
+        "pre_14d_spy_change_pct": {
+          "mean": 1.812,
+          "median": 1.416,
+          "std": 1.466,
+          "n": 5
+        },
+        "pre_14d_vol_anomaly": {
+          "mean": 0.956,
+          "median": 0.937,
+          "std": 0.145,
+          "n": 5
+        },
+        "pre_1d_btc_lead_pct": {
+          "mean": 1.168,
+          "median": 0.654,
+          "std": 2.302,
+          "n": 5
+        },
+        "pre_1d_fng_change": {
+          "mean": -4.25,
+          "median": -3.5,
+          "std": 3.594,
+          "n": 4
+        },
+        "pre_1d_fng_value": {
+          "mean": 64.25,
+          "median": 74.5,
+          "std": 23.684,
+          "n": 4
+        },
+        "pre_1d_funding_rate": {
+          "mean": 0.739,
+          "median": 0.77,
+          "std": 0.214,
+          "n": 5
+        },
+        "pre_1d_sol_change_pct": {
+          "mean": -0.382,
+          "median": 0.286,
+          "std": 2.198,
+          "n": 5
+        },
+        "pre_1d_spy_change_pct": {
+          "mean": 0.423,
+          "median": 0.0,
+          "std": 0.946,
+          "n": 5
+        },
+        "pre_1d_vol_anomaly": {
+          "mean": 1.681,
+          "median": 0.981,
+          "std": 1.604,
+          "n": 5
+        },
+        "pre_3d_btc_lead_pct": {
+          "mean": -2.845,
+          "median": -1.662,
+          "std": 6.037,
+          "n": 5
+        },
+        "pre_3d_fng_change": {
+          "mean": 7,
+          "median": 2.0,
+          "std": 11.402,
+          "n": 4
+        },
+        "pre_3d_fng_value": {
+          "mean": 53,
+          "median": 55.0,
+          "std": 23.664,
+          "n": 4
+        },
+        "pre_3d_funding_rate": {
+          "mean": 0.252,
+          "median": 0.461,
+          "std": 1.034,
+          "n": 5
+        },
+        "pre_3d_sol_change_pct": {
+          "mean": 5.11,
+          "median": 3.222,
+          "std": 5.67,
+          "n": 5
+        },
+        "pre_3d_spy_change_pct": {
+          "mean": 1.244,
+          "median": 0.03,
+          "std": 2.88,
+          "n": 5
+        },
+        "pre_3d_vol_anomaly": {
+          "mean": 1.13,
+          "median": 1.09,
+          "std": 0.332,
+          "n": 5
+        },
+        "pre_5d_btc_lead_pct": {
+          "mean": -3.779,
+          "median": -2.151,
+          "std": 7.476,
+          "n": 5
+        },
+        "pre_5d_fng_change": {
+          "mean": 7.75,
+          "median": 7.5,
+          "std": 18.822,
+          "n": 4
+        },
+        "pre_5d_fng_value": {
+          "mean": 52.25,
+          "median": 53.5,
+          "std": 18.191,
+          "n": 4
+        },
+        "pre_5d_funding_rate": {
+          "mean": -0.032,
+          "median": -0.019,
+          "std": 0.533,
+          "n": 5
+        },
+        "pre_5d_sol_change_pct": {
+          "mean": 8.753,
+          "median": 8.958,
+          "std": 5.612,
+          "n": 5
+        },
+        "pre_5d_spy_change_pct": {
+          "mean": 1.314,
+          "median": 0.809,
+          "std": 1.426,
+          "n": 5
+        },
+        "pre_5d_vol_anomaly": {
+          "mean": 0.954,
+          "median": 1.124,
+          "std": 0.263,
+          "n": 5
+        },
+        "pre_7d_btc_lead_pct": {
+          "mean": -6.168,
+          "median": -3.407,
+          "std": 10.429,
+          "n": 5
+        },
+        "pre_7d_fng_change": {
+          "mean": 14.25,
+          "median": 11.5,
+          "std": 13.745,
+          "n": 4
+        },
+        "pre_7d_fng_value": {
+          "mean": 45.75,
+          "median": 45.5,
+          "std": 20.662,
+          "n": 4
+        },
+        "pre_7d_funding_rate": {
+          "mean": 0.434,
+          "median": 0.449,
+          "std": 0.475,
+          "n": 5
+        },
+        "pre_7d_sol_change_pct": {
+          "mean": 11.979,
+          "median": 7.487,
+          "std": 12.159,
+          "n": 5
+        },
+        "pre_7d_spy_change_pct": {
+          "mean": 1.602,
+          "median": 1.082,
+          "std": 1.683,
+          "n": 5
+        },
+        "pre_7d_vol_anomaly": {
+          "mean": 0.969,
+          "median": 0.964,
+          "std": 0.161,
+          "n": 5
+        }
+      }
+    },
+    "choppy_to_trending_up": {
+      "count": 5,
+      "metrics": {
+        "pre_14d_btc_lead_pct": {
+          "mean": -8.49,
+          "median": -5.021,
+          "std": 7.663,
+          "n": 5
+        },
+        "pre_14d_fng_change": {
+          "mean": 21,
+          "median": 18.0,
+          "std": 14.674,
+          "n": 4
+        },
+        "pre_14d_fng_value": {
+          "mean": 49,
+          "median": 53.0,
+          "std": 22.465,
+          "n": 4
+        },
+        "pre_14d_funding_rate": {
+          "mean": 0.091,
+          "median": 0.225,
+          "std": 0.256,
+          "n": 5
+        },
+        "pre_14d_sol_change_pct": {
+          "mean": 18.039,
+          "median": 14.033,
+          "std": 7.624,
+          "n": 5
+        },
+        "pre_14d_spy_change_pct": {
+          "mean": 2.024,
+          "median": 1.995,
+          "std": 1.026,
+          "n": 5
+        },
+        "pre_14d_vol_anomaly": {
+          "mean": 0.958,
+          "median": 0.964,
+          "std": 0.119,
+          "n": 5
+        },
+        "pre_1d_btc_lead_pct": {
+          "mean": -1.834,
+          "median": -1.5,
+          "std": 3.217,
+          "n": 5
+        },
+        "pre_1d_fng_change": {
+          "mean": 5.75,
+          "median": 6.5,
+          "std": 6.702,
+          "n": 4
+        },
+        "pre_1d_fng_value": {
+          "mean": 64.25,
+          "median": 66.5,
+          "std": 12.868,
+          "n": 4
+        },
+        "pre_1d_funding_rate": {
+          "mean": 0.462,
+          "median": 0.708,
+          "std": 0.709,
+          "n": 5
+        },
+        "pre_1d_sol_change_pct": {
+          "mean": 1.154,
+          "median": 1.11,
+          "std": 3.432,
+          "n": 5
+        },
+        "pre_1d_spy_change_pct": {
+          "mean": 0.234,
+          "median": 0.272,
+          "std": 0.239,
+          "n": 5
+        },
+        "pre_1d_vol_anomaly": {
+          "mean": 1.117,
+          "median": 1.179,
+          "std": 0.467,
+          "n": 5
+        },
+        "pre_3d_btc_lead_pct": {
+          "mean": -0.855,
+          "median": 0.397,
+          "std": 4.327,
+          "n": 5
+        },
+        "pre_3d_fng_change": {
+          "mean": 7.5,
+          "median": 1.5,
+          "std": 18.664,
+          "n": 4
+        },
+        "pre_3d_fng_value": {
+          "mean": 62.5,
+          "median": 73.0,
+          "std": 23.756,
+          "n": 4
+        },
+        "pre_3d_funding_rate": {
+          "mean": 0.728,
+          "median": 0.79,
+          "std": 0.194,
+          "n": 5
+        },
+        "pre_3d_sol_change_pct": {
+          "mean": 2.561,
+          "median": 2.03,
+          "std": 3.253,
+          "n": 5
+        },
+        "pre_3d_spy_change_pct": {
+          "mean": 0.771,
+          "median": 0.096,
+          "std": 1.371,
+          "n": 5
+        },
+        "pre_3d_vol_anomaly": {
+          "mean": 1.458,
+          "median": 1.014,
+          "std": 0.952,
+          "n": 5
+        },
+        "pre_5d_btc_lead_pct": {
+          "mean": -5.061,
+          "median": -1.72,
+          "std": 7.397,
+          "n": 5
+        },
+        "pre_5d_fng_change": {
+          "mean": 17.5,
+          "median": 17.5,
+          "std": 16.623,
+          "n": 4
+        },
+        "pre_5d_fng_value": {
+          "mean": 52.5,
+          "median": 55.0,
+          "std": 24.406,
+          "n": 4
+        },
+        "pre_5d_funding_rate": {
+          "mean": 0.013,
+          "median": 0.41,
+          "std": 1.044,
+          "n": 5
+        },
+        "pre_5d_sol_change_pct": {
+          "mean": 8.365,
+          "median": 6.596,
+          "std": 5.349,
+          "n": 5
+        },
+        "pre_5d_spy_change_pct": {
+          "mean": 1.7,
+          "median": 0.096,
+          "std": 3.123,
+          "n": 5
+        },
+        "pre_5d_vol_anomaly": {
+          "mean": 1.084,
+          "median": 1.112,
+          "std": 0.295,
+          "n": 5
+        },
+        "pre_7d_btc_lead_pct": {
+          "mean": -5.11,
+          "median": -3.922,
+          "std": 10.329,
+          "n": 5
+        },
+        "pre_7d_fng_change": {
+          "mean": 21,
+          "median": 23.5,
+          "std": 14.445,
+          "n": 4
+        },
+        "pre_7d_fng_value": {
+          "mean": 49,
+          "median": 49.0,
+          "std": 22.061,
+          "n": 4
+        },
+        "pre_7d_funding_rate": {
+          "mean": 0.025,
+          "median": 0.087,
+          "std": 0.557,
+          "n": 5
+        },
+        "pre_7d_sol_change_pct": {
+          "mean": 10.964,
+          "median": 9.566,
+          "std": 8.366,
+          "n": 5
+        },
+        "pre_7d_spy_change_pct": {
+          "mean": 1.579,
+          "median": 0.567,
+          "std": 1.904,
+          "n": 5
+        },
+        "pre_7d_vol_anomaly": {
+          "mean": 0.99,
+          "median": 1.053,
+          "std": 0.243,
+          "n": 5
+        }
+      }
+    }
+  },
+  "cross_asset_leads": {
+    "total_days": 8,
+    "btc_led_up": 6,
+    "btc_led_down": 2,
+    "spy_led_up": 2,
+    "spy_led_down": 1,
+    "total_valid_days": 609,
+    "btc_follow_rate": 62.5,
+    "spy_follow_count": 0
+  },
+  "divergence_summary": {
+    "bullish_fng_divergence": {
+      "count": 22,
+      "prediction_accuracy": 36.4,
+      "avg_future_5d_change": -4.37,
+      "median_future_5d_change": -3.91,
+      "std_future_5d_change": 8.16,
+      "sample_events": [
+        {
+          "date": "2024-10-31",
+          "description": "Price down -4.9% but F&G up 8",
+          "future_5d": -1.07
+        },
+        {
+          "date": "2024-12-14",
+          "description": "Price down -7.7% but F&G up 8",
+          "future_5d": -11.92
+        },
+        {
+          "date": "2024-12-18",
+          "description": "Price down -9.2% but F&G up 7",
+          "future_5d": -8.01
+        },
+        {
+          "date": "2025-02-16",
+          "description": "Price down -6.1% but F&G up 8",
+          "future_5d": -10.35
+        },
+        {
+          "date": "2025-02-17",
+          "description": "Price down -11.5% but F&G up 8",
+          "future_5d": -3.06
+        }
+      ]
+    },
+    "bearish_fng_divergence": {
+      "count": 18,
+      "prediction_accuracy": 50.0,
+      "avg_future_5d_change": 0.31,
+      "median_future_5d_change": 0.36,
+      "std_future_5d_change": 9.6,
+      "sample_events": [
+        {
+          "date": "2024-11-06",
+          "description": "Price up 6.8% but F&G down -7",
+          "future_5d": 19.08
+        },
+        {
+          "date": "2024-11-21",
+          "description": "Price up 22.5% but F&G down -6",
+          "future_5d": -10.17
+        },
+        {
+          "date": "2024-11-24",
+          "description": "Price up 6.5% but F&G down -10",
+          "future_5d": -3.76
+        },
+        {
+          "date": "2025-01-02",
+          "description": "Price up 10.5% but F&G down -9",
+          "future_5d": -2.85
+        },
+        {
+          "date": "2025-03-02",
+          "description": "Price up 6.4% but F&G down -24",
+          "future_5d": -22.05
+        }
+      ]
+    },
+    "negative_funding_price_up": {
+      "count": 1,
+      "prediction_accuracy": 100.0,
+      "avg_future_5d_change": 6.04,
+      "median_future_5d_change": 6.04,
+      "std_future_5d_change": 0,
+      "sample_events": [
+        {
+          "date": "2025-01-20",
+          "description": "Funding -2.3bps while price up 32.3%",
+          "future_5d": 6.04
+        }
+      ]
+    }
+  },
+  "divergence_events": [
+    {
+      "date": "2024-10-31",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -4.9% but F&G up 8",
+      "sol_7d_change": -4.87,
+      "indicator_change": 8,
+      "future_5d_change": -1.07,
+      "prediction_correct": false
+    },
+    {
+      "date": "2024-11-06",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 6.8% but F&G down -7",
+      "sol_7d_change": 6.82,
+      "indicator_change": -7,
+      "future_5d_change": 19.08,
+      "prediction_correct": false
+    },
+    {
+      "date": "2024-11-21",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 22.5% but F&G down -6",
+      "sol_7d_change": 22.52,
+      "indicator_change": -6,
+      "future_5d_change": -10.17,
+      "prediction_correct": true
+    },
+    {
+      "date": "2024-11-24",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 6.5% but F&G down -10",
+      "sol_7d_change": 6.5,
+      "indicator_change": -10,
+      "future_5d_change": -3.76,
+      "prediction_correct": true
+    },
+    {
+      "date": "2024-12-14",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -7.7% but F&G up 8",
+      "sol_7d_change": -7.75,
+      "indicator_change": 8,
+      "future_5d_change": -11.92,
+      "prediction_correct": false
+    },
+    {
+      "date": "2024-12-18",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -9.2% but F&G up 7",
+      "sol_7d_change": -9.22,
+      "indicator_change": 7,
+      "future_5d_change": -8.01,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-01-02",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 10.5% but F&G down -9",
+      "sol_7d_change": 10.53,
+      "indicator_change": -9,
+      "future_5d_change": -2.85,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-01-20",
+      "type": "negative_funding_price_up",
+      "description": "Funding -2.3bps while price up 32.3%",
+      "sol_7d_change": 32.27,
+      "indicator_change": -2.33,
+      "future_5d_change": 6.04,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-02-16",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -6.1% but F&G up 8",
+      "sol_7d_change": -6.08,
+      "indicator_change": 8,
+      "future_5d_change": -10.35,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-02-17",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -11.5% but F&G up 8",
+      "sol_7d_change": -11.47,
+      "indicator_change": 8,
+      "future_5d_change": -3.06,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-02-21",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -15.4% but F&G up 7",
+      "sol_7d_change": -15.36,
+      "indicator_change": 7,
+      "future_5d_change": -19.97,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-03-02",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 6.4% but F&G down -24",
+      "sol_7d_change": 6.42,
+      "indicator_change": -24,
+      "future_5d_change": -22.05,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-03-07",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -5.9% but F&G up 18",
+      "sol_7d_change": -5.92,
+      "indicator_change": 18,
+      "future_5d_change": -9.13,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-03-08",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -4.6% but F&G up 8",
+      "sol_7d_change": -4.64,
+      "indicator_change": 8,
+      "future_5d_change": -9.95,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-03-11",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -13.4% but F&G up 9",
+      "sol_7d_change": -13.43,
+      "indicator_change": 9,
+      "future_5d_change": 0.61,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-03-12",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -13.5% but F&G up 14",
+      "sol_7d_change": -13.46,
+      "indicator_change": 14,
+      "future_5d_change": 1.12,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-03-13",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -13.9% but F&G up 20",
+      "sol_7d_change": -13.94,
+      "indicator_change": 20,
+      "future_5d_change": 1.62,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-03-27",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 8.6% but F&G down -9",
+      "sol_7d_change": 8.56,
+      "indicator_change": -9,
+      "future_5d_change": -8.47,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-04-10",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -3.7% but F&G up 14",
+      "sol_7d_change": -3.71,
+      "indicator_change": 14,
+      "future_5d_change": 11.82,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-04-17",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 19.6% but F&G down -9",
+      "sol_7d_change": 19.58,
+      "indicator_change": -9,
+      "future_5d_change": 10.38,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-04-19",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 5.8% but F&G down -11",
+      "sol_7d_change": 5.77,
+      "indicator_change": -11,
+      "future_5d_change": 9.1,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-04-20",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 7.4% but F&G down -8",
+      "sol_7d_change": 7.44,
+      "indicator_change": -8,
+      "future_5d_change": 9.47,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-05-24",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 6.0% but F&G down -8",
+      "sol_7d_change": 5.99,
+      "indicator_change": -8,
+      "future_5d_change": -5.26,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-06-08",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -3.3% but F&G up 6",
+      "sol_7d_change": -3.32,
+      "indicator_change": 6,
+      "future_5d_change": -2.54,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-06-14",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -3.6% but F&G up 11",
+      "sol_7d_change": -3.62,
+      "indicator_change": 11,
+      "future_5d_change": 1.62,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-06-26",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -5.4% but F&G up 17",
+      "sol_7d_change": -5.38,
+      "indicator_change": 17,
+      "future_5d_change": 5.59,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-07-07",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -3.9% but F&G up 7",
+      "sol_7d_change": -3.85,
+      "indicator_change": 7,
+      "future_5d_change": 7.96,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-08-15",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 5.1% but F&G down -14",
+      "sol_7d_change": 5.12,
+      "indicator_change": -14,
+      "future_5d_change": 1.12,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-08-16",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 5.4% but F&G down -11",
+      "sol_7d_change": 5.42,
+      "indicator_change": -11,
+      "future_5d_change": -4.99,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-08-18",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 4.6% but F&G down -10",
+      "sol_7d_change": 4.64,
+      "indicator_change": -10,
+      "future_5d_change": 11.51,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-08-22",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 7.9% but F&G down -10",
+      "sol_7d_change": 7.93,
+      "indicator_change": -10,
+      "future_5d_change": 1.15,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-08-24",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 7.7% but F&G down -11",
+      "sol_7d_change": 7.75,
+      "indicator_change": -11,
+      "future_5d_change": -0.4,
+      "prediction_correct": true
+    },
+    {
+      "date": "2025-08-26",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 11.2% but F&G down -8",
+      "sol_7d_change": 11.16,
+      "indicator_change": -8,
+      "future_5d_change": 2.45,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-09-10",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 6.3% but F&G down -6",
+      "sol_7d_change": 6.31,
+      "indicator_change": -6,
+      "future_5d_change": 4.58,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-10-09",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -5.9% but F&G up 6",
+      "sol_7d_change": -5.9,
+      "indicator_change": 6,
+      "future_5d_change": -8.36,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-10-30",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -3.5% but F&G up 7",
+      "sol_7d_change": -3.52,
+      "indicator_change": 7,
+      "future_5d_change": -16.06,
+      "prediction_correct": false
+    },
+    {
+      "date": "2025-12-23",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -4.0% but F&G up 13",
+      "sol_7d_change": -4.03,
+      "indicator_change": 13,
+      "future_5d_change": 1.0,
+      "prediction_correct": true
+    },
+    {
+      "date": "2026-01-13",
+      "type": "bearish_fng_divergence",
+      "description": "Price up 3.1% but F&G down -18",
+      "sol_7d_change": 3.11,
+      "indicator_change": -18,
+      "future_5d_change": -5.23,
+      "prediction_correct": true
+    },
+    {
+      "date": "2026-01-19",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -4.1% but F&G up 17",
+      "sol_7d_change": -4.1,
+      "indicator_change": 17,
+      "future_5d_change": -4.75,
+      "prediction_correct": false
+    },
+    {
+      "date": "2026-01-20",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -13.6% but F&G up 6",
+      "sol_7d_change": -13.58,
+      "indicator_change": 6,
+      "future_5d_change": -5.51,
+      "prediction_correct": false
+    },
+    {
+      "date": "2026-01-29",
+      "type": "bullish_fng_divergence",
+      "description": "Price down -8.4% but F&G up 6",
+      "sol_7d_change": -8.36,
+      "indicator_change": 6,
+      "future_5d_change": -16.88,
+      "prediction_correct": false
+    }
+  ],
+  "lead_indicator_rankings": [
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_14d_vol_anomaly",
+      "snr": 19.608,
+      "mean": 1.0,
+      "n": 6
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_5d_vol_anomaly",
+      "snr": 14.255,
+      "mean": 0.784,
+      "n": 6
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_14d_vol_anomaly",
+      "snr": 9.717,
+      "mean": 1.03,
+      "n": 6
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_5d_vol_anomaly",
+      "snr": 9.714,
+      "mean": 0.816,
+      "n": 6
+    },
+    {
+      "transition": "choppy_to_trending_up",
+      "metric": "pre_14d_vol_anomaly",
+      "snr": 8.05,
+      "mean": 0.958,
+      "n": 5
+    },
+    {
+      "transition": "trending_down_to_choppy",
+      "metric": "pre_14d_vol_anomaly",
+      "snr": 6.593,
+      "mean": 0.956,
+      "n": 5
+    },
+    {
+      "transition": "trending_down_to_choppy",
+      "metric": "pre_7d_vol_anomaly",
+      "snr": 6.019,
+      "mean": 0.969,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_up",
+      "metric": "pre_7d_vol_anomaly",
+      "snr": 4.074,
+      "mean": 0.99,
+      "n": 5
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_3d_vol_anomaly",
+      "snr": 3.807,
+      "mean": 0.75,
+      "n": 6
+    },
+    {
+      "transition": "choppy_to_trending_up",
+      "metric": "pre_3d_funding_rate",
+      "snr": 3.753,
+      "mean": 0.728,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_7d_vol_anomaly",
+      "snr": 3.709,
+      "mean": 1.02,
+      "n": 6
+    },
+    {
+      "transition": "choppy_to_trending_up",
+      "metric": "pre_5d_vol_anomaly",
+      "snr": 3.675,
+      "mean": 1.084,
+      "n": 5
+    },
+    {
+      "transition": "trending_down_to_choppy",
+      "metric": "pre_5d_vol_anomaly",
+      "snr": 3.627,
+      "mean": 0.954,
+      "n": 5
+    },
+    {
+      "transition": "trending_down_to_choppy",
+      "metric": "pre_1d_funding_rate",
+      "snr": 3.453,
+      "mean": 0.739,
+      "n": 5
+    },
+    {
+      "transition": "trending_down_to_choppy",
+      "metric": "pre_3d_vol_anomaly",
+      "snr": 3.404,
+      "mean": 1.13,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_3d_vol_anomaly",
+      "snr": 3.248,
+      "mean": 1.01,
+      "n": 6
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_14d_fng_value",
+      "snr": 3.243,
+      "mean": 55.4,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_5d_btc_lead_pct",
+      "snr": 3.178,
+      "mean": 4.144,
+      "n": 6
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_7d_vol_anomaly",
+      "snr": 3.095,
+      "mean": 0.975,
+      "n": 6
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_14d_fng_value",
+      "snr": 2.975,
+      "mean": 58.8,
+      "n": 5
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_1d_vol_anomaly",
+      "snr": 2.735,
+      "mean": 1.22,
+      "n": 6
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_3d_fng_value",
+      "snr": 2.725,
+      "mean": 57,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_5d_fng_value",
+      "snr": 2.725,
+      "mean": 57,
+      "n": 5
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_7d_fng_value",
+      "snr": 2.642,
+      "mean": 56.4,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_up",
+      "metric": "pre_1d_vol_anomaly",
+      "snr": 2.392,
+      "mean": 1.117,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_up",
+      "metric": "pre_14d_sol_change_pct",
+      "snr": 2.366,
+      "mean": 18.039,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_7d_btc_lead_pct",
+      "snr": 2.317,
+      "mean": 4.338,
+      "n": 6
+    },
+    {
+      "transition": "trending_up_to_choppy",
+      "metric": "pre_1d_fng_value",
+      "snr": 2.242,
+      "mean": 55.4,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_3d_fng_value",
+      "snr": 2.235,
+      "mean": 55.6,
+      "n": 5
+    },
+    {
+      "transition": "choppy_to_trending_down",
+      "metric": "pre_7d_fng_value",
+      "snr": 2.184,
+      "mean": 54.6,
+      "n": 5
+    }
+  ]
+}

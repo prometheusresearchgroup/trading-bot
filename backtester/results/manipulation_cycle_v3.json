@@ -1,0 +1,104 @@
+{
+  "test": "manipulation_cycle_v3_real_data",
+  "date_range": "2024-11-30 to 2026-03-03",
+  "total_days": 318,
+  "exchange_balance_type": "real_scraped_from_x",
+  "exchange_data_points": 165,
+  "summary": {
+    "accumulation": {
+      "count": 63,
+      "avg_fg": 22.6,
+      "ret_7d": {
+        "avg": -1.01,
+        "win": 47.6,
+        "n": 63
+      },
+      "ret_14d": {
+        "avg": -0.86,
+        "win": 41.0,
+        "n": 61
+      },
+      "ret_30d": {
+        "avg": 2.52,
+        "win": 52.0,
+        "n": 50
+      }
+    },
+    "distribution": {
+      "count": 10,
+      "avg_fg": 70.0,
+      "ret_7d": {
+        "avg": 0.91,
+        "win": 60.0,
+        "n": 10
+      },
+      "ret_14d": {
+        "avg": 1.86,
+        "win": 70.0,
+        "n": 10
+      },
+      "ret_30d": {
+        "avg": 0.94,
+        "win": 70.0,
+        "n": 10
+      }
+    },
+    "fear_no_accum": {
+      "count": 37,
+      "avg_fg": 23.7,
+      "ret_7d": {
+        "avg": -1.44,
+        "win": 45.9,
+        "n": 37
+      },
+      "ret_14d": {
+        "avg": -3.14,
+        "win": 51.4,
+        "n": 37
+      },
+      "ret_30d": {
+        "avg": -7.09,
+        "win": 29.7,
+        "n": 37
+      }
+    },
+    "greed_no_dist": {
+      "count": 85,
+      "avg_fg": 73.6,
+      "ret_7d": {
+        "avg": -0.5,
+        "win": 47.1,
+        "n": 85
+      },
+      "ret_14d": {
+        "avg": -0.55,
+        "win": 43.5,
+        "n": 85
+      },
+      "ret_30d": {
+        "avg": -2.97,
+        "win": 29.4,
+        "n": 85
+      }
+    },
+    "neutral": {
+      "count": 116,
+      "avg_fg": 52.2,
+      "ret_7d": {
+        "avg": 0.29,
+        "win": 55.2,
+        "n": 116
+      },
+      "ret_14d": {
+        "avg": -0.85,
+        "win": 44.8,
+        "n": 116
+      },
+      "ret_30d": {
+        "avg": -0.21,
+        "win": 51.7,
+        "n": 116
+      }
+    }
+  }
+}

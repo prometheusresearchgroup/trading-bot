@@ -1,0 +1,382 @@
+[
+  {
+    "strategy": "R7_baseline",
+    "starting_capital": 200.0,
+    "ending_capital": 460.89,
+    "total_pnl_pct": 130.45,
+    "total_trades": 3495,
+    "wins": 1705,
+    "losses": 1790,
+    "win_rate": 48.8,
+    "accuracy": 52.2,
+    "tp_count": 1163,
+    "sl_count": 1265,
+    "timeout_count": 1067,
+    "tp_rate": 33.3,
+    "avg_win_usd": 2.8,
+    "avg_loss_usd": -2.52,
+    "max_drawdown": 39.78,
+    "sharpe": 1.339,
+    "total_fees": 530.97,
+    "total_slippage": 782.46,
+    "total_funding": 9.96,
+    "regime_distribution": {
+      "trending_up": 147,
+      "trending_down": 202,
+      "choppy": 15,
+      "unknown": 0
+    },
+    "regime_performance": {
+      "trending_up": {
+        "trades": 1255,
+        "wins": 626,
+        "win_rate": 49.9,
+        "pnl": 106.21
+      },
+      "trending_down": {
+        "trades": 2024,
+        "wins": 969,
+        "win_rate": 47.9,
+        "pnl": 100.18
+      },
+      "choppy": {
+        "trades": 216,
+        "wins": 110,
+        "win_rate": 50.9,
+        "pnl": 54.5
+      }
+    },
+    "trade_count_by_month": {
+      "2025-02": {
+        "trades": 70,
+        "wins": 28,
+        "pnl_usd": -30.34,
+        "win_rate": 40.0
+      },
+      "2025-03": {
+        "trades": 255,
+        "wins": 124,
+        "pnl_usd": 26.01,
+        "win_rate": 48.6
+      },
+      "2025-04": {
+        "trades": 487,
+        "wins": 220,
+        "pnl_usd": -38.63,
+        "win_rate": 45.2
+      },
+      "2025-05": {
+        "trades": 234,
+        "wins": 120,
+        "pnl_usd": 57.25,
+        "win_rate": 51.3
+      },
+      "2025-06": {
+        "trades": 302,
+        "wins": 148,
+        "pnl_usd": 7.22,
+        "win_rate": 49.0
+      },
+      "2025-07": {
+        "trades": 271,
+        "wins": 129,
+        "pnl_usd": -17.74,
+        "win_rate": 47.6
+      },
+      "2025-08": {
+        "trades": 221,
+        "wins": 117,
+        "pnl_usd": 71.09,
+        "win_rate": 52.9
+      },
+      "2025-09": {
+        "trades": 290,
+        "wins": 149,
+        "pnl_usd": 4.17,
+        "win_rate": 51.4
+      },
+      "2025-10": {
+        "trades": 191,
+        "wins": 96,
+        "pnl_usd": 23.66,
+        "win_rate": 50.3
+      },
+      "2025-11": {
+        "trades": 433,
+        "wins": 212,
+        "pnl_usd": 93.34,
+        "win_rate": 49.0
+      },
+      "2025-12": {
+        "trades": 121,
+        "wins": 51,
+        "pnl_usd": -73.94,
+        "win_rate": 42.1
+      },
+      "2026-01": {
+        "trades": 299,
+        "wins": 145,
+        "pnl_usd": 33.59,
+        "win_rate": 48.5
+      },
+      "2026-02": {
+        "trades": 321,
+        "wins": 166,
+        "pnl_usd": 105.21,
+        "win_rate": 51.7
+      }
+    }
+  },
+  {
+    "strategy": "best_pair_deriv_stock",
+    "starting_capital": 200.0,
+    "ending_capital": 19.87,
+    "total_pnl_pct": -90.07,
+    "total_trades": 1205,
+    "wins": 479,
+    "losses": 726,
+    "win_rate": 39.8,
+    "accuracy": 43.2,
+    "tp_count": 240,
+    "sl_count": 480,
+    "timeout_count": 485,
+    "tp_rate": 19.9,
+    "avg_win_usd": 0.77,
+    "avg_loss_usd": -0.75,
+    "max_drawdown": 90.17,
+    "sharpe": -5.232,
+    "total_fees": 58.37,
+    "total_slippage": 62.35,
+    "total_funding": 1.34,
+    "regime_distribution": {
+      "trending_up": 147,
+      "trending_down": 202,
+      "choppy": 15,
+      "unknown": 0
+    },
+    "regime_performance": {
+      "trending_up": {
+        "trades": 590,
+        "wins": 250,
+        "win_rate": 42.4,
+        "pnl": -71.08
+      },
+      "trending_down": {
+        "trades": 482,
+        "wins": 180,
+        "win_rate": 37.3,
+        "pnl": -78.36
+      },
+      "choppy": {
+        "trades": 133,
+        "wins": 49,
+        "win_rate": 36.8,
+        "pnl": -30.69
+      }
+    },
+    "trade_count_by_month": {
+      "2025-04": {
+        "trades": 159,
+        "wins": 62,
+        "pnl_usd": -53.72,
+        "win_rate": 39.0
+      },
+      "2025-05": {
+        "trades": 258,
+        "wins": 110,
+        "pnl_usd": -46.89,
+        "win_rate": 42.6
+      },
+      "2025-06": {
+        "trades": 568,
+        "wins": 229,
+        "pnl_usd": -58.27,
+        "win_rate": 40.3
+      },
+      "2025-07": {
+        "trades": 220,
+        "wins": 78,
+        "pnl_usd": -21.25,
+        "win_rate": 35.5
+      }
+    }
+  },
+  {
+    "strategy": "regime_aware",
+    "starting_capital": 200.0,
+    "ending_capital": 264.0,
+    "total_pnl_pct": 32.0,
+    "total_trades": 735,
+    "wins": 364,
+    "losses": 371,
+    "win_rate": 49.5,
+    "accuracy": 53.3,
+    "tp_count": 212,
+    "sl_count": 213,
+    "timeout_count": 310,
+    "tp_rate": 28.8,
+    "avg_win_usd": 1.97,
+    "avg_loss_usd": -1.76,
+    "max_drawdown": 19.2,
+    "sharpe": 1.062,
+    "total_fees": 88.32,
+    "total_slippage": 116.8,
+    "total_funding": 2.09,
+    "regime_distribution": {
+      "trending_up": 147,
+      "trending_down": 202,
+      "choppy": 15,
+      "unknown": 0
+    },
+    "regime_performance": {
+      "trending_up": {
+        "trades": 609,
+        "wins": 301,
+        "win_rate": 49.4,
+        "pnl": 54.71
+      },
+      "trending_down": {
+        "trades": 126,
+        "wins": 63,
+        "win_rate": 50.0,
+        "pnl": 9.29
+      }
+    },
+    "trade_count_by_month": {
+      "2025-05": {
+        "trades": 71,
+        "wins": 36,
+        "pnl_usd": 20.44,
+        "win_rate": 50.7
+      },
+      "2025-06": {
+        "trades": 131,
+        "wins": 60,
+        "pnl_usd": -12.5,
+        "win_rate": 45.8
+      },
+      "2025-07": {
+        "trades": 42,
+        "wins": 22,
+        "pnl_usd": 8.77,
+        "win_rate": 52.4
+      },
+      "2025-08": {
+        "trades": 75,
+        "wins": 38,
+        "pnl_usd": 19.53,
+        "win_rate": 50.7
+      },
+      "2025-09": {
+        "trades": 168,
+        "wins": 84,
+        "pnl_usd": -5.41,
+        "win_rate": 50.0
+      },
+      "2025-10": {
+        "trades": 72,
+        "wins": 37,
+        "pnl_usd": 8.24,
+        "win_rate": 51.4
+      },
+      "2025-11": {
+        "trades": 20,
+        "wins": 9,
+        "pnl_usd": -2.46,
+        "win_rate": 45.0
+      },
+      "2025-12": {
+        "trades": 38,
+        "wins": 21,
+        "pnl_usd": 8.28,
+        "win_rate": 55.3
+      },
+      "2026-01": {
+        "trades": 118,
+        "wins": 57,
+        "pnl_usd": 19.1,
+        "win_rate": 48.3
+      }
+    }
+  },
+  {
+    "strategy": "minimal_deriv_focused",
+    "starting_capital": 200.0,
+    "ending_capital": 32.89,
+    "total_pnl_pct": -83.55,
+    "total_trades": 1110,
+    "wins": 448,
+    "losses": 662,
+    "win_rate": 40.4,
+    "accuracy": 44.5,
+    "tp_count": 201,
+    "sl_count": 403,
+    "timeout_count": 506,
+    "tp_rate": 18.1,
+    "avg_win_usd": 0.66,
+    "avg_loss_usd": -0.7,
+    "max_drawdown": 85.62,
+    "sharpe": -5.669,
+    "total_fees": 51.06,
+    "total_slippage": 53.82,
+    "total_funding": 1.28,
+    "regime_distribution": {
+      "trending_up": 147,
+      "trending_down": 202,
+      "choppy": 15,
+      "unknown": 0
+    },
+    "regime_performance": {
+      "trending_up": {
+        "trades": 452,
+        "wins": 188,
+        "win_rate": 41.6,
+        "pnl": -97.47
+      },
+      "trending_down": {
+        "trades": 533,
+        "wins": 217,
+        "win_rate": 40.7,
+        "pnl": -44.68
+      },
+      "choppy": {
+        "trades": 125,
+        "wins": 43,
+        "win_rate": 34.4,
+        "pnl": -24.96
+      }
+    },
+    "trade_count_by_month": {
+      "2025-05": {
+        "trades": 178,
+        "wins": 71,
+        "pnl_usd": -69.04,
+        "win_rate": 39.9
+      },
+      "2025-06": {
+        "trades": 599,
+        "wins": 237,
+        "pnl_usd": -79.55,
+        "win_rate": 39.6
+      },
+      "2025-07": {
+        "trades": 305,
+        "wins": 125,
+        "pnl_usd": -20.7,
+        "win_rate": 41.0
+      },
+      "2025-08": {
+        "trades": 13,
+        "wins": 4,
+        "pnl_usd": -1.64,
+        "win_rate": 30.8
+      },
+      "2025-10": {
+        "trades": 15,
+        "wins": 11,
+        "pnl_usd": 3.83,
+        "win_rate": 73.3
+      }
+    }
+  }
+]

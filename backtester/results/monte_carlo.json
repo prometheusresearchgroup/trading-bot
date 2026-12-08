@@ -1,0 +1,144 @@
+{
+  "n_runs": 1000,
+  "summary": {
+    "mean_pnl": -77.95,
+    "median_pnl": -92.05,
+    "std_pnl": 28.55,
+    "p10_pnl": -99.97,
+    "p25_pnl": -99.35,
+    "p75_pnl": -65.2,
+    "p90_pnl": -29.37,
+    "best_pnl": 0.65,
+    "worst_pnl": -100.0,
+    "profitable_pct": 0.8,
+    "bankrupt_pct": 2.3
+  },
+  "risk_metrics": {
+    "mean_sharpe": -8.383,
+    "mean_sortino": -8.611,
+    "mean_max_drawdown": 78.51,
+    "median_max_drawdown": 92.19,
+    "p90_max_drawdown": 99.97,
+    "mean_win_rate": 37.1
+  },
+  "trade_stats": {
+    "mean_trades": 1187,
+    "mean_scalp_trades": 1170,
+    "mean_long_trades": 16,
+    "mean_tp_count": 206,
+    "mean_sl_count": 433,
+    "mean_timeout_count": 547
+  },
+  "bot_comparison": {
+    "scalper_mean_pnl": -6407.21,
+    "scalper_median_pnl": -4353.1,
+    "longterm_mean_pnl": -113.49,
+    "longterm_median_pnl": 0.0
+  },
+  "session_analysis": {
+    "PEAK": {
+      "mean_pnl": -2349.37,
+      "median_pnl": -2195.84,
+      "pct_positive": 5.4
+    },
+    "LATE_US": {
+      "mean_pnl": -1087.08,
+      "median_pnl": -978.31,
+      "pct_positive": 4.5
+    },
+    "OFFPEAK": {
+      "mean_pnl": -4763.42,
+      "median_pnl": -4526.99,
+      "pct_positive": 0.7
+    },
+    "SATURDAY": {
+      "mean_pnl": -427.46,
+      "median_pnl": -403.28,
+      "pct_positive": 8.6
+    },
+    "SUNDAY": {
+      "mean_pnl": -1300.82,
+      "median_pnl": -1130.91,
+      "pct_positive": 2.8
+    },
+    "DEAD_ZONE": {
+      "mean_pnl": -59.66,
+      "median_pnl": -94.34,
+      "pct_positive": 32.7
+    }
+  },
+  "regime_analysis": {
+    "HIGH": {
+      "mean_pnl": -12.41,
+      "pct_positive": 37.1
+    },
+    "NORMAL": {
+      "mean_pnl": -4220.26,
+      "pct_positive": 1.4
+    },
+    "LOW": {
+      "mean_pnl": -5671.87,
+      "pct_positive": 0.9
+    }
+  },
+  "feature_importance": {
+    "RSI_momentum": 0.109,
+    "mean_reversion": 0.556,
+    "volume_ratio": -0.121,
+    "trend_strength": -0.026,
+    "volatility": -0.358,
+    "range_position": -0.322,
+    "short_term_ROC": 0.155
+  },
+  "generated": "2026-03-09T08:05:29.600376+00:00",
+  "fee_sensitivity": {
+    "0% (zero-fee)": {
+      "fee_rate": 0.0,
+      "mean_pnl": -61.2,
+      "median_pnl": -69.66,
+      "profitable_pct": 0.0,
+      "p10_pnl": -94.74,
+      "p90_pnl": -14.33
+    },
+    "0.01% (maker rebate)": {
+      "fee_rate": 0.0001,
+      "mean_pnl": -65.63,
+      "median_pnl": -70.86,
+      "profitable_pct": 3.0,
+      "p10_pnl": -98.73,
+      "p90_pnl": -22.03
+    },
+    "0.02% (maker)": {
+      "fee_rate": 0.0002,
+      "mean_pnl": -61.71,
+      "median_pnl": -61.72,
+      "profitable_pct": 1.0,
+      "p10_pnl": -99.36,
+      "p90_pnl": -10.94
+    },
+    "0.03% (discounted)": {
+      "fee_rate": 0.0003,
+      "mean_pnl": -72.33,
+      "median_pnl": -85.77,
+      "profitable_pct": 0.0,
+      "p10_pnl": -99.74,
+      "p90_pnl": -19.91
+    },
+    "0.05% (taker)": {
+      "fee_rate": 0.0005,
+      "mean_pnl": -81.6,
+      "median_pnl": -88.52,
+      "profitable_pct": 0.0,
+      "p10_pnl": -99.89,
+      "p90_pnl": -51.86
+    },
+    "0.10% (Drift taker)": {
+      "fee_rate": 0.001,
+      "mean_pnl": -83.92,
+      "median_pnl": -98.44,
+      "profitable_pct": 0.0,
+      "p10_pnl": -100.0,
+      "p90_pnl": -36.64
+    }
+  }
+}

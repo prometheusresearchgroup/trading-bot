@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+config/.env
+logs/
+backtester/cache/
+*.db
+*.sqlite*
+*.log

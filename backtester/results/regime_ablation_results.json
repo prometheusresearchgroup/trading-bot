@@ -1,0 +1,418 @@
+{
+  "A_BASELINE": {
+    "scalper": {
+      "starting_capital": 50.0,
+      "ending_capital": 1088.44,
+      "total_pnl_usd": 1038.44,
+      "total_pnl_pct": 2076.9,
+      "trades": 87,
+      "wins": 64,
+      "losses": 23,
+      "win_rate": 73.6,
+      "liquidations": 0,
+      "max_drawdown_pct": 7.9,
+      "total_fees": 63.43,
+      "total_funding": 10.37,
+      "total_slippage": 75.72,
+      "sharpe": 4.1,
+      "sortino": 12.6,
+      "gate_blocks": {
+        "regime_filter": 94,
+        "cooldown": 0,
+        "exhaustion": 34,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 44,
+          "wins": 34,
+          "losses": 10,
+          "pnl": 564.7124715264077
+        },
+        "trending_down": {
+          "trades": 43,
+          "wins": 30,
+          "losses": 13,
+          "pnl": 473.7268516888318
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "longterm": {
+      "starting_capital": 50.0,
+      "ending_capital": 1073.88,
+      "total_pnl_usd": 1023.88,
+      "total_pnl_pct": 2047.8,
+      "trades": 62,
+      "wins": 60,
+      "losses": 2,
+      "win_rate": 96.8,
+      "liquidations": 0,
+      "max_drawdown_pct": 12.5,
+      "total_fees": 18.1,
+      "total_funding": 8.33,
+      "total_slippage": 18.32,
+      "sharpe": 4.25,
+      "sortino": 2.06,
+      "gate_blocks": {
+        "regime_filter": 76,
+        "cooldown": 1,
+        "exhaustion": 10,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 26,
+          "wins": 26,
+          "losses": 0,
+          "pnl": 491.8606442720403
+        },
+        "trending_down": {
+          "trades": 36,
+          "wins": 34,
+          "losses": 2,
+          "pnl": 532.0183388064105
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "combined_pnl": 2062.32,
+    "total_signals": 622,
+    "total_blocked": 248,
+    "days_simulated": 407
+  },
+  "B_SUPPRESS_DOWN": {
+    "scalper": {
+      "starting_capital": 50.0,
+      "ending_capital": 1123.06,
+      "total_pnl_usd": 1073.06,
+      "total_pnl_pct": 2146.1,
+      "trades": 92,
+      "wins": 67,
+      "losses": 25,
+      "win_rate": 72.8,
+      "liquidations": 0,
+      "max_drawdown_pct": 7.8,
+      "total_fees": 67.18,
+      "total_funding": 11.02,
+      "total_slippage": 80.22,
+      "sharpe": 4.14,
+      "sortino": 13.29,
+      "gate_blocks": {
+        "regime_filter": 92,
+        "cooldown": 0,
+        "exhaustion": 37,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 44,
+          "wins": 34,
+          "losses": 10,
+          "pnl": 564.7124715264081
+        },
+        "trending_down": {
+          "trades": 48,
+          "wins": 33,
+          "losses": 15,
+          "pnl": 508.34617929814294
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "longterm": {
+      "starting_capital": 50.0,
+      "ending_capital": 1113.79,
+      "total_pnl_usd": 1063.79,
+      "total_pnl_pct": 2127.6,
+      "trades": 64,
+      "wins": 62,
+      "losses": 2,
+      "win_rate": 96.9,
+      "liquidations": 0,
+      "max_drawdown_pct": 12.5,
+      "total_fees": 18.7,
+      "total_funding": 9.73,
+      "total_slippage": 18.93,
+      "sharpe": 4.28,
+      "sortino": 2.08,
+      "gate_blocks": {
+        "regime_filter": 75,
+        "cooldown": 1,
+        "exhaustion": 11,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 26,
+          "wins": 26,
+          "losses": 0,
+          "pnl": 491.8606442720404
+        },
+        "trending_down": {
+          "trades": 38,
+          "wins": 36,
+          "losses": 2,
+          "pnl": 571.9304061038497
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "combined_pnl": 2136.85,
+    "total_signals": 620,
+    "total_blocked": 250,
+    "days_simulated": 407
+  },
+  "C_BOOST_RANGE": {
+    "scalper": {
+      "starting_capital": 50.0,
+      "ending_capital": 1060.56,
+      "total_pnl_usd": 1010.56,
+      "total_pnl_pct": 2021.1,
+      "trades": 87,
+      "wins": 64,
+      "losses": 23,
+      "win_rate": 73.6,
+      "liquidations": 0,
+      "max_drawdown_pct": 8.2,
+      "total_fees": 63.38,
+      "total_funding": 10.39,
+      "total_slippage": 75.65,
+      "sharpe": 4.07,
+      "sortino": 12.45,
+      "gate_blocks": {
+        "regime_filter": 99,
+        "cooldown": 0,
+        "exhaustion": 36,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 44,
+          "wins": 34,
+          "losses": 10,
+          "pnl": 536.8369785478858
+        },
+        "trending_down": {
+          "trades": 43,
+          "wins": 30,
+          "losses": 13,
+          "pnl": 473.72685168883186
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "longterm": {
+      "starting_capital": 50.0,
+      "ending_capital": 1053.33,
+      "total_pnl_usd": 1003.33,
+      "total_pnl_pct": 2006.7,
+      "trades": 62,
+      "wins": 60,
+      "losses": 2,
+      "win_rate": 96.8,
+      "liquidations": 0,
+      "max_drawdown_pct": 12.5,
+      "total_fees": 18.1,
+      "total_funding": 7.97,
+      "total_slippage": 18.32,
+      "sharpe": 4.24,
+      "sortino": 2.05,
+      "gate_blocks": {
+        "regime_filter": 88,
+        "cooldown": 1,
+        "exhaustion": 10,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 26,
+          "wins": 26,
+          "losses": 0,
+          "pnl": 471.30915057937966
+        },
+        "trending_down": {
+          "trades": 36,
+          "wins": 34,
+          "losses": 2,
+          "pnl": 532.0183388064103
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "combined_pnl": 2013.89,
+    "total_signals": 626,
+    "total_blocked": 263,
+    "days_simulated": 407
+  },
+  "D_COMBINED": {
+    "scalper": {
+      "starting_capital": 50.0,
+      "ending_capital": 1095.18,
+      "total_pnl_usd": 1045.18,
+      "total_pnl_pct": 2090.4,
+      "trades": 92,
+      "wins": 67,
+      "losses": 25,
+      "win_rate": 72.8,
+      "liquidations": 0,
+      "max_drawdown_pct": 8.0,
+      "total_fees": 67.13,
+      "total_funding": 11.04,
+      "total_slippage": 80.15,
+      "sharpe": 4.1,
+      "sortino": 13.12,
+      "gate_blocks": {
+        "regime_filter": 97,
+        "cooldown": 0,
+        "exhaustion": 39,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 44,
+          "wins": 34,
+          "losses": 10,
+          "pnl": 536.8369785478857
+        },
+        "trending_down": {
+          "trades": 48,
+          "wins": 33,
+          "losses": 15,
+          "pnl": 508.34617929814306
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "longterm": {
+      "starting_capital": 50.0,
+      "ending_capital": 1093.24,
+      "total_pnl_usd": 1043.24,
+      "total_pnl_pct": 2086.5,
+      "trades": 64,
+      "wins": 62,
+      "losses": 2,
+      "win_rate": 96.9,
+      "liquidations": 0,
+      "max_drawdown_pct": 12.5,
+      "total_fees": 18.7,
+      "total_funding": 9.36,
+      "total_slippage": 18.93,
+      "sharpe": 4.27,
+      "sortino": 2.06,
+      "gate_blocks": {
+        "regime_filter": 87,
+        "cooldown": 1,
+        "exhaustion": 11,
+        "daily_risk": 0
+      },
+      "regime_trades": {
+        "trending_up": {
+          "trades": 26,
+          "wins": 26,
+          "losses": 0,
+          "pnl": 471.30915057937966
+        },
+        "trending_down": {
+          "trades": 38,
+          "wins": 36,
+          "losses": 2,
+          "pnl": 571.9304061038496
+        },
+        "choppy": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        },
+        "unknown": {
+          "trades": 0,
+          "wins": 0,
+          "losses": 0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "combined_pnl": 2088.42,
+    "total_signals": 624,
+    "total_blocked": 265,
+    "days_simulated": 407
+  }
+}

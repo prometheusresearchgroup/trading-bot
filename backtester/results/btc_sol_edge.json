@@ -1,0 +1,583 @@
+{
+  "lead_lag": {
+    "btc_leads_sol": {
+      "lag_1d": {
+        "correlation": -0.024,
+        "direction_accuracy_all": 50.7,
+        "direction_accuracy_large": 51.8,
+        "n_pairs": 609,
+        "n_large_pairs": 353
+      },
+      "lag_2d": {
+        "correlation": 0.0027,
+        "direction_accuracy_all": 49.8,
+        "direction_accuracy_large": 51.4,
+        "n_pairs": 608,
+        "n_large_pairs": 352
+      },
+      "lag_3d": {
+        "correlation": -0.0637,
+        "direction_accuracy_all": 45.8,
+        "direction_accuracy_large": 44.3,
+        "n_pairs": 607,
+        "n_large_pairs": 352
+      },
+      "lag_5d": {
+        "correlation": 0.0207,
+        "direction_accuracy_all": 51.2,
+        "direction_accuracy_large": 54.6,
+        "n_pairs": 605,
+        "n_large_pairs": 350
+      }
+    },
+    "sol_leads_btc": {
+      "lag_1d": {
+        "correlation": -0.0273,
+        "direction_accuracy_all": 52.2,
+        "direction_accuracy_large": 53.1,
+        "n_pairs": 609,
+        "n_large_pairs": 471
+      },
+      "lag_2d": {
+        "correlation": 0.0161,
+        "direction_accuracy_all": 51.0,
+        "direction_accuracy_large": 51.7,
+        "n_pairs": 608,
+        "n_large_pairs": 470
+      },
+      "lag_3d": {
+        "correlation": -0.0179,
+        "direction_accuracy_all": 45.8,
+        "direction_accuracy_large": 44.6,
+        "n_pairs": 607,
+        "n_large_pairs": 469
+      },
+      "lag_5d": {
+        "correlation": 0.0401,
+        "direction_accuracy_all": 51.7,
+        "direction_accuracy_large": 52.0,
+        "n_pairs": 605,
+        "n_large_pairs": 467
+      }
+    },
+    "same_day_correlation": 0.7854,
+    "n_days": 610
+  },
+  "spread_dynamics": {
+    "ratio_mean": 0.00186605,
+    "ratio_std": 0.00042027,
+    "ratio_range": [
+      0.00118198,
+      0.00273304
+    ],
+    "total_days": 611,
+    "mean_reversion": {
+      "after_z_above_1.5": {
+        "n_events": 76,
+        "reversion_rate_10d": 72.4,
+        "events": [
+          {
+            "date": "2024-07-21",
+            "z": 2.59,
+            "reverted": false,
+            "min_z_next_10d": 1.01
+          },
+          {
+            "date": "2024-07-22",
+            "z": 1.94,
+            "reverted": true,
+            "min_z_next_10d": 0.27
+          },
+          {
+            "date": "2024-07-23",
+            "z": 1.65,
+            "reverted": true,
+            "min_z_next_10d": -0.3
+          },
+          {
+            "date": "2024-07-24",
+            "z": 2.46,
+            "reverted": true,
+            "min_z_next_10d": -1.35
+          },
+          {
+            "date": "2024-07-26",
+            "z": 1.97,
+            "reverted": true,
+            "min_z_next_10d": -1.35
+          },
+          {
+            "date": "2024-07-27",
+            "z": 1.91,
+            "reverted": true,
+            "min_z_next_10d": -1.35
+          },
+          {
+            "date": "2024-07-28",
+            "z": 1.76,
+            "reverted": true,
+            "min_z_next_10d": -1.35
+          },
+          {
+            "date": "2024-07-29",
+            "z": 1.79,
+            "reverted": true,
+            "min_z_next_10d": -1.35
+          },
+          {
+            "date": "2024-09-29",
+            "z": 1.84,
+            "reverted": true,
+            "min_z_next_10d": -1.04
+          },
+          {
+            "date": "2024-09-30",
+            "z": 1.6,
+            "reverted": true,
+            "min_z_next_10d": -1.04
+          }
+        ]
+      },
+      "after_z_below_neg1.5": {
+        "n_events": 101,
+        "reversion_rate_10d": 35.6,
+        "events": [
+          {
+            "date": "2024-08-16",
+            "z": -1.71,
+            "reverted": true,
+            "max_z_next_10d": 0.02
+          },
+          {
+            "date": "2024-08-21",
+            "z": -1.61,
+            "reverted": true,
+            "max_z_next_10d": 0.02
+          },
+          {
+            "date": "2024-08-31",
+            "z": -1.87,
+            "reverted": true,
+            "max_z_next_10d": -0.26
+          },
+          {
+            "date": "2024-09-01",
+            "z": -2.32,
+            "reverted": true,
+            "max_z_next_10d": -0.26
+          },
+          {
+            "date": "2024-09-02",
+            "z": -1.64,
+            "reverted": true,
+            "max_z_next_10d": -0.26
+          },
+          {
+            "date": "2024-09-03",
+            "z": -2.23,
+            "reverted": true,
+            "max_z_next_10d": -0.26
+          },
+          {
+            "date": "2024-09-15",
+            "z": -1.92,
+            "reverted": true,
+            "max_z_next_10d": 0.72
+          },
+          {
+            "date": "2024-09-17",
+            "z": -2.18,
+            "reverted": true,
+            "max_z_next_10d": 1.45
+          },
+          {
+            "date": "2024-09-18",
+            "z": -2.04,
+            "reverted": true,
+            "max_z_next_10d": 1.45
+          },
+          {
+            "date": "2024-10-17",
+            "z": -1.53,
+            "reverted": true,
+            "max_z_next_10d": 3.58
+          }
+        ]
+      }
+    },
+    "verdict": "PARTIAL"
+  },
+  "beta_analysis": {
+    "overall_beta": 1.39,
+    "beta_stability": {
+      "mean": 1.467,
+      "stdev": 0.328,
+      "min": 0.786,
+      "max": 2.254,
+      "n_windows": 580
+    },
+    "beta_by_move_size": {
+      "btc_up_big_gt3pct": {
+        "n": 51,
+        "avg_btc_move_pct": 5.0,
+        "avg_sol_move_pct": 6.75,
+        "effective_beta": 1.35
+      },
+      "btc_up_med_1_3pct": {
+        "n": 125,
+        "avg_btc_move_pct": 1.81,
+        "avg_sol_move_pct": 2.46,
+        "effective_beta": 1.359
+      },
+      "btc_down_med_1_3pct": {
+        "n": 125,
+        "avg_btc_move_pct": -1.8,
+        "avg_sol_move_pct": -2.96,
+        "effective_beta": 1.647
+      },
+      "btc_down_big_lt_neg3pct": {
+        "n": 52,
+        "avg_btc_move_pct": -4.6,
+        "avg_sol_move_pct": -6.38,
+        "effective_beta": 1.387
+      }
+    }
+  },
+  "decoupling": {
+    "total_decoupling_events": 6,
+    "btc_up_sol_down": {
+      "n": 3,
+      "sol_catches_up_3d_pct": 100.0,
+      "sol_catches_up_5d_pct": 33.3,
+      "avg_sol_3d_return": 2.82,
+      "avg_sol_5d_return": -1.03,
+      "events": [
+        {
+          "date": "2024-08-16",
+          "btc_move_pct": 2.33,
+          "sol_move_pct": -2.43,
+          "btc_direction": "up",
+          "sol_direction": "down",
+          "sol_1d_pct": 2.04,
+          "sol_2d_pct": 2.41,
+          "sol_3d_pct": 3.77,
+          "sol_5d_pct": 2.66,
+          "btc_1d_pct": 1.03,
+          "btc_2d_pct": -0.77,
+          "btc_3d_pct": 0.97,
+          "btc_5d_pct": 3.87
+        },
+        {
+          "date": "2024-12-04",
+          "btc_move_pct": 2.94,
+          "sol_move_pct": -1.98,
+          "btc_direction": "up",
+          "sol_direction": "down",
+          "sol_1d_pct": 2.92,
+          "sol_2d_pct": 3.36,
+          "sol_3d_pct": 3.86,
+          "sol_5d_pct": -5.52,
+          "btc_1d_pct": -1.72,
+          "btc_2d_pct": 1.16,
+          "btc_3d_pct": 1.19,
+          "btc_5d_pct": -1.43
+        },
+        {
+          "date": "2025-03-01",
+          "btc_move_pct": 2.05,
+          "sol_move_pct": -3.04,
+          "btc_direction": "up",
+          "sol_direction": "down",
+          "sol_1d_pct": 24.47,
+          "sol_2d_pct": -1.09,
+          "sol_3d_pct": 0.82,
+          "sol_5d_pct": -0.22,
+          "btc_1d_pct": 9.56,
+          "btc_2d_pct": 0.13,
+          "btc_3d_pct": 1.4,
+          "btc_5d_pct": 4.51
+        }
+      ]
+    },
+    "btc_down_sol_up": {
+      "n": 3,
+      "sol_catches_up_3d_pct": 33.3,
+      "sol_catches_up_5d_pct": 33.3,
+      "avg_sol_3d_return": 5.13,
+      "avg_sol_5d_return": 7.04,
+      "events": [
+        {
+          "date": "2024-06-24",
+          "btc_move_pct": -4.61,
+          "sol_move_pct": 2.85,
+          "btc_direction": "down",
+          "sol_direction": "up",
+          "sol_1d_pct": 3.24,
+          "sol_2d_pct": 3.36,
+          "sol_3d_pct": 13.03,
+          "sol_5d_pct": 5.83,
+          "btc_1d_pct": 2.53,
+          "btc_2d_pct": 0.92,
+          "btc_3d_pct": 2.26,
+          "btc_5d_pct": 1.05
+        },
+        {
+          "date": "2025-01-22",
+          "btc_move_pct": -2.34,
+          "sol_move_pct": 2.78,
+          "btc_direction": "down",
+          "sol_direction": "up",
+          "sol_1d_pct": -1.62,
+          "sol_2d_pct": -1.53,
+          "sol_3d_pct": -0.38,
+          "sol_5d_pct": -8.71,
+          "btc_1d_pct": 0.26,
+          "btc_2d_pct": 1.14,
+          "btc_3d_pct": 1.03,
+          "btc_5d_pct": -1.55
+        },
+        {
+          "date": "2025-02-25",
+          "btc_move_pct": -3.2,
+          "sol_move_pct": 1.65,
+          "btc_direction": "down",
+          "sol_direction": "up",
+          "sol_1d_pct": -6.28,
+          "sol_2d_pct": -4.58,
+          "sol_3d_pct": 2.73,
+          "sol_5d_pct": 23.99,
+          "btc_1d_pct": -5.06,
+          "btc_2d_pct": -4.46,
+          "btc_3d_pct": -4.84,
+          "btc_5d_pct": 6.39
+        }
+      ]
+    }
+  },
+  "sol_trading_strategies": {
+    "btc_large_move_follow": {
+      "description": "After BTC >2% move, enter SOL same direction next day",
+      "n_trades": 196,
+      "accuracy_pct": 57.1,
+      "avg_return_per_trade_pct": 0.36,
+      "sample_trades": [
+        {
+          "date": "2024-06-24",
+          "btc_move": -4.61,
+          "direction": "short",
+          "sol_next_day": 3.24,
+          "win": false
+        },
+        {
+          "date": "2024-06-25",
+          "btc_move": 2.53,
+          "direction": "long",
+          "sol_next_day": 0.12,
+          "win": true
+        },
+        {
+          "date": "2024-06-28",
+          "btc_move": -2.12,
+          "direction": "short",
+          "sol_next_day": 0.17,
+          "win": false
+        },
+        {
+          "date": "2024-06-30",
+          "btc_move": 2.92,
+          "direction": "long",
+          "sol_next_day": 0.08,
+          "win": true
+        },
+        {
+          "date": "2024-07-03",
+          "btc_move": -3.04,
+          "direction": "short",
+          "sol_next_day": -9.15,
+          "win": true
+        },
+        {
+          "date": "2024-07-04",
+          "btc_move": -5.18,
+          "direction": "short",
+          "sol_next_day": 5.1,
+          "win": false
+        },
+        {
+          "date": "2024-07-06",
+          "btc_move": 2.84,
+          "direction": "long",
+          "sol_next_day": -8.02,
+          "win": false
+        },
+        {
+          "date": "2024-07-07",
+          "btc_move": -4.1,
+          "direction": "short",
+          "sol_next_day": 6.22,
+          "win": false
+        },
+        {
+          "date": "2024-07-09",
+          "btc_move": 2.36,
+          "direction": "long",
+          "sol_next_day": 0.42,
+          "win": true
+        },
+        {
+          "date": "2024-07-13",
+          "btc_move": 2.27,
+          "direction": "long",
+          "sol_next_day": 4.06,
+          "win": true
+        }
+      ]
+    },
+    "btc_very_large_move_follow": {
+      "description": "After BTC >3% move, enter SOL same direction next day",
+      "n_trades": 103,
+      "accuracy_pct": 58.3,
+      "avg_return_per_trade_pct": 0.24
+    },
+    "btc_2day_momentum": {
+      "description": "After 2 consecutive BTC >1% same-direction days, enter SOL",
+      "n_trades": 104,
+      "accuracy_pct": 47.1,
+      "avg_return_per_trade_pct": -0.24
+    },
+    "divergence_reversal": {
+      "description": "BTC up >2% but SOL down >1%: long SOL next day (catch-up bet)",
+      "n_trades": 6,
+      "accuracy_pct": 83.3,
+      "avg_return_per_trade_pct": 5.68,
+      "sample_trades": [
+        {
+          "direction": "short",
+          "btc": -4.61,
+          "sol_today": 2.85,
+          "sol_next_day": 3.24,
+          "win": false
+        },
+        {
+          "direction": "long",
+          "btc": 2.33,
+          "sol_today": -2.43,
+          "sol_next_day": 2.04,
+          "win": true
+        },
+        {
+          "direction": "long",
+          "btc": 2.94,
+          "sol_today": -1.98,
+          "sol_next_day": 2.92,
+          "win": true
+        },
+        {
+          "direction": "short",
+          "btc": -2.34,
+          "sol_today": 2.78,
+          "sol_next_day": -1.62,
+          "win": true
+        },
+        {
+          "direction": "short",
+          "btc": -3.2,
+          "sol_today": 1.65,
+          "sol_next_day": -6.28,
+          "win": true
+        },
+        {
+          "direction": "long",
+          "btc": 2.05,
+          "sol_today": -3.04,
+          "sol_next_day": 24.47,
+          "win": true
+        }
+      ]
+    }
+  },
+  "correlation_regimes": {
+    "correlation_stats": {
+      "mean_20d": 0.784,
+      "stdev_20d": 0.113,
+      "min_20d": 0.4,
+      "max_20d": 0.96,
+      "pct_below_0.5": 3.2,
+      "pct_below_0.3": 0.0
+    },
+    "low_correlation_periods": [],
+    "post_breakdown_analysis": {
+      "n_breakdowns": 0,
+      "avg_daily_abs_return_post_breakdown": 0,
+      "avg_daily_abs_return_overall": 3.25,
+      "vol_ratio": 0
+    }
+  },
+  "btc_trading_edge": {
+    "btc_momentum_2day": {
+      "n_trades": 104,
+      "accuracy_pct": 47.1,
+      "avg_return_pct": -0.15
+    },
+    "btc_mean_reversion_3pct": {
+      "n_trades": 103,
+      "accuracy_pct": 46.6,
+      "avg_return_pct": -0.04
+    },
+    "dual_btc_sol_aligned": {
+      "n_trades": 84,
+      "accuracy_pct": 48.8,
+      "avg_return_pct": -0.39,
+      "sample_trades": [
+        {
+          "direction": "short",
+          "combined_return": 7.17,
+          "btc_next": -5.18,
+          "sol_next": -9.15,
+          "win": true
+        },
+        {
+          "direction": "short",
+          "combined_return": -2.2,
+          "btc_next": -0.69,
+          "sol_next": 5.1,
+          "win": false
+        },
+        {
+          "direction": "long",
+          "combined_return": -0.07,
+          "btc_next": -0.55,
+          "sol_next": 0.42,
+          "win": false
+        },
+        {
+          "direction": "long",
+          "combined_return": 7.25,
+          "btc_next": 6.49,
+          "sol_next": 8.0,
+          "win": true
+        },
+        {
+          "direction": "long",
+          "combined_return": 0.6,
+          "btc_next": 0.5,
+          "sol_next": 0.7,
+          "win": true
+        }
+      ]
+    }
+  },
+  "verdict": {
+    "exploitable_edges": [
+      "  \u2713 btc_large_move_follow: 57.1% accuracy, +0.36%/trade (n=196)",
+      "  \u2713 btc_very_large_move_follow: 58.3% accuracy, +0.24%/trade (n=103)"
+    ],
+    "noise_or_marginal": [
+      "  \u2717 btc_2day_momentum: 47.1% accuracy, -0.24%/trade (n=104)",
+      "  ? divergence_reversal: insufficient data (n=6)",
+      "  \u2717 btc_momentum_2day: 47.1% accuracy, -0.15%/trade (n=104)",
+      "  \u2717 btc_mean_reversion_3pct: 46.6% accuracy, -0.04%/trade (n=103)",
+      "  \u2717 dual_btc_sol_aligned: 48.8% accuracy, -0.39%/trade (n=84)"
+    ]
+  }
+}

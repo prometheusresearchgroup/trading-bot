@@ -1,0 +1,212 @@
+{
+  "_description": "Longterm Bot — S21 Polished Gem. 5x base (dynamic via confidence/regime). 10.0% TP (trailing) / 5.0% SL. 4h signals.",
+  "_timeframe": "longterm",
+  "_trade_style": "S21 strategy lab champion: longterm component. +$547 from $50, 60.4% WR, 22% DD, 0 liquidations.",
+  "_s21_result": "S21: $50→$597, 53 trades, 60.4% WR, 21.7% DD, Sharpe 3.19, Sortino 4.83",
+  "_prev_v4_note": "V4: Mirrors scalper optimal. SL widened to 10.0% (from 7.0%).",
+  "weights": {
+    "technical": 0.0,
+    "derivatives": 0.20,
+    "rangefinder": 0.50,
+    "sentiment_grok": 0.10,
+    "drift_liquidations": 0.0,
+    "exchange_flows": 0.0,
+    "whale_activity": 0.0,
+    "whale_money_flow": 0.0,
+    "stock_market": 0.0,
+    "qqq": 0.0,
+    "domestic_market": 0.10,
+    "geopolitical": 0.0,
+    "intl_relations": 0.0,
+    "intl_trade": 0.0,
+    "orderbook_imbalance": 0.0,
+    "volume_anomaly": 0.0,
+    "cia_intel": 0.10,
+    "manipulation_detector": 0.0
+  },
+  "signal_thresholds": {
+    "strong_buy": 0.64,
+    "buy": 0.56,
+    "neutral_low": 0.44,
+    "sell": 0.36,
+    "strong_sell": 0.28,
+    "downtrend_strong_buy": 0.70,
+    "min_agreeing_indicators": 2,
+    "_note": "Symmetric around 0.50. Identical to scalper thresholds. Downtrend guard: STRONG signals need 0.70+ AND 2+ indicators agreeing."
+  },
+  "position_sizing": {
+    "strong_buy_pct": 0.7,
+    "buy_pct": 0.3,
+    "strong_sell_pct": 0.7,
+    "sell_pct": 0.3,
+    "min_confidence": 0.60,
+    "_s21_note": "S21: STRONG 70% / WEAK 30% sizing.",
+    "_champion_note": "CHAMPION_NOTRAIL: confidence floor raised 0.55→0.60 (R10 +$275)"
+  },
+  "risk": {
+    "sl_pct": 5.0,
+    "tp_pct": 10.0,
+    "leverage": 5,
+    "liq_wall_buffer_pct": 2.0,
+    "max_concurrent_positions": 1,
+    "max_loss_per_trade_pct": 0.30,
+    "_s21_note": "S21: 5x base leverage (dynamic). 10%TP/5%SL. At 5x, liquidation at 17.5% — massive buffer above 5% SL. Zero liquidations in 407-day backtest."
+  },
+  "trailing_tp": {
+    "enabled": false,
+    "trigger_pct": 10.0,
+    "trail_distance_pct": 2.0,
+    "extended_timeout_mult": 3.0,
+    "_s21_note": "S21: trigger at 10.0% (from 9.17%), trail distance 2.0% (from 1.67%). Wider trail for multi-day holds.",
+    "_champion_note": "CHAMPION_NOTRAIL: trailing OFF (+$278 longterm). Re-eval handles exits better."
+  },
+  "s21": {
+    "_note": "S21 Polished Gem modifiers — applied by funds/s21_modifiers.py",
+    "confidence_leverage": {
+      "enabled": true,
+      "strong_mult": 1.5,
+      "weak_mult": 0.5,
+      "_note": "STRONG: 5x×1.5=7x. Regular: 5x×0.5=2x."
+    },
+    "regime_leverage": {
+      "enabled": true,
+      "trending_up_mult": 1.2,
+      "trending_down_mult": 1.0,
+      "choppy_mult": 0.5,
+      "_note": "Choppy cuts leverage. Trending up gets boost."
+    },
+    "choppy_skip": true,
+    "asymmetric_beta": {
+      "enabled": true,
+      "short_tp_sl_mult": 1.30,
+      "_note": "SOL downside beta 1.49x (confirmed multi-year quarterly data). Short positions get 1.30x wider TP/SL."
+    },
+    "geometric_sizing": {
+      "enabled": true,
+      "base_capital": 50.0,
+      "cap": 2.5,
+      "_note": "Scale with account growth, cap at 2.5x base."
+    },
+    "vol_scaling": {
+      "enabled": true,
+      "target_pct": 0.025,
+      "_note": "Target 2.5% daily vol."
+    },
+    "offpeak_sizing": {
+      "enabled": true,
+      "offpeak_mult": 0.6,
+      "_note": "Reduce to 60% size during offpeak hours."
+    },
+    "correlation_gate": {
+      "enabled": true,
+      "high_corr_threshold": 0.85,
+      "low_corr_threshold": 0.70,
+      "high_corr_btc_mult": 0.50,
+      "low_corr_btc_mult": 1.30,
+      "_note": "R3: Modulate BTC edge by 20d SOL-BTC correlation. r>0.85=dampen, r<0.70=boost."
+    },
+    "vol_regime_tpsl": {
+      "enabled": true,
+      "median_atr_pct": 0.35,
+      "max_widen_mult": 1.30,
+      "max_tighten_mult": 0.75,
+      "_note": "R3: Adjust TP/SL by realized vol vs median. Widen in high vol, tighten in low vol."
+    },
+    "post_chop_caution": {
+      "enabled": true,
+      "duration_hours": 48,
+      "long_capital_mult": 0.70,
+      "short_sl_widen_mult": 1.15,
+      "_note": "R3: SOL choppy→bear 100% (N=3, -15.5% avg 10d). Reduce longs 30%, widen short SL 15% for 48h."
+    },
+    "halving_cycle_bias": {
+      "enabled": true,
+      "last_halving_date": "2024-04-20",
+      "bull_phase_months": 18,
+      "bear_end_months": 30,
+      "bull_short_capital_mult": 0.87,
+      "bear_long_capital_mult": 0.87,
+      "_note": "R3: Weak directional nudge from BTC 4-year halving cycle. Currently ~22mo = bear phase."
+    },
+    "prometheus": {
+      "_note": "Theory-derived modifiers from Project Prometheus (Time's Ledger Theory)",
+      "desert_width_sizing": {
+        "enabled": true,
+        "min_mult": 0.4,
+        "max_mult": 1.3,
+        "_note": "Scale position by indicator agreement gap (wider desert = more stable = larger position)"
+      },
+      "signal_compatibility": {
+        "enabled": true,
+        "neutral_zone": 0.05,
+        "_note": "Cross-geometry indicators must agree ({2,3}/{5} cipher: incompatible geometries don't mix)"
+      },
+      "inconclusive_transition": {
+        "enabled": true,
+        "transition_threshold": 0.60,
+        "_note": "Spike in NEUTRAL signals = regime transition (noble gas node), bust regime cache"
+      },
+      "adaptive_interval": {
+        "enabled": true,
+        "target_atr_pct": 2.5,
+        "min_interval_mult": 0.5,
+        "max_interval_mult": 2.5,
+        "_note": "Signal interval self-adjusts with volatility (heartbeat self-adjustment from TLT)"
+      },
+      "accumulation_mode": {
+        "enabled": true,
+        "capital_fraction": 0.15,
+        "_note": "Micro-DCA in trending_down when signals are weak (Hilbert domain — featureless but not empty)"
+      }
+    }
+  },
+  "btc_edge": {
+    "enabled": true,
+    "large_move_threshold_pct": 2.0,
+    "divergence_reversal": true
+  },
+  "lending": {
+    "sol_apr_pct": 7.5,
+    "usdc_apr_pct": 5.0,
+    "platform_sol": "jupsol",
+    "platform_usdc": "drift_vault"
+  },
+  "signal_reeval": {
+    "enabled": true,
+    "flip_close": true,
+    "neutral_close": true,
+    "min_hold_minutes": 360,
+    "check_interval_sec": 1800,
+    "_champion_note": "CHAMPION_NOTRAIL: R11 #1 discovery. 97% WR longterm. Exit on signal flip or neutral after 6h min hold."
+  },
+  "schedule": {
+    "signal_interval_sec": 14400,
+    "position_check_sec": 1800,
+    "timeout_base_minutes": 15120,
+    "_note": "10.5 days (15120min). Longterm holds are expected to run days/weeks. Re-eval handles exits."
+  },
+  "exhaustion_gate": {
+    "threshold_12h_pct": 6.0,
+    "threshold_4h_pct": 4.0
+  },
+  "cooldown": {
+    "same_direction_hours": 8
+  },
+  "daily_risk": {
+    "profit_target_pct": 0.15,
+    "loss_tiers": [
+      {"up_to": 500, "loss_limit_pct": 0.20},
+      {"up_to": 2000, "loss_limit_pct": 0.12},
+      {"up_to": 5000, "loss_limit_pct": 0.08},
+      {"above": 5000, "loss_limit_pct": 0.05}
+    ]
+  },
+  "_optimization_meta": {
+    "optimized_at": "2026-02-27",
+    "optimizer": "realistic_simulator S21 strategy lab",
+    "mode": "S21 Polished Gem — Memory Cortex informed",
+    "data": "105,120 SOL 5m candles, 407 days",
+    "s21_result": "Longterm: $50→$597, 60.4% WR, 22% DD, Sharpe 3.19, 0 liquidations",
+    "prev_backup": "strategy_longterm.bak.json"
+  }
+}

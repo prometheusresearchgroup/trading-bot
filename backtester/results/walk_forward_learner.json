@@ -1,0 +1,886 @@
+{
+  "meta": {
+    "train_days": 90,
+    "gap_days": 1,
+    "test_days": 30,
+    "step_days": 30,
+    "n_windows": 17,
+    "date_range": "2024-06-21 to 2026-02-21",
+    "total_days": 611
+  },
+  "regime_distribution": {
+    "unknown": 49,
+    "trending_up": 260,
+    "choppy": 24,
+    "trending_down": 278
+  },
+  "window_results": [
+    {
+      "window_id": 0,
+      "train_period": "2024-06-21..2024-09-18",
+      "test_period": "2024-09-20..2024-10-19",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 53.33,
+        "derivatives": 53.16,
+        "rangefinder": 52.0,
+        "sentiment_grok": 50.0,
+        "stock_market": 53.16,
+        "qqq": 47.06,
+        "domestic_market": 58.33
+      },
+      "test_indicator_accuracy": {
+        "technical": 48.28,
+        "derivatives": 55.17,
+        "rangefinder": 44.83,
+        "sentiment_grok": 40.0,
+        "stock_market": 48.28,
+        "qqq": 48.28,
+        "domestic_market": 48.28
+      },
+      "r7_test_accuracy": 48.28,
+      "r7_test_trade_accuracy": 44.44,
+      "optimized_weights": {
+        "technical": 0.185,
+        "derivatives": 0.176,
+        "stock_market": 0.176,
+        "domestic_market": 0.463
+      },
+      "optimized_test_accuracy": 48.28,
+      "optimized_test_trade_accuracy": 33.33
+    },
+    {
+      "window_id": 1,
+      "train_period": "2024-07-21..2024-10-18",
+      "test_period": "2024-10-20..2024-11-18",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 52.81,
+        "derivatives": 48.31,
+        "rangefinder": 50.56,
+        "sentiment_grok": 33.33,
+        "stock_market": 47.19,
+        "qqq": 48.15,
+        "domestic_market": 51.69
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 48.28,
+        "rangefinder": 51.72,
+        "sentiment_grok": 55.17,
+        "stock_market": 65.52,
+        "qqq": 65.52,
+        "domestic_market": 65.52
+      },
+      "r7_test_accuracy": 51.72,
+      "r7_test_trade_accuracy": 62.5,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 51.72,
+      "optimized_test_trade_accuracy": 62.5
+    },
+    {
+      "window_id": 2,
+      "train_period": "2024-08-20..2024-11-17",
+      "test_period": "2024-11-19..2024-12-18",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 46.07,
+        "derivatives": 53.93,
+        "rangefinder": 50.56,
+        "sentiment_grok": 53.85,
+        "stock_market": 56.18,
+        "qqq": 55.06,
+        "domestic_market": 57.3
+      },
+      "test_indicator_accuracy": {
+        "technical": 62.07,
+        "derivatives": 55.17,
+        "rangefinder": 51.72,
+        "sentiment_grok": 51.72,
+        "stock_market": 37.93,
+        "qqq": 37.93,
+        "domestic_market": 37.93
+      },
+      "r7_test_accuracy": 37.93,
+      "r7_test_trade_accuracy": 25.0,
+      "optimized_weights": {
+        "derivatives": 0.149,
+        "sentiment_grok": 0.146,
+        "stock_market": 0.235,
+        "qqq": 0.192,
+        "domestic_market": 0.277
+      },
+      "optimized_test_accuracy": 37.93,
+      "optimized_test_trade_accuracy": 45.45
+    },
+    {
+      "window_id": 3,
+      "train_period": "2024-09-19..2024-12-17",
+      "test_period": "2024-12-19..2025-01-17",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 50.56,
+        "derivatives": 55.06,
+        "rangefinder": 49.44,
+        "sentiment_grok": 50.72,
+        "stock_market": 51.69,
+        "qqq": 51.69,
+        "domestic_market": 51.69
+      },
+      "test_indicator_accuracy": {
+        "technical": 55.17,
+        "derivatives": 55.17,
+        "rangefinder": 48.28,
+        "sentiment_grok": 48.28,
+        "stock_market": 58.62,
+        "qqq": 34.48,
+        "domestic_market": 41.38
+      },
+      "r7_test_accuracy": 44.83,
+      "r7_test_trade_accuracy": 42.86,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 44.83,
+      "optimized_test_trade_accuracy": 42.86
+    },
+    {
+      "window_id": 4,
+      "train_period": "2024-10-19..2025-01-16",
+      "test_period": "2025-01-18..2025-02-16",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 52.81,
+        "derivatives": 53.93,
+        "rangefinder": 50.56,
+        "sentiment_grok": 50.56,
+        "stock_market": 52.81,
+        "qqq": 47.19,
+        "domestic_market": 48.31
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 41.38,
+        "rangefinder": 58.62,
+        "sentiment_grok": 41.38,
+        "stock_market": 41.38,
+        "qqq": 44.83,
+        "domestic_market": 41.38
+      },
+      "r7_test_accuracy": 51.72,
+      "r7_test_trade_accuracy": 50.0,
+      "optimized_weights": {
+        "technical": 0.294,
+        "derivatives": 0.412,
+        "stock_market": 0.294
+      },
+      "optimized_test_accuracy": 41.38,
+      "optimized_test_trade_accuracy": 50.0
+    },
+    {
+      "window_id": 5,
+      "train_period": "2024-11-18..2025-02-15",
+      "test_period": "2025-02-17..2025-03-18",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 55.06,
+        "derivatives": 51.69,
+        "rangefinder": 52.81,
+        "sentiment_grok": 46.07,
+        "stock_market": 46.07,
+        "qqq": 40.45,
+        "domestic_market": 40.45
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 48.28,
+        "rangefinder": 37.93,
+        "sentiment_grok": 55.17,
+        "stock_market": 48.28,
+        "qqq": 41.38,
+        "domestic_market": 51.72
+      },
+      "r7_test_accuracy": 37.93,
+      "r7_test_trade_accuracy": 66.67,
+      "optimized_weights": {
+        "technical": 0.643,
+        "rangefinder": 0.357
+      },
+      "optimized_test_accuracy": 41.38,
+      "optimized_test_trade_accuracy": 50.0
+    },
+    {
+      "window_id": 6,
+      "train_period": "2024-12-18..2025-03-17",
+      "test_period": "2025-03-19..2025-04-17",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 47.19,
+        "derivatives": 48.31,
+        "rangefinder": 50.56,
+        "sentiment_grok": 47.19,
+        "stock_market": 48.31,
+        "qqq": 40.45,
+        "domestic_market": 43.82
+      },
+      "test_indicator_accuracy": {
+        "technical": 55.17,
+        "derivatives": 55.17,
+        "rangefinder": 27.59,
+        "sentiment_grok": 48.28,
+        "stock_market": 44.83,
+        "qqq": 48.28,
+        "domestic_market": 41.38
+      },
+      "r7_test_accuracy": 27.59,
+      "r7_test_trade_accuracy": 25.0,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 27.59,
+      "optimized_test_trade_accuracy": 25.0
+    },
+    {
+      "window_id": 7,
+      "train_period": "2025-01-17..2025-04-16",
+      "test_period": "2025-04-18..2025-05-17",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 47.19,
+        "derivatives": 48.31,
+        "rangefinder": 41.57,
+        "sentiment_grok": 48.31,
+        "stock_market": 44.94,
+        "qqq": 44.94,
+        "domestic_market": 44.94
+      },
+      "test_indicator_accuracy": {
+        "technical": 51.72,
+        "derivatives": 48.28,
+        "rangefinder": 55.17,
+        "sentiment_grok": 41.38,
+        "stock_market": 44.83,
+        "qqq": 34.48,
+        "domestic_market": 55.17
+      },
+      "r7_test_accuracy": 65.52,
+      "r7_test_trade_accuracy": 55.56,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 65.52,
+      "optimized_test_trade_accuracy": 55.56
+    },
+    {
+      "window_id": 8,
+      "train_period": "2025-02-16..2025-05-16",
+      "test_period": "2025-05-18..2025-06-16",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 49.44,
+        "derivatives": 50.56,
+        "rangefinder": 39.33,
+        "sentiment_grok": 48.31,
+        "stock_market": 46.07,
+        "qqq": 41.57,
+        "domestic_market": 49.44
+      },
+      "test_indicator_accuracy": {
+        "technical": 55.17,
+        "derivatives": 44.83,
+        "rangefinder": 58.62,
+        "sentiment_grok": 37.93,
+        "stock_market": 44.83,
+        "qqq": 44.83,
+        "domestic_market": 44.83
+      },
+      "r7_test_accuracy": 55.17,
+      "r7_test_trade_accuracy": 44.44,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 55.17,
+      "optimized_test_trade_accuracy": 44.44
+    },
+    {
+      "window_id": 9,
+      "train_period": "2025-03-18..2025-06-15",
+      "test_period": "2025-06-17..2025-07-16",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 53.93,
+        "derivatives": 50.56,
+        "rangefinder": 44.94,
+        "sentiment_grok": 43.82,
+        "stock_market": 46.07,
+        "qqq": 43.82,
+        "domestic_market": 48.31
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 55.17,
+        "rangefinder": 48.28,
+        "sentiment_grok": 55.17,
+        "stock_market": 58.62,
+        "qqq": 58.62,
+        "domestic_market": 62.07
+      },
+      "r7_test_accuracy": 55.17,
+      "r7_test_trade_accuracy": 63.64,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 55.17,
+      "optimized_test_trade_accuracy": 63.64
+    },
+    {
+      "window_id": 10,
+      "train_period": "2025-04-17..2025-07-15",
+      "test_period": "2025-07-17..2025-08-15",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 50.56,
+        "derivatives": 48.31,
+        "rangefinder": 52.81,
+        "sentiment_grok": 44.94,
+        "stock_market": 49.44,
+        "qqq": 46.07,
+        "domestic_market": 53.93
+      },
+      "test_indicator_accuracy": {
+        "technical": 51.72,
+        "derivatives": 55.17,
+        "rangefinder": 48.28,
+        "sentiment_grok": 44.83,
+        "stock_market": 51.72,
+        "qqq": 48.28,
+        "domestic_market": 41.38
+      },
+      "r7_test_accuracy": 58.62,
+      "r7_test_trade_accuracy": 45.45,
+      "optimized_weights": {
+        "rangefinder": 0.417,
+        "domestic_market": 0.583
+      },
+      "optimized_test_accuracy": 44.83,
+      "optimized_test_trade_accuracy": 54.55
+    },
+    {
+      "window_id": 11,
+      "train_period": "2025-05-17..2025-08-14",
+      "test_period": "2025-08-16..2025-09-14",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 49.44,
+        "derivatives": 50.56,
+        "rangefinder": 51.69,
+        "sentiment_grok": 47.19,
+        "stock_market": 52.81,
+        "qqq": 51.69,
+        "domestic_market": 50.56
+      },
+      "test_indicator_accuracy": {
+        "technical": 65.52,
+        "derivatives": 55.17,
+        "rangefinder": 55.17,
+        "sentiment_grok": 44.83,
+        "stock_market": 62.07,
+        "qqq": 62.07,
+        "domestic_market": 48.28
+      },
+      "r7_test_accuracy": 55.17,
+      "r7_test_trade_accuracy": 70.0,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 55.17,
+      "optimized_test_trade_accuracy": 70.0
+    },
+    {
+      "window_id": 12,
+      "train_period": "2025-06-16..2025-09-13",
+      "test_period": "2025-09-15..2025-10-14",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 53.93,
+        "derivatives": 55.06,
+        "rangefinder": 51.69,
+        "sentiment_grok": 49.44,
+        "stock_market": 58.43,
+        "qqq": 57.3,
+        "domestic_market": 49.44
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 48.28,
+        "rangefinder": 44.83,
+        "sentiment_grok": 51.72,
+        "stock_market": 48.28,
+        "qqq": 44.83,
+        "domestic_market": 48.28
+      },
+      "r7_test_accuracy": 44.83,
+      "r7_test_trade_accuracy": 28.57,
+      "optimized_weights": {
+        "technical": 0.159,
+        "derivatives": 0.205,
+        "stock_market": 0.341,
+        "qqq": 0.295
+      },
+      "optimized_test_accuracy": 48.28,
+      "optimized_test_trade_accuracy": 45.0
+    },
+    {
+      "window_id": 13,
+      "train_period": "2025-07-16..2025-10-13",
+      "test_period": "2025-10-15..2025-11-13",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 52.81,
+        "derivatives": 52.81,
+        "rangefinder": 49.44,
+        "sentiment_grok": 47.19,
+        "stock_market": 55.06,
+        "qqq": 52.81,
+        "domestic_market": 47.19
+      },
+      "test_indicator_accuracy": {
+        "technical": 44.83,
+        "derivatives": 44.83,
+        "rangefinder": 48.28,
+        "sentiment_grok": 44.83,
+        "stock_market": 44.83,
+        "qqq": 48.28,
+        "domestic_market": 37.93
+      },
+      "r7_test_accuracy": 44.83,
+      "r7_test_trade_accuracy": 50.0,
+      "optimized_weights": {
+        "technical": 0.208,
+        "derivatives": 0.208,
+        "stock_market": 0.375,
+        "qqq": 0.208
+      },
+      "optimized_test_accuracy": 44.83,
+      "optimized_test_trade_accuracy": 40.0
+    },
+    {
+      "window_id": 14,
+      "train_period": "2025-08-15..2025-11-12",
+      "test_period": "2025-11-14..2025-12-13",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 50.56,
+        "derivatives": 49.44,
+        "rangefinder": 49.44,
+        "sentiment_grok": 47.19,
+        "stock_market": 51.69,
+        "qqq": 52.81,
+        "domestic_market": 44.94
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 44.83,
+        "rangefinder": 58.62,
+        "sentiment_grok": 34.48,
+        "stock_market": 44.83,
+        "qqq": 48.28,
+        "domestic_market": 44.83
+      },
+      "r7_test_accuracy": 44.83,
+      "r7_test_trade_accuracy": 33.33,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 44.83,
+      "optimized_test_trade_accuracy": 33.33
+    },
+    {
+      "window_id": 15,
+      "train_period": "2025-09-14..2025-12-12",
+      "test_period": "2025-12-14..2026-01-12",
+      "dominant_regime": "trending_down",
+      "train_indicator_accuracy": {
+        "technical": 40.45,
+        "derivatives": 43.82,
+        "rangefinder": 52.81,
+        "sentiment_grok": 43.82,
+        "stock_market": 43.82,
+        "qqq": 46.07,
+        "domestic_market": 42.7
+      },
+      "test_indicator_accuracy": {
+        "technical": 41.38,
+        "derivatives": 51.72,
+        "rangefinder": 48.28,
+        "sentiment_grok": 44.83,
+        "stock_market": 51.72,
+        "qqq": 51.72,
+        "domestic_market": 48.28
+      },
+      "r7_test_accuracy": 51.72,
+      "r7_test_trade_accuracy": 66.67,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 51.72,
+      "optimized_test_trade_accuracy": 66.67
+    },
+    {
+      "window_id": 16,
+      "train_period": "2025-10-14..2026-01-11",
+      "test_period": "2026-01-13..2026-02-11",
+      "dominant_regime": "trending_up",
+      "train_indicator_accuracy": {
+        "technical": 40.45,
+        "derivatives": 46.07,
+        "rangefinder": 53.93,
+        "sentiment_grok": 41.57,
+        "stock_market": 46.07,
+        "qqq": 49.44,
+        "domestic_market": 41.57
+      },
+      "test_indicator_accuracy": {
+        "technical": 72.41,
+        "derivatives": 44.83,
+        "rangefinder": 62.07,
+        "sentiment_grok": 51.72,
+        "stock_market": 27.59,
+        "qqq": 24.14,
+        "domestic_market": 41.38
+      },
+      "r7_test_accuracy": 62.07,
+      "r7_test_trade_accuracy": 40.0,
+      "optimized_weights": {
+        "derivatives": 0.2,
+        "rangefinder": 0.6,
+        "sentiment_grok": 0.1,
+        "domestic_market": 0.1
+      },
+      "optimized_test_accuracy": 62.07,
+      "optimized_test_trade_accuracy": 40.0
+    }
+  ],
+  "learnings": [
+    {
+      "indicator": "technical",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 53.1,
+          "n_windows": 10,
+          "std": 10.81
+        },
+        "trending_down": {
+          "avg_accuracy": 45.81,
+          "n_windows": 7,
+          "std": 6.52
+        }
+      },
+      "structural_learning": "technical performs 7.3% better in trending_up (53.1%) vs trending_down (45.8%). Consider upweighting in trending_up regimes."
+    },
+    {
+      "indicator": "derivatives",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 49.66,
+          "n_windows": 10,
+          "std": 5.19
+        },
+        "trending_down": {
+          "avg_accuracy": 50.74,
+          "n_windows": 7,
+          "std": 4.76
+        }
+      },
+      "structural_learning": "derivatives shows consistent performance across regimes (spread: 1.1%). Regime-independent indicator."
+    },
+    {
+      "indicator": "rangefinder",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 53.1,
+          "n_windows": 10,
+          "std": 5.9
+        },
+        "trending_down": {
+          "avg_accuracy": 45.32,
+          "n_windows": 7,
+          "std": 9.84
+        }
+      },
+      "structural_learning": "rangefinder performs 7.8% better in trending_up (53.1%) vs trending_down (45.3%). Consider upweighting in trending_up regimes."
+    },
+    {
+      "indicator": "sentiment_grok",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 46.07,
+          "n_windows": 10,
+          "std": 6.04
+        },
+        "trending_down": {
+          "avg_accuracy": 47.29,
+          "n_windows": 7,
+          "std": 7.1
+        }
+      },
+      "structural_learning": "sentiment_grok shows consistent performance across regimes (spread: 1.2%). Regime-independent indicator."
+    },
+    {
+      "indicator": "stock_market",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 47.24,
+          "n_windows": 10,
+          "std": 11.03
+        },
+        "trending_down": {
+          "avg_accuracy": 50.25,
+          "n_windows": 7,
+          "std": 6.25
+        }
+      },
+      "structural_learning": "stock_market performs 3.0% better in trending_down (50.2%) vs trending_up (47.2%). Consider upweighting in trending_down regimes."
+    },
+    {
+      "indicator": "qqq",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 45.52,
+          "n_windows": 10,
+          "std": 12.14
+        },
+        "trending_down": {
+          "avg_accuracy": 47.29,
+          "n_windows": 7,
+          "std": 7.64
+        }
+      },
+      "structural_learning": "qqq shows consistent performance across regimes (spread: 1.8%). Regime-independent indicator."
+    },
+    {
+      "indicator": "domestic_market",
+      "regime_performance": {
+        "trending_up": {
+          "avg_accuracy": 47.24,
+          "n_windows": 10,
+          "std": 8.14
+        },
+        "trending_down": {
+          "avg_accuracy": 46.8,
+          "n_windows": 7,
+          "std": 8.17
+        }
+      },
+      "structural_learning": "domestic_market shows consistent performance across regimes (spread: 0.4%). Regime-independent indicator."
+    }
+  ],
+  "ablation": [
+    {
+      "accuracy": 50.6,
+      "trade_accuracy": 43.48,
+      "total_predictions": 581,
+      "trades_taken": 46,
+      "avg_daily_pnl_pct": -0.9772,
+      "cumulative_pnl_pct": -44.95,
+      "config": "solo_technical",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 50.67,
+      "trade_accuracy": 46.15,
+      "total_predictions": 600,
+      "trades_taken": 13,
+      "avg_daily_pnl_pct": 2.3026,
+      "cumulative_pnl_pct": 29.93,
+      "config": "solo_derivatives",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 50.67,
+      "trade_accuracy": 51.82,
+      "total_predictions": 596,
+      "trades_taken": 303,
+      "avg_daily_pnl_pct": -0.0736,
+      "cumulative_pnl_pct": -22.31,
+      "config": "solo_rangefinder",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 47.2,
+      "trade_accuracy": 47.54,
+      "total_predictions": 500,
+      "trades_taken": 122,
+      "avg_daily_pnl_pct": -0.1384,
+      "cumulative_pnl_pct": -16.88,
+      "config": "solo_sentiment_grok",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 49.33,
+      "trade_accuracy": 50.29,
+      "total_predictions": 600,
+      "trades_taken": 342,
+      "avg_daily_pnl_pct": -0.006,
+      "cumulative_pnl_pct": -2.04,
+      "config": "solo_stock_market",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 47.2,
+      "trade_accuracy": 49.1,
+      "total_predictions": 572,
+      "trades_taken": 277,
+      "avg_daily_pnl_pct": -0.1885,
+      "cumulative_pnl_pct": -52.23,
+      "config": "solo_qqq",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 48.4,
+      "trade_accuracy": 43.36,
+      "total_predictions": 593,
+      "trades_taken": 143,
+      "avg_daily_pnl_pct": -0.2191,
+      "cumulative_pnl_pct": -31.34,
+      "config": "solo_domestic_market",
+      "indicator_count": 1
+    },
+    {
+      "accuracy": 52.33,
+      "trade_accuracy": 53.69,
+      "total_predictions": 600,
+      "trades_taken": 149,
+      "avg_daily_pnl_pct": 0.1593,
+      "cumulative_pnl_pct": 23.73,
+      "config": "pair_derivatives+rangefinder",
+      "indicator_count": 2
+    },
+    {
+      "accuracy": 49.83,
+      "trade_accuracy": 53.17,
+      "total_predictions": 600,
+      "trades_taken": 205,
+      "avg_daily_pnl_pct": 0.0331,
+      "cumulative_pnl_pct": 6.79,
+      "config": "pair_rangefinder+stock_market",
+      "indicator_count": 2
+    },
+    {
+      "accuracy": 49.33,
+      "trade_accuracy": 52.84,
+      "total_predictions": 600,
+      "trades_taken": 229,
+      "avg_daily_pnl_pct": 0.2103,
+      "cumulative_pnl_pct": 48.17,
+      "config": "pair_derivatives+stock_market",
+      "indicator_count": 2
+    },
+    {
+      "accuracy": 47.22,
+      "trade_accuracy": 52.0,
+      "total_predictions": 593,
+      "trades_taken": 25,
+      "avg_daily_pnl_pct": -0.1661,
+      "cumulative_pnl_pct": -4.15,
+      "config": "pair_technical+domestic_market",
+      "indicator_count": 2
+    },
+    {
+      "accuracy": 49.83,
+      "trade_accuracy": 51.98,
+      "total_predictions": 596,
+      "trades_taken": 177,
+      "avg_daily_pnl_pct": 0.0465,
+      "cumulative_pnl_pct": 8.23,
+      "config": "pair_rangefinder+sentiment_grok",
+      "indicator_count": 2
+    },
+    {
+      "accuracy": 52.0,
+      "trade_accuracy": 51.66,
+      "total_predictions": 600,
+      "trades_taken": 151,
+      "avg_daily_pnl_pct": 0.1032,
+      "cumulative_pnl_pct": 15.59,
+      "config": "R7_current",
+      "indicator_count": 4
+    },
+    {
+      "accuracy": 52.33,
+      "trade_accuracy": 52.57,
+      "total_predictions": 600,
+      "trades_taken": 175,
+      "avg_daily_pnl_pct": 0.0166,
+      "cumulative_pnl_pct": 2.9,
+      "config": "minimal_deriv+range",
+      "indicator_count": 2
+    },
+    {
+      "accuracy": 49.17,
+      "trade_accuracy": 53.62,
+      "total_predictions": 600,
+      "trades_taken": 69,
+      "avg_daily_pnl_pct": 0.1114,
+      "cumulative_pnl_pct": 7.69,
+      "config": "equal_all_7",
+      "indicator_count": 7
+    }
+  ],
+  "consensus_weights": {
+    "technical": 0.0,
+    "derivatives": 0.2,
+    "rangefinder": 0.6,
+    "sentiment_grok": 0.1,
+    "stock_market": 0.0,
+    "qqq": 0.0,
+    "domestic_market": 0.1
+  },
+  "consensus_vs_r7": {
+    "r7": {
+      "accuracy": 52.0,
+      "trade_accuracy": 51.66,
+      "total_predictions": 600,
+      "trades_taken": 151,
+      "avg_daily_pnl_pct": 0.1032,
+      "cumulative_pnl_pct": 15.59
+    },
+    "consensus": {
+      "accuracy": 52.0,
+      "trade_accuracy": 51.66,
+      "total_predictions": 600,
+      "trades_taken": 151,
+      "avg_daily_pnl_pct": 0.1032,
+      "cumulative_pnl_pct": 15.59
+    }
+  }
+}

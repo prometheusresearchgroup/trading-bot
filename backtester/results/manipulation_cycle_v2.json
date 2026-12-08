@@ -1,0 +1,95 @@
+{
+  "test": "manipulation_cycle_v2",
+  "date_range": "2024-10-19 to 2026-03-03",
+  "total_days": 500,
+  "data_sources": [
+    "fear_greed (retail/news)",
+    "funding_rate (derivatives/money)",
+    "BTC OHLCV"
+  ],
+  "summary": {
+    "accumulation": {
+      "count": 163,
+      "avg_fg": 22.2,
+      "avg_funding_pct": 0.0033,
+      "ret_7d": {
+        "avg": -1.16,
+        "win": 46.0,
+        "n": 163
+      },
+      "ret_14d": {
+        "avg": -2.32,
+        "win": 41.0,
+        "n": 156
+      },
+      "ret_30d": {
+        "avg": -3.93,
+        "win": 37.1,
+        "n": 140
+      }
+    },
+    "distribution": {
+      "count": 8,
+      "avg_fg": 81.5,
+      "avg_funding_pct": 0.0287,
+      "ret_7d": {
+        "avg": 3.46,
+        "win": 87.5,
+        "n": 8
+      },
+      "ret_14d": {
+        "avg": 3.63,
+        "win": 87.5,
+        "n": 8
+      },
+      "ret_30d": {
+        "avg": 3.81,
+        "win": 62.5,
+        "n": 8
+      }
+    },
+    "fear_aligned": {
+      "count": 0
+    },
+    "greed_aligned": {
+      "count": 164,
+      "avg_fg": 74.0,
+      "avg_funding_pct": 0.0087,
+      "ret_7d": {
+        "avg": 1.14,
+        "win": 53.0,
+        "n": 164
+      },
+      "ret_14d": {
+        "avg": 2.9,
+        "win": 57.9,
+        "n": 164
+      },
+      "ret_30d": {
+        "avg": 4.45,
+        "win": 51.2,
+        "n": 164
+      }
+    },
+    "neutral": {
+      "count": 158,
+      "avg_fg": 52.1,
+      "avg_funding_pct": 0.0038,
+      "ret_7d": {
+        "avg": 0.35,
+        "win": 54.4,
+        "n": 158
+      },
+      "ret_14d": {
+        "avg": -0.04,
+        "win": 51.9,
+        "n": 158
+      },
+      "ret_30d": {
+        "avg": -0.37,
+        "win": 51.3,
+        "n": 158
+      }
+    }
+  }
+}

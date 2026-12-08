@@ -1,0 +1,345 @@
+{
+  "test": "manipulation_cycle",
+  "date_range": "2024-10-19 to 2026-03-03",
+  "total_days": 500,
+  "exchange_balance_type": "synthetic_proxy",
+  "summary": {
+    "accumulation": {
+      "count": 158,
+      "avg_fg": 22.0,
+      "ret_7d": {
+        "avg": -1.21,
+        "win_pct": 46.2,
+        "n": 158
+      },
+      "ret_14d": {
+        "avg": -2.28,
+        "win_pct": 41.1,
+        "n": 151
+      },
+      "ret_30d": {
+        "avg": -3.81,
+        "win_pct": 37.8,
+        "n": 135
+      }
+    },
+    "distribution": {
+      "count": 160,
+      "avg_fg": 74.6,
+      "ret_7d": {
+        "avg": 1.13,
+        "win_pct": 53.1,
+        "n": 160
+      },
+      "ret_14d": {
+        "avg": 2.68,
+        "win_pct": 57.5,
+        "n": 160
+      },
+      "ret_30d": {
+        "avg": 2.56,
+        "win_pct": 48.8,
+        "n": 160
+      }
+    },
+    "markup": {
+      "count": 36,
+      "avg_fg": 45.4,
+      "ret_7d": {
+        "avg": -0.15,
+        "win_pct": 44.4,
+        "n": 36
+      },
+      "ret_14d": {
+        "avg": -3.12,
+        "win_pct": 30.6,
+        "n": 36
+      },
+      "ret_30d": {
+        "avg": -3.47,
+        "win_pct": 47.2,
+        "n": 36
+      }
+    },
+    "markdown": {
+      "count": 49,
+      "avg_fg": 58.9,
+      "ret_7d": {
+        "avg": 1.91,
+        "win_pct": 69.4,
+        "n": 49
+      },
+      "ret_14d": {
+        "avg": 2.86,
+        "win_pct": 69.4,
+        "n": 49
+      },
+      "ret_30d": {
+        "avg": 2.8,
+        "win_pct": 67.3,
+        "n": 49
+      }
+    },
+    "unclassified": {
+      "count": 90,
+      "avg_fg": 52.1,
+      "ret_7d": {
+        "avg": 0.03,
+        "win_pct": 52.2,
+        "n": 90
+      },
+      "ret_14d": {
+        "avg": 0.28,
+        "win_pct": 54.4,
+        "n": 90
+      },
+      "ret_30d": {
+        "avg": 2.7,
+        "win_pct": 47.8,
+        "n": 90
+      }
+    },
+    "thesis_test": {
+      "spread_14d": -4.96,
+      "supported": false,
+      "strong": false
+    }
+  },
+  "phases": {
+    "accumulation": [
+      {
+        "date": "2025-02-26",
+        "fg": 21,
+        "supply_trend_7d": -0.231,
+        "price": 84128.38,
+        "ret_7d": 7.71,
+        "ret_14d": -0.55,
+        "ret_30d": 0.31
+      },
+      {
+        "date": "2025-02-27",
+        "fg": 10,
+        "supply_trend_7d": -0.427,
+        "price": 84657.34,
+        "ret_7d": 6.23,
+        "ret_14d": -4.22,
+        "ret_30d": -2.4
+      },
+      {
+        "date": "2025-02-28",
+        "fg": 16,
+        "supply_trend_7d": -0.587,
+        "price": 84322.57,
+        "ret_7d": 2.9,
+        "ret_14d": -0.39,
+        "ret_30d": -2.3
+      },
+      {
+        "date": "2025-03-01",
+        "fg": 20,
+        "supply_trend_7d": -0.721,
+        "price": 86050.58,
+        "ret_7d": 0.2,
+        "ret_14d": -1.97,
+        "ret_30d": -4.08
+      },
+      {
+        "date": "2025-03-02",
+        "fg": 26,
+        "supply_trend_7d": -0.819,
+        "price": 94275.76,
+        "ret_7d": -14.38,
+        "ret_14d": -12.41,
+        "ret_30d": -9.65
+      }
+    ],
+    "distribution": [
+      {
+        "date": "2024-10-27",
+        "fg": 74,
+        "supply_trend_7d": 0.509,
+        "price": 67945.14,
+        "ret_7d": 1.18,
+        "ret_14d": 18.37,
+        "ret_30d": 35.26
+      },
+      {
+        "date": "2024-10-28",
+        "fg": 72,
+        "supply_trend_7d": 0.509,
+        "price": 69925.83,
+        "ret_7d": -3.02,
+        "ret_14d": 26.93,
+        "ret_30d": 37.23
+      },
+      {
+        "date": "2024-10-29",
+        "fg": 72,
+        "supply_trend_7d": 0.528,
+        "price": 72723.67,
+        "ret_7d": -4.6,
+        "ret_14d": 21.06,
+        "ret_30d": 31.55
+      },
+      {
+        "date": "2024-10-30",
+        "fg": 77,
+        "supply_trend_7d": 0.568,
+        "price": 72331.96,
+        "ret_7d": 4.58,
+        "ret_14d": 25.12,
+        "ret_30d": 34.81
+      },
+      {
+        "date": "2024-10-31",
+        "fg": 77,
+        "supply_trend_7d": 0.627,
+        "price": 70207.54,
+        "ret_7d": 8.14,
+        "ret_14d": 24.39,
+        "ret_30d": 37.41
+      }
+    ],
+    "markup": [
+      {
+        "date": "2025-03-13",
+        "fg": 45,
+        "supply_trend_7d": -0.496,
+        "price": 81081.43,
+        "ret_7d": 3.82,
+        "ret_14d": 7.57,
+        "ret_30d": 5.17
+      },
+      {
+        "date": "2025-03-15",
+        "fg": 46,
+        "supply_trend_7d": -0.46,
+        "price": 84355.92,
+        "ret_7d": -0.61,
+        "ret_14d": -2.05,
+        "ret_30d": 0.26
+      },
+      {
+        "date": "2025-03-20",
+        "fg": 49,
+        "supply_trend_7d": -0.299,
+        "price": 84178.31,
+        "ret_7d": 3.61,
+        "ret_14d": -1.21,
+        "ret_30d": 1.05
+      },
+      {
+        "date": "2025-03-24",
+        "fg": 45,
+        "supply_trend_7d": -0.281,
+        "price": 87520.48,
+        "ret_7d": -5.69,
+        "ret_14d": -9.57,
+        "ret_30d": 7.09
+      },
+      {
+        "date": "2025-03-25",
+        "fg": 46,
+        "supply_trend_7d": -0.245,
+        "price": 87439.7,
+        "ret_7d": -2.59,
+        "ret_14d": -12.79,
+        "ret_30d": 7.53
+      }
+    ],
+    "markdown": [
+      {
+        "date": "2024-12-30",
+        "fg": 65,
+        "supply_trend_7d": 0.616,
+        "price": 92646.21,
+        "ret_7d": 10.4,
+        "ret_14d": 2.02,
+        "ret_30d": 11.98
+      },
+      {
+        "date": "2024-12-31",
+        "fg": 64,
+        "supply_trend_7d": 0.551,
+        "price": 93391.98,
+        "ret_7d": 3.8,
+        "ret_14d": 3.36,
+        "ret_30d": 12.15
+      },
+      {
+        "date": "2025-01-10",
+        "fg": 50,
+        "supply_trend_7d": 0.538,
+        "price": 94710.29,
+        "ret_7d": 9.93,
+        "ret_14d": 10.71,
+        "ret_30d": 1.87
+      },
+      {
+        "date": "2025-01-12",
+        "fg": 62,
+        "supply_trend_7d": 0.437,
+        "price": 94505.67,
+        "ret_7d": 7.1,
+        "ret_14d": 8.54,
+        "ret_30d": 1.35
+      },
+      {
+        "date": "2025-01-13",
+        "fg": 61,
+        "supply_trend_7d": 0.336,
+        "price": 94517.66,
+        "ret_7d": 8.07,
+        "ret_14d": 7.99,
+        "ret_30d": 3.55
+      }
+    ],
+    "unclassified": [
+      {
+        "date": "2024-10-19",
+        "fg": 72,
+        "supply_trend_7d": 0.0,
+        "price": 68370.04,
+        "ret_7d": -1.98,
+        "ret_14d": 1.44,
+        "ret_30d": 32.39
+      },
+      {
+        "date": "2024-10-20",
+        "fg": 73,
+        "supply_trend_7d": 0.0,
+        "price": 69020.94,
+        "ret_7d": -1.56,
+        "ret_14d": -0.4,
+        "ret_30d": 33.9
+      },
+      {
+        "date": "2024-10-21",
+        "fg": 72,
+        "supply_trend_7d": 0.0,
+        "price": 67358.14,
+        "ret_7d": 3.81,
+        "ret_14d": 0.67,
+        "ret_30d": 40.12
+      },
+      {
+        "date": "2024-10-22",
+        "fg": 70,
+        "supply_trend_7d": 0.0,
+        "price": 67390.32,
+        "ret_7d": 7.91,
+        "ret_14d": 2.95,
+        "ret_30d": 46.07
+      },
+      {
+        "date": "2024-10-23",
+        "fg": 71,
+        "supply_trend_7d": 0.0,
+        "price": 66612.97,
+        "ret_7d": 8.59,
+        "ret_14d": 13.56,
+        "ret_30d": 48.64
+      }
+    ]
+  }
+}

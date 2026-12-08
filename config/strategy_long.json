@@ -1,0 +1,59 @@
+{
+  "_description": "Long-Term Fund \u2014 weekly/monthly trends. Weights macro and on-chain data heavily. Short-term noise indicators have minimal or zero weight. Adjust values to tune strategy; they will be normalized to sum to 1.0.",
+  "_timeframe": "long",
+  "_trade_style": "trend-following on macro regime shifts",
+  "weights": {
+    "technical": 0.0,
+    "derivatives": 0.333,
+    "rangefinder": 0.0,
+    "sentiment_grok": 0.037,
+    "drift_liquidations": 0.0,
+    "exchange_flows": 0.2,
+    "whale_activity": 0.15,
+    "stock_market": 0.0,
+    "qqq": 0.0,
+    "domestic_market": 0.0,
+    "geopolitical": 0.12,
+    "intl_relations": 0.11,
+    "intl_trade": 0.05,
+    "orderbook_imbalance": 0.0
+  },
+  "signal_thresholds": {
+    "strong_buy": 0.72,
+    "buy": 0.6,
+    "neutral_low": 0.42,
+    "sell": 0.3,
+    "strong_sell": 0.2
+  },
+  "position_sizing": {
+    "strong_buy_pct": 0.9,
+    "buy_pct": 0.6,
+    "strong_sell_pct": 0.9,
+    "sell_pct": 0.6,
+    "min_confidence": 0.45
+  },
+  "risk": {
+    "stop_loss_pct": 10.0,
+    "take_profit_pct": 30.0,
+    "max_leverage": 2,
+    "preferred_leverage": 1,
+    "liq_wall_buffer_pct": 2.0,
+    "max_trade_duration_hrs": 720
+  },
+  "lending": {
+    "sol_apr_pct": 7.5,
+    "usdc_apr_pct": 5.0,
+    "platform_sol": "jupsol",
+    "platform_usdc": "drift_vault"
+  },
+  "_optimization_meta": {
+    "optimized_at": "2026-02-21T20:07:46.263807",
+    "optimized_for": "7d",
+    "on_asset": "SOL",
+    "accuracy_before": 0.5389,
+    "accuracy_after": 0.5389,
+    "improvement_pct": 0.0,
+    "n_tested": 8008,
+    "lead_alpha": 0.0
+  }
+}

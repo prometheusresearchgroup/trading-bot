@@ -1,0 +1,4952 @@
+[
+  {
+    "name": "static_R7|5x|TP1.5|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 5,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 213.74,
+    "profitable_pct": 100.0,
+    "avg_ending": 627.49,
+    "avg_trades": 2110,
+    "avg_wr": 52.2,
+    "avg_dd": 7.06,
+    "avg_sharpe": 6.313,
+    "regime_pnl": {
+      "choppy": 35.85,
+      "trending_up": 116.89,
+      "trending_down": 274.74
+    },
+    "regime_trades": {
+      "choppy": 133,
+      "trending_up": 944,
+      "trending_down": 1033
+    },
+    "regime_wins": {
+      "choppy": 73,
+      "trending_up": 492,
+      "trending_down": 536
+    },
+    "source_pnl": {
+      "indicator": 277.82,
+      "btc_large_move": 149.67
+    },
+    "source_count": {
+      "indicator": 1605,
+      "btc_large_move": 506
+    },
+    "source_wins": {
+      "indicator": 820,
+      "btc_large_move": 281
+    },
+    "setup_trades": 1189,
+    "setup_pnl": 270.23,
+    "setup_wr": 52.7,
+    "regular_trades": 922,
+    "regular_pnl": 157.25,
+    "regular_wr": 51.4,
+    "vol_anomaly_trades": 525,
+    "vol_anomaly_wr": 54.3,
+    "non_vol_trades": 1585,
+    "non_vol_wr": 51.5
+  },
+  {
+    "name": "static_R7|5x|TP1.5|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 5,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 205.45,
+    "profitable_pct": 100.0,
+    "avg_ending": 610.9,
+    "avg_trades": 2115,
+    "avg_wr": 52.0,
+    "avg_dd": 7.05,
+    "avg_sharpe": 6.247,
+    "regime_pnl": {
+      "choppy": 35.49,
+      "trending_up": 107.41,
+      "trending_down": 268.0
+    },
+    "regime_trades": {
+      "choppy": 130,
+      "trending_up": 957,
+      "trending_down": 1029
+    },
+    "regime_wins": {
+      "choppy": 71,
+      "trending_up": 494,
+      "trending_down": 535
+    },
+    "source_pnl": {
+      "indicator": 262.25,
+      "btc_large_move": 148.65
+    },
+    "source_count": {
+      "indicator": 1631,
+      "btc_large_move": 484
+    },
+    "source_wins": {
+      "indicator": 831,
+      "btc_large_move": 268
+    },
+    "setup_trades": 1194,
+    "setup_pnl": 264.3,
+    "setup_wr": 52.6,
+    "regular_trades": 922,
+    "regular_pnl": 146.6,
+    "regular_wr": 51.2,
+    "vol_anomaly_trades": 525,
+    "vol_anomaly_wr": 54.4,
+    "non_vol_trades": 1590,
+    "non_vol_wr": 51.2
+  },
+  {
+    "name": "regime_adaptive|5x|TP1.5|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 5,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 167.71,
+    "profitable_pct": 100.0,
+    "avg_ending": 535.42,
+    "avg_trades": 1556,
+    "avg_wr": 52.9,
+    "avg_dd": 6.79,
+    "avg_sharpe": 6.455,
+    "regime_pnl": {
+      "trending_up": 100.92,
+      "choppy": 27.02,
+      "trending_down": 207.49
+    },
+    "regime_trades": {
+      "trending_up": 719,
+      "choppy": 69,
+      "trending_down": 768
+    },
+    "regime_wins": {
+      "trending_up": 381,
+      "choppy": 39,
+      "trending_down": 403
+    },
+    "source_pnl": {
+      "btc_large_move": 284.68,
+      "indicator": 50.75
+    },
+    "source_count": {
+      "btc_large_move": 935,
+      "indicator": 621
+    },
+    "source_wins": {
+      "btc_large_move": 516,
+      "indicator": 307
+    },
+    "setup_trades": 887,
+    "setup_pnl": 210.47,
+    "setup_wr": 53.0,
+    "regular_trades": 670,
+    "regular_pnl": 124.95,
+    "regular_wr": 52.6,
+    "vol_anomaly_trades": 407,
+    "vol_anomaly_wr": 56.8,
+    "non_vol_trades": 1149,
+    "non_vol_wr": 51.5
+  },
+  {
+    "name": "regime_adaptive|5x|TP1.5|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 5,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 161.39,
+    "profitable_pct": 100.0,
+    "avg_ending": 522.77,
+    "avg_trades": 1548,
+    "avg_wr": 52.8,
+    "avg_dd": 7.1,
+    "avg_sharpe": 6.363,
+    "regime_pnl": {
+      "trending_up": 99.65,
+      "choppy": 24.93,
+      "trending_down": 198.19
+    },
+    "regime_trades": {
+      "trending_up": 709,
+      "choppy": 73,
+      "trending_down": 766
+    },
+    "regime_wins": {
+      "trending_up": 377,
+      "choppy": 40,
+      "trending_down": 400
+    },
+    "source_pnl": {
+      "btc_large_move": 286.78,
+      "indicator": 35.99
+    },
+    "source_count": {
+      "btc_large_move": 930,
+      "indicator": 618
+    },
+    "source_wins": {
+      "btc_large_move": 516,
+      "indicator": 301
+    },
+    "setup_trades": 868,
+    "setup_pnl": 205.42,
+    "setup_wr": 53.4,
+    "regular_trades": 681,
+    "regular_pnl": 117.35,
+    "regular_wr": 51.9,
+    "vol_anomaly_trades": 398,
+    "vol_anomaly_wr": 56.5,
+    "non_vol_trades": 1150,
+    "non_vol_wr": 51.5
+  },
+  {
+    "name": "selective|5x|TP1.5|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 5,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 167.11,
+    "profitable_pct": 100.0,
+    "avg_ending": 534.21,
+    "avg_trades": 1659,
+    "avg_wr": 52.7,
+    "avg_dd": 7.04,
+    "avg_sharpe": 6.061,
+    "regime_pnl": {
+      "choppy": 30.05,
+      "trending_up": 85.62,
+      "trending_down": 218.55
+    },
+    "regime_trades": {
+      "choppy": 103,
+      "trending_up": 719,
+      "trending_down": 838
+    },
+    "regime_wins": {
+      "choppy": 55,
+      "trending_up": 376,
+      "trending_down": 443
+    },
+    "source_pnl": {
+      "indicator": 174.51,
+      "btc_large_move": 159.71
+    },
+    "source_count": {
+      "indicator": 1185,
+      "btc_large_move": 474
+    },
+    "source_wins": {
+      "indicator": 609,
+      "btc_large_move": 266
+    },
+    "setup_trades": 973,
+    "setup_pnl": 208.81,
+    "setup_wr": 52.7,
+    "regular_trades": 686,
+    "regular_pnl": 125.41,
+    "regular_wr": 52.8,
+    "vol_anomaly_trades": 406,
+    "vol_anomaly_wr": 55.5,
+    "non_vol_trades": 1253,
+    "non_vol_wr": 51.8
+  },
+  {
+    "name": "selective|5x|TP1.5|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 5,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 167.68,
+    "profitable_pct": 100.0,
+    "avg_ending": 535.37,
+    "avg_trades": 1708,
+    "avg_wr": 52.4,
+    "avg_dd": 7.04,
+    "avg_sharpe": 6.068,
+    "regime_pnl": {
+      "choppy": 31.51,
+      "trending_up": 87.35,
+      "trending_down": 216.51
+    },
+    "regime_trades": {
+      "choppy": 109,
+      "trending_up": 756,
+      "trending_down": 843
+    },
+    "regime_wins": {
+      "choppy": 59,
+      "trending_up": 392,
+      "trending_down": 444
+    },
+    "source_pnl": {
+      "indicator": 175.47,
+      "btc_large_move": 159.9
+    },
+    "source_count": {
+      "indicator": 1252,
+      "btc_large_move": 456
+    },
+    "source_wins": {
+      "indicator": 640,
+      "btc_large_move": 256
+    },
+    "setup_trades": 1001,
+    "setup_pnl": 208.03,
+    "setup_wr": 52.3,
+    "regular_trades": 707,
+    "regular_pnl": 127.34,
+    "regular_wr": 52.5,
+    "vol_anomaly_trades": 413,
+    "vol_anomaly_wr": 55.1,
+    "non_vol_trades": 1295,
+    "non_vol_wr": 51.6
+  },
+  {
+    "name": "static_R7|5x|TP2.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 5,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 268.24,
+    "profitable_pct": 100.0,
+    "avg_ending": 736.47,
+    "avg_trades": 1450,
+    "avg_wr": 55.2,
+    "avg_dd": 5.97,
+    "avg_sharpe": 6.983,
+    "regime_pnl": {
+      "choppy": 39.06,
+      "trending_up": 144.34,
+      "trending_down": 353.07
+    },
+    "regime_trades": {
+      "choppy": 97,
+      "trending_up": 642,
+      "trending_down": 711
+    },
+    "regime_wins": {
+      "choppy": 54,
+      "trending_up": 362,
+      "trending_down": 384
+    },
+    "source_pnl": {
+      "indicator": 350.34,
+      "btc_large_move": 186.13
+    },
+    "source_count": {
+      "indicator": 1124,
+      "btc_large_move": 326
+    },
+    "source_wins": {
+      "indicator": 607,
+      "btc_large_move": 193
+    },
+    "setup_trades": 808,
+    "setup_pnl": 329.97,
+    "setup_wr": 55.2,
+    "regular_trades": 642,
+    "regular_pnl": 206.51,
+    "regular_wr": 55.1,
+    "vol_anomaly_trades": 364,
+    "vol_anomaly_wr": 54.8,
+    "non_vol_trades": 1086,
+    "non_vol_wr": 55.3
+  },
+  {
+    "name": "static_R7|5x|TP2.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 5,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 274.23,
+    "profitable_pct": 100.0,
+    "avg_ending": 748.46,
+    "avg_trades": 1472,
+    "avg_wr": 55.0,
+    "avg_dd": 6.25,
+    "avg_sharpe": 7.07,
+    "regime_pnl": {
+      "choppy": 35.82,
+      "trending_up": 146.26,
+      "trending_down": 366.39
+    },
+    "regime_trades": {
+      "choppy": 103,
+      "trending_up": 647,
+      "trending_down": 722
+    },
+    "regime_wins": {
+      "choppy": 55,
+      "trending_up": 363,
+      "trending_down": 392
+    },
+    "source_pnl": {
+      "indicator": 355.1,
+      "btc_large_move": 193.37
+    },
+    "source_count": {
+      "indicator": 1127,
+      "btc_large_move": 345
+    },
+    "source_wins": {
+      "indicator": 606,
+      "btc_large_move": 204
+    },
+    "setup_trades": 829,
+    "setup_pnl": 338.27,
+    "setup_wr": 55.1,
+    "regular_trades": 643,
+    "regular_pnl": 210.19,
+    "regular_wr": 55.0,
+    "vol_anomaly_trades": 366,
+    "vol_anomaly_wr": 54.6,
+    "non_vol_trades": 1107,
+    "non_vol_wr": 55.2
+  },
+  {
+    "name": "regime_adaptive|5x|TP2.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 5,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 193.36,
+    "profitable_pct": 100.0,
+    "avg_ending": 586.73,
+    "avg_trades": 1077,
+    "avg_wr": 55.3,
+    "avg_dd": 6.45,
+    "avg_sharpe": 6.895,
+    "regime_pnl": {
+      "trending_up": 116.15,
+      "choppy": 23.41,
+      "trending_down": 247.17
+    },
+    "regime_trades": {
+      "trending_up": 469,
+      "choppy": 58,
+      "trending_down": 550
+    },
+    "regime_wins": {
+      "trending_up": 273,
+      "choppy": 31,
+      "trending_down": 292
+    },
+    "source_pnl": {
+      "btc_large_move": 330.27,
+      "indicator": 56.46
+    },
+    "source_count": {
+      "btc_large_move": 625,
+      "indicator": 452
+    },
+    "source_wins": {
+      "btc_large_move": 362,
+      "indicator": 234
+    },
+    "setup_trades": 606,
+    "setup_pnl": 248.92,
+    "setup_wr": 55.4,
+    "regular_trades": 471,
+    "regular_pnl": 137.81,
+    "regular_wr": 55.2,
+    "vol_anomaly_trades": 283,
+    "vol_anomaly_wr": 56.5,
+    "non_vol_trades": 794,
+    "non_vol_wr": 54.9
+  },
+  {
+    "name": "regime_adaptive|5x|TP2.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 5,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 206.44,
+    "profitable_pct": 100.0,
+    "avg_ending": 612.88,
+    "avg_trades": 1045,
+    "avg_wr": 56.0,
+    "avg_dd": 4.54,
+    "avg_sharpe": 7.105,
+    "regime_pnl": {
+      "trending_up": 122.42,
+      "choppy": 30.78,
+      "trending_down": 259.69
+    },
+    "regime_trades": {
+      "trending_up": 474,
+      "choppy": 55,
+      "trending_down": 516
+    },
+    "regime_wins": {
+      "trending_up": 276,
+      "choppy": 32,
+      "trending_down": 277
+    },
+    "source_pnl": {
+      "btc_large_move": 350.62,
+      "indicator": 62.26
+    },
+    "source_count": {
+      "btc_large_move": 649,
+      "indicator": 396
+    },
+    "source_wins": {
+      "btc_large_move": 375,
+      "indicator": 210
+    },
+    "setup_trades": 598,
+    "setup_pnl": 259.93,
+    "setup_wr": 55.7,
+    "regular_trades": 446,
+    "regular_pnl": 152.95,
+    "regular_wr": 56.6,
+    "vol_anomaly_trades": 282,
+    "vol_anomaly_wr": 56.9,
+    "non_vol_trades": 763,
+    "non_vol_wr": 55.7
+  },
+  {
+    "name": "selective|5x|TP2.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 5,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 207.69,
+    "profitable_pct": 100.0,
+    "avg_ending": 615.38,
+    "avg_trades": 1159,
+    "avg_wr": 55.3,
+    "avg_dd": 5.59,
+    "avg_sharpe": 6.714,
+    "regime_pnl": {
+      "choppy": 31.2,
+      "trending_up": 110.64,
+      "trending_down": 273.54
+    },
+    "regime_trades": {
+      "choppy": 76,
+      "trending_up": 501,
+      "trending_down": 582
+    },
+    "regime_wins": {
+      "choppy": 42,
+      "trending_up": 281,
+      "trending_down": 318
+    },
+    "source_pnl": {
+      "indicator": 247.63,
+      "btc_large_move": 167.75
+    },
+    "source_count": {
+      "indicator": 849,
+      "btc_large_move": 310
+    },
+    "source_wins": {
+      "indicator": 462,
+      "btc_large_move": 179
+    },
+    "setup_trades": 691,
+    "setup_pnl": 252.51,
+    "setup_wr": 54.8,
+    "regular_trades": 468,
+    "regular_pnl": 162.87,
+    "regular_wr": 56.0,
+    "vol_anomaly_trades": 293,
+    "vol_anomaly_wr": 53.3,
+    "non_vol_trades": 867,
+    "non_vol_wr": 56.0
+  },
+  {
+    "name": "selective|5x|TP2.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 5,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 190.37,
+    "profitable_pct": 100.0,
+    "avg_ending": 580.74,
+    "avg_trades": 1188,
+    "avg_wr": 54.6,
+    "avg_dd": 5.63,
+    "avg_sharpe": 6.391,
+    "regime_pnl": {
+      "choppy": 29.41,
+      "trending_up": 99.2,
+      "trending_down": 252.12
+    },
+    "regime_trades": {
+      "choppy": 84,
+      "trending_up": 520,
+      "trending_down": 584
+    },
+    "regime_wins": {
+      "choppy": 45,
+      "trending_up": 287,
+      "trending_down": 317
+    },
+    "source_pnl": {
+      "indicator": 228.42,
+      "btc_large_move": 152.31
+    },
+    "source_count": {
+      "indicator": 915,
+      "btc_large_move": 273
+    },
+    "source_wins": {
+      "indicator": 488,
+      "btc_large_move": 161
+    },
+    "setup_trades": 690,
+    "setup_pnl": 230.54,
+    "setup_wr": 54.4,
+    "regular_trades": 498,
+    "regular_pnl": 150.2,
+    "regular_wr": 54.9,
+    "vol_anomaly_trades": 291,
+    "vol_anomaly_wr": 52.7,
+    "non_vol_trades": 897,
+    "non_vol_wr": 55.3
+  },
+  {
+    "name": "static_R7|5x|TP3.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 5,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 370.75,
+    "profitable_pct": 100.0,
+    "avg_ending": 941.49,
+    "avg_trades": 851,
+    "avg_wr": 62.5,
+    "avg_dd": 4.99,
+    "avg_sharpe": 8.247,
+    "regime_pnl": {
+      "choppy": 52.52,
+      "trending_up": 195.79,
+      "trending_down": 493.19
+    },
+    "regime_trades": {
+      "choppy": 59,
+      "trending_up": 384,
+      "trending_down": 408
+    },
+    "regime_wins": {
+      "choppy": 35,
+      "trending_up": 242,
+      "trending_down": 255
+    },
+    "source_pnl": {
+      "indicator": 544.08,
+      "btc_large_move": 197.42
+    },
+    "source_count": {
+      "indicator": 664,
+      "btc_large_move": 187
+    },
+    "source_wins": {
+      "indicator": 408,
+      "btc_large_move": 124
+    },
+    "setup_trades": 462,
+    "setup_pnl": 479.92,
+    "setup_wr": 62.7,
+    "regular_trades": 389,
+    "regular_pnl": 261.58,
+    "regular_wr": 62.3,
+    "vol_anomaly_trades": 212,
+    "vol_anomaly_wr": 64.8,
+    "non_vol_trades": 639,
+    "non_vol_wr": 61.8
+  },
+  {
+    "name": "static_R7|5x|TP3.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 5,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 360.71,
+    "profitable_pct": 100.0,
+    "avg_ending": 921.42,
+    "avg_trades": 861,
+    "avg_wr": 62.4,
+    "avg_dd": 4.99,
+    "avg_sharpe": 8.09,
+    "regime_pnl": {
+      "choppy": 51.59,
+      "trending_up": 196.27,
+      "trending_down": 473.56
+    },
+    "regime_trades": {
+      "choppy": 62,
+      "trending_up": 393,
+      "trending_down": 406
+    },
+    "regime_wins": {
+      "choppy": 37,
+      "trending_up": 245,
+      "trending_down": 255
+    },
+    "source_pnl": {
+      "indicator": 511.25,
+      "btc_large_move": 210.18
+    },
+    "source_count": {
+      "indicator": 666,
+      "btc_large_move": 195
+    },
+    "source_wins": {
+      "indicator": 406,
+      "btc_large_move": 131
+    },
+    "setup_trades": 465,
+    "setup_pnl": 474.43,
+    "setup_wr": 62.5,
+    "regular_trades": 396,
+    "regular_pnl": 246.99,
+    "regular_wr": 62.2,
+    "vol_anomaly_trades": 216,
+    "vol_anomaly_wr": 65.2,
+    "non_vol_trades": 645,
+    "non_vol_wr": 61.4
+  },
+  {
+    "name": "regime_adaptive|5x|TP3.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 5,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 265.68,
+    "profitable_pct": 100.0,
+    "avg_ending": 731.35,
+    "avg_trades": 639,
+    "avg_wr": 62.9,
+    "avg_dd": 3.07,
+    "avg_sharpe": 8.194,
+    "regime_pnl": {
+      "trending_up": 159.98,
+      "choppy": 41.12,
+      "trending_down": 330.26
+    },
+    "regime_trades": {
+      "trending_up": 297,
+      "choppy": 32,
+      "trending_down": 310
+    },
+    "regime_wins": {
+      "trending_up": 187,
+      "choppy": 23,
+      "trending_down": 192
+    },
+    "source_pnl": {
+      "btc_large_move": 431.67,
+      "indicator": 99.68
+    },
+    "source_count": {
+      "btc_large_move": 358,
+      "indicator": 281
+    },
+    "source_wins": {
+      "btc_large_move": 239,
+      "indicator": 162
+    },
+    "setup_trades": 351,
+    "setup_pnl": 355.35,
+    "setup_wr": 62.8,
+    "regular_trades": 287,
+    "regular_pnl": 176.01,
+    "regular_wr": 62.9,
+    "vol_anomaly_trades": 167,
+    "vol_anomaly_wr": 65.9,
+    "non_vol_trades": 472,
+    "non_vol_wr": 61.8
+  },
+  {
+    "name": "regime_adaptive|5x|TP3.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 5,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 255.29,
+    "profitable_pct": 100.0,
+    "avg_ending": 710.59,
+    "avg_trades": 632,
+    "avg_wr": 63.4,
+    "avg_dd": 3.58,
+    "avg_sharpe": 8.131,
+    "regime_pnl": {
+      "trending_up": 145.93,
+      "choppy": 38.52,
+      "trending_down": 326.13
+    },
+    "regime_trades": {
+      "trending_up": 302,
+      "choppy": 34,
+      "trending_down": 296
+    },
+    "regime_wins": {
+      "trending_up": 189,
+      "choppy": 23,
+      "trending_down": 188
+    },
+    "source_pnl": {
+      "btc_large_move": 420.07,
+      "indicator": 90.52
+    },
+    "source_count": {
+      "btc_large_move": 364,
+      "indicator": 267
+    },
+    "source_wins": {
+      "btc_large_move": 243,
+      "indicator": 157
+    },
+    "setup_trades": 345,
+    "setup_pnl": 339.89,
+    "setup_wr": 63.7,
+    "regular_trades": 287,
+    "regular_pnl": 170.7,
+    "regular_wr": 62.9,
+    "vol_anomaly_trades": 161,
+    "vol_anomaly_wr": 67.1,
+    "non_vol_trades": 471,
+    "non_vol_wr": 62.1
+  },
+  {
+    "name": "selective|5x|TP3.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 5,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 282.05,
+    "profitable_pct": 100.0,
+    "avg_ending": 764.1,
+    "avg_trades": 688,
+    "avg_wr": 63.6,
+    "avg_dd": 4.44,
+    "avg_sharpe": 7.947,
+    "regime_pnl": {
+      "choppy": 46.39,
+      "trending_up": 152.37,
+      "trending_down": 365.34
+    },
+    "regime_trades": {
+      "choppy": 48,
+      "trending_up": 302,
+      "trending_down": 339
+    },
+    "regime_wins": {
+      "choppy": 30,
+      "trending_up": 191,
+      "trending_down": 217
+    },
+    "source_pnl": {
+      "indicator": 374.37,
+      "btc_large_move": 189.74
+    },
+    "source_count": {
+      "indicator": 516,
+      "btc_large_move": 172
+    },
+    "source_wins": {
+      "indicator": 320,
+      "btc_large_move": 118
+    },
+    "setup_trades": 390,
+    "setup_pnl": 364.1,
+    "setup_wr": 63.0,
+    "regular_trades": 298,
+    "regular_pnl": 200.01,
+    "regular_wr": 64.5,
+    "vol_anomaly_trades": 172,
+    "vol_anomaly_wr": 65.1,
+    "non_vol_trades": 517,
+    "non_vol_wr": 63.2
+  },
+  {
+    "name": "selective|5x|TP3.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 5,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 262.86,
+    "profitable_pct": 100.0,
+    "avg_ending": 725.73,
+    "avg_trades": 668,
+    "avg_wr": 63.0,
+    "avg_dd": 4.44,
+    "avg_sharpe": 7.739,
+    "regime_pnl": {
+      "choppy": 43.77,
+      "trending_up": 129.6,
+      "trending_down": 352.36
+    },
+    "regime_trades": {
+      "choppy": 49,
+      "trending_up": 276,
+      "trending_down": 343
+    },
+    "regime_wins": {
+      "choppy": 30,
+      "trending_up": 173,
+      "trending_down": 217
+    },
+    "source_pnl": {
+      "indicator": 334.51,
+      "btc_large_move": 191.22
+    },
+    "source_count": {
+      "indicator": 485,
+      "btc_large_move": 183
+    },
+    "source_wins": {
+      "indicator": 301,
+      "btc_large_move": 120
+    },
+    "setup_trades": 378,
+    "setup_pnl": 337.48,
+    "setup_wr": 62.4,
+    "regular_trades": 290,
+    "regular_pnl": 188.25,
+    "regular_wr": 63.8,
+    "vol_anomaly_trades": 167,
+    "vol_anomaly_wr": 65.2,
+    "non_vol_trades": 501,
+    "non_vol_wr": 62.3
+  },
+  {
+    "name": "static_R7|7x|TP1.5|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 7,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 367.74,
+    "profitable_pct": 100.0,
+    "avg_ending": 935.49,
+    "avg_trades": 2106,
+    "avg_wr": 52.3,
+    "avg_dd": 9.88,
+    "avg_sharpe": 5.866,
+    "regime_pnl": {
+      "choppy": 65.05,
+      "trending_up": 173.22,
+      "trending_down": 497.22
+    },
+    "regime_trades": {
+      "choppy": 130,
+      "trending_up": 952,
+      "trending_down": 1025
+    },
+    "regime_wins": {
+      "choppy": 72,
+      "trending_up": 495,
+      "trending_down": 535
+    },
+    "source_pnl": {
+      "indicator": 463.76,
+      "btc_large_move": 271.73
+    },
+    "source_count": {
+      "indicator": 1605,
+      "btc_large_move": 501
+    },
+    "source_wins": {
+      "indicator": 825,
+      "btc_large_move": 277
+    },
+    "setup_trades": 1180,
+    "setup_pnl": 474.13,
+    "setup_wr": 52.7,
+    "regular_trades": 927,
+    "regular_pnl": 261.36,
+    "regular_wr": 51.8,
+    "vol_anomaly_trades": 519,
+    "vol_anomaly_wr": 54.6,
+    "non_vol_trades": 1588,
+    "non_vol_wr": 51.6
+  },
+  {
+    "name": "static_R7|7x|TP1.5|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 7,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 353.74,
+    "profitable_pct": 100.0,
+    "avg_ending": 907.47,
+    "avg_trades": 2097,
+    "avg_wr": 52.1,
+    "avg_dd": 9.87,
+    "avg_sharpe": 5.838,
+    "regime_pnl": {
+      "choppy": 58.54,
+      "trending_up": 164.16,
+      "trending_down": 484.78
+    },
+    "regime_trades": {
+      "choppy": 130,
+      "trending_up": 951,
+      "trending_down": 1015
+    },
+    "regime_wins": {
+      "choppy": 71,
+      "trending_up": 494,
+      "trending_down": 528
+    },
+    "source_pnl": {
+      "indicator": 481.93,
+      "btc_large_move": 225.54
+    },
+    "source_count": {
+      "indicator": 1639,
+      "btc_large_move": 458
+    },
+    "source_wins": {
+      "indicator": 842,
+      "btc_large_move": 251
+    },
+    "setup_trades": 1175,
+    "setup_pnl": 455.98,
+    "setup_wr": 52.7,
+    "regular_trades": 921,
+    "regular_pnl": 251.49,
+    "regular_wr": 51.5,
+    "vol_anomaly_trades": 523,
+    "vol_anomaly_wr": 54.4,
+    "non_vol_trades": 1574,
+    "non_vol_wr": 51.4
+  },
+  {
+    "name": "regime_adaptive|7x|TP1.5|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 7,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 288.77,
+    "profitable_pct": 100.0,
+    "avg_ending": 777.54,
+    "avg_trades": 1606,
+    "avg_wr": 52.8,
+    "avg_dd": 8.65,
+    "avg_sharpe": 6.09,
+    "regime_pnl": {
+      "trending_up": 155.9,
+      "choppy": 45.96,
+      "trending_down": 375.68
+    },
+    "regime_trades": {
+      "trending_up": 755,
+      "choppy": 69,
+      "trending_down": 782
+    },
+    "regime_wins": {
+      "trending_up": 400,
+      "choppy": 39,
+      "trending_down": 409
+    },
+    "source_pnl": {
+      "indicator": 75.82,
+      "btc_large_move": 501.73
+    },
+    "source_count": {
+      "indicator": 683,
+      "btc_large_move": 923
+    },
+    "source_wins": {
+      "indicator": 337,
+      "btc_large_move": 512
+    },
+    "setup_trades": 913,
+    "setup_pnl": 364.65,
+    "setup_wr": 53.1,
+    "regular_trades": 693,
+    "regular_pnl": 212.89,
+    "regular_wr": 52.5,
+    "vol_anomaly_trades": 416,
+    "vol_anomaly_wr": 56.8,
+    "non_vol_trades": 1190,
+    "non_vol_wr": 51.5
+  },
+  {
+    "name": "regime_adaptive|7x|TP1.5|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 7,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 279.93,
+    "profitable_pct": 100.0,
+    "avg_ending": 759.86,
+    "avg_trades": 1531,
+    "avg_wr": 52.8,
+    "avg_dd": 7.99,
+    "avg_sharpe": 6.054,
+    "regime_pnl": {
+      "trending_up": 154.6,
+      "choppy": 45.69,
+      "trending_down": 359.58
+    },
+    "regime_trades": {
+      "trending_up": 719,
+      "choppy": 69,
+      "trending_down": 743
+    },
+    "regime_wins": {
+      "trending_up": 381,
+      "choppy": 39,
+      "trending_down": 389
+    },
+    "source_pnl": {
+      "btc_large_move": 497.44,
+      "indicator": 62.42
+    },
+    "source_count": {
+      "btc_large_move": 921,
+      "indicator": 610
+    },
+    "source_wins": {
+      "btc_large_move": 509,
+      "indicator": 299
+    },
+    "setup_trades": 891,
+    "setup_pnl": 348.37,
+    "setup_wr": 52.7,
+    "regular_trades": 640,
+    "regular_pnl": 211.49,
+    "regular_wr": 53.0,
+    "vol_anomaly_trades": 406,
+    "vol_anomaly_wr": 56.7,
+    "non_vol_trades": 1124,
+    "non_vol_wr": 51.4
+  },
+  {
+    "name": "selective|7x|TP1.5|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 7,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 285.5,
+    "profitable_pct": 100.0,
+    "avg_ending": 770.99,
+    "avg_trades": 1682,
+    "avg_wr": 52.5,
+    "avg_dd": 9.84,
+    "avg_sharpe": 5.645,
+    "regime_pnl": {
+      "choppy": 50.1,
+      "trending_up": 140.91,
+      "trending_down": 379.98
+    },
+    "regime_trades": {
+      "choppy": 114,
+      "trending_up": 716,
+      "trending_down": 852
+    },
+    "regime_wins": {
+      "choppy": 61,
+      "trending_up": 375,
+      "trending_down": 446
+    },
+    "source_pnl": {
+      "indicator": 310.96,
+      "btc_large_move": 260.03
+    },
+    "source_count": {
+      "indicator": 1230,
+      "btc_large_move": 452
+    },
+    "source_wins": {
+      "indicator": 632,
+      "btc_large_move": 250
+    },
+    "setup_trades": 961,
+    "setup_pnl": 364.67,
+    "setup_wr": 52.9,
+    "regular_trades": 720,
+    "regular_pnl": 206.32,
+    "regular_wr": 52.0,
+    "vol_anomaly_trades": 408,
+    "vol_anomaly_wr": 54.9,
+    "non_vol_trades": 1273,
+    "non_vol_wr": 51.7
+  },
+  {
+    "name": "selective|7x|TP1.5|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 7,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 272.0,
+    "profitable_pct": 100.0,
+    "avg_ending": 743.99,
+    "avg_trades": 1646,
+    "avg_wr": 52.6,
+    "avg_dd": 9.83,
+    "avg_sharpe": 5.669,
+    "regime_pnl": {
+      "trending_up": 122.29,
+      "choppy": 50.61,
+      "trending_down": 371.09
+    },
+    "regime_trades": {
+      "trending_up": 703,
+      "choppy": 102,
+      "trending_down": 841
+    },
+    "regime_wins": {
+      "trending_up": 366,
+      "choppy": 56,
+      "trending_down": 444
+    },
+    "source_pnl": {
+      "btc_large_move": 252.69,
+      "indicator": 291.3
+    },
+    "source_count": {
+      "btc_large_move": 435,
+      "indicator": 1211
+    },
+    "source_wins": {
+      "btc_large_move": 244,
+      "indicator": 621
+    },
+    "setup_trades": 966,
+    "setup_pnl": 336.56,
+    "setup_wr": 52.4,
+    "regular_trades": 680,
+    "regular_pnl": 207.43,
+    "regular_wr": 52.9,
+    "vol_anomaly_trades": 406,
+    "vol_anomaly_wr": 55.0,
+    "non_vol_trades": 1240,
+    "non_vol_wr": 51.8
+  },
+  {
+    "name": "static_R7|7x|TP2.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 7,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 482.17,
+    "profitable_pct": 100.0,
+    "avg_ending": 1164.34,
+    "avg_trades": 1451,
+    "avg_wr": 55.0,
+    "avg_dd": 8.31,
+    "avg_sharpe": 6.521,
+    "regime_pnl": {
+      "choppy": 64.71,
+      "trending_up": 217.5,
+      "trending_down": 682.13
+    },
+    "regime_trades": {
+      "choppy": 102,
+      "trending_up": 636,
+      "trending_down": 713
+    },
+    "regime_wins": {
+      "choppy": 54,
+      "trending_up": 357,
+      "trending_down": 387
+    },
+    "source_pnl": {
+      "indicator": 617.49,
+      "btc_large_move": 346.85
+    },
+    "source_count": {
+      "indicator": 1104,
+      "btc_large_move": 347
+    },
+    "source_wins": {
+      "indicator": 592,
+      "btc_large_move": 206
+    },
+    "setup_trades": 822,
+    "setup_pnl": 611.33,
+    "setup_wr": 55.1,
+    "regular_trades": 629,
+    "regular_pnl": 353.01,
+    "regular_wr": 54.8,
+    "vol_anomaly_trades": 357,
+    "vol_anomaly_wr": 54.9,
+    "non_vol_trades": 1094,
+    "non_vol_wr": 55.0
+  },
+  {
+    "name": "static_R7|7x|TP2.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 7,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 486.45,
+    "profitable_pct": 100.0,
+    "avg_ending": 1172.9,
+    "avg_trades": 1482,
+    "avg_wr": 55.0,
+    "avg_dd": 8.7,
+    "avg_sharpe": 6.441,
+    "regime_pnl": {
+      "choppy": 60.42,
+      "trending_up": 225.11,
+      "trending_down": 687.37
+    },
+    "regime_trades": {
+      "choppy": 106,
+      "trending_up": 648,
+      "trending_down": 728
+    },
+    "regime_wins": {
+      "choppy": 57,
+      "trending_up": 363,
+      "trending_down": 395
+    },
+    "source_pnl": {
+      "indicator": 623.13,
+      "btc_large_move": 349.77
+    },
+    "source_count": {
+      "indicator": 1136,
+      "btc_large_move": 346
+    },
+    "source_wins": {
+      "indicator": 612,
+      "btc_large_move": 203
+    },
+    "setup_trades": 834,
+    "setup_pnl": 616.56,
+    "setup_wr": 54.9,
+    "regular_trades": 648,
+    "regular_pnl": 356.34,
+    "regular_wr": 55.1,
+    "vol_anomaly_trades": 369,
+    "vol_anomaly_wr": 54.9,
+    "non_vol_trades": 1113,
+    "non_vol_wr": 55.1
+  },
+  {
+    "name": "regime_adaptive|7x|TP2.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 7,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 379.23,
+    "profitable_pct": 100.0,
+    "avg_ending": 958.47,
+    "avg_trades": 1073,
+    "avg_wr": 55.7,
+    "avg_dd": 5.96,
+    "avg_sharpe": 6.748,
+    "regime_pnl": {
+      "trending_up": 195.39,
+      "choppy": 55.41,
+      "trending_down": 507.67
+    },
+    "regime_trades": {
+      "trending_up": 469,
+      "choppy": 55,
+      "trending_down": 549
+    },
+    "regime_wins": {
+      "trending_up": 273,
+      "choppy": 32,
+      "trending_down": 292
+    },
+    "source_pnl": {
+      "btc_large_move": 643.39,
+      "indicator": 115.08
+    },
+    "source_count": {
+      "btc_large_move": 623,
+      "indicator": 450
+    },
+    "source_wins": {
+      "btc_large_move": 361,
+      "indicator": 237
+    },
+    "setup_trades": 615,
+    "setup_pnl": 480.51,
+    "setup_wr": 55.5,
+    "regular_trades": 458,
+    "regular_pnl": 277.95,
+    "regular_wr": 56.0,
+    "vol_anomaly_trades": 286,
+    "vol_anomaly_wr": 56.7,
+    "non_vol_trades": 787,
+    "non_vol_wr": 55.4
+  },
+  {
+    "name": "regime_adaptive|7x|TP2.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 7,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 350.69,
+    "profitable_pct": 100.0,
+    "avg_ending": 901.38,
+    "avg_trades": 1074,
+    "avg_wr": 55.5,
+    "avg_dd": 6.56,
+    "avg_sharpe": 6.533,
+    "regime_pnl": {
+      "trending_up": 177.87,
+      "choppy": 42.68,
+      "trending_down": 480.83
+    },
+    "regime_trades": {
+      "trending_up": 489,
+      "choppy": 59,
+      "trending_down": 526
+    },
+    "regime_wins": {
+      "trending_up": 280,
+      "choppy": 32,
+      "trending_down": 283
+    },
+    "source_pnl": {
+      "btc_large_move": 620.81,
+      "indicator": 80.57
+    },
+    "source_count": {
+      "btc_large_move": 650,
+      "indicator": 424
+    },
+    "source_wins": {
+      "btc_large_move": 374,
+      "indicator": 222
+    },
+    "setup_trades": 615,
+    "setup_pnl": 448.57,
+    "setup_wr": 55.3,
+    "regular_trades": 459,
+    "regular_pnl": 252.81,
+    "regular_wr": 55.7,
+    "vol_anomaly_trades": 283,
+    "vol_anomaly_wr": 56.9,
+    "non_vol_trades": 791,
+    "non_vol_wr": 55.0
+  },
+  {
+    "name": "selective|7x|TP2.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 7,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 349.65,
+    "profitable_pct": 100.0,
+    "avg_ending": 899.31,
+    "avg_trades": 1183,
+    "avg_wr": 54.9,
+    "avg_dd": 8.07,
+    "avg_sharpe": 6.246,
+    "regime_pnl": {
+      "choppy": 48.52,
+      "trending_up": 158.42,
+      "trending_down": 492.36
+    },
+    "regime_trades": {
+      "choppy": 82,
+      "trending_up": 512,
+      "trending_down": 590
+    },
+    "regime_wins": {
+      "choppy": 43,
+      "trending_up": 285,
+      "trending_down": 322
+    },
+    "source_pnl": {
+      "indicator": 345.38,
+      "btc_large_move": 353.93
+    },
+    "source_count": {
+      "indicator": 848,
+      "btc_large_move": 335
+    },
+    "source_wins": {
+      "indicator": 453,
+      "btc_large_move": 197
+    },
+    "setup_trades": 691,
+    "setup_pnl": 437.9,
+    "setup_wr": 54.8,
+    "regular_trades": 492,
+    "regular_pnl": 261.41,
+    "regular_wr": 55.1,
+    "vol_anomaly_trades": 293,
+    "vol_anomaly_wr": 53.6,
+    "non_vol_trades": 890,
+    "non_vol_wr": 55.4
+  },
+  {
+    "name": "selective|7x|TP2.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 7,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 338.8,
+    "profitable_pct": 100.0,
+    "avg_ending": 877.6,
+    "avg_trades": 1144,
+    "avg_wr": 55.2,
+    "avg_dd": 7.57,
+    "avg_sharpe": 6.122,
+    "regime_pnl": {
+      "choppy": 53.29,
+      "trending_up": 161.73,
+      "trending_down": 462.58
+    },
+    "regime_trades": {
+      "choppy": 74,
+      "trending_up": 499,
+      "trending_down": 571
+    },
+    "regime_wins": {
+      "choppy": 41,
+      "trending_up": 281,
+      "trending_down": 310
+    },
+    "source_pnl": {
+      "indicator": 364.03,
+      "btc_large_move": 313.57
+    },
+    "source_count": {
+      "indicator": 817,
+      "btc_large_move": 327
+    },
+    "source_wins": {
+      "indicator": 442,
+      "btc_large_move": 190
+    },
+    "setup_trades": 671,
+    "setup_pnl": 419.74,
+    "setup_wr": 55.2,
+    "regular_trades": 473,
+    "regular_pnl": 257.86,
+    "regular_wr": 55.2,
+    "vol_anomaly_trades": 285,
+    "vol_anomaly_wr": 53.5,
+    "non_vol_trades": 859,
+    "non_vol_wr": 55.8
+  },
+  {
+    "name": "static_R7|7x|TP3.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 7,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 747.61,
+    "profitable_pct": 100.0,
+    "avg_ending": 1695.21,
+    "avg_trades": 842,
+    "avg_wr": 62.6,
+    "avg_dd": 6.25,
+    "avg_sharpe": 7.525,
+    "regime_pnl": {
+      "choppy": 103.72,
+      "trending_up": 350.86,
+      "trending_down": 1040.63
+    },
+    "regime_trades": {
+      "choppy": 57,
+      "trending_up": 387,
+      "trending_down": 397
+    },
+    "regime_wins": {
+      "choppy": 33,
+      "trending_up": 244,
+      "trending_down": 250
+    },
+    "source_pnl": {
+      "indicator": 1055.52,
+      "btc_large_move": 439.69
+    },
+    "source_count": {
+      "indicator": 646,
+      "btc_large_move": 196
+    },
+    "source_wins": {
+      "indicator": 395,
+      "btc_large_move": 132
+    },
+    "setup_trades": 462,
+    "setup_pnl": 990.35,
+    "setup_wr": 62.7,
+    "regular_trades": 380,
+    "regular_pnl": 504.86,
+    "regular_wr": 62.5,
+    "vol_anomaly_trades": 210,
+    "vol_anomaly_wr": 65.0,
+    "non_vol_trades": 632,
+    "non_vol_wr": 61.8
+  },
+  {
+    "name": "static_R7|7x|TP3.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 7,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 738.92,
+    "profitable_pct": 100.0,
+    "avg_ending": 1677.84,
+    "avg_trades": 860,
+    "avg_wr": 62.2,
+    "avg_dd": 6.25,
+    "avg_sharpe": 7.511,
+    "regime_pnl": {
+      "choppy": 102.28,
+      "trending_up": 338.68,
+      "trending_down": 1036.89
+    },
+    "regime_trades": {
+      "choppy": 57,
+      "trending_up": 394,
+      "trending_down": 408
+    },
+    "regime_wins": {
+      "choppy": 33,
+      "trending_up": 246,
+      "trending_down": 256
+    },
+    "source_pnl": {
+      "indicator": 1042.86,
+      "btc_large_move": 434.98
+    },
+    "source_count": {
+      "indicator": 668,
+      "btc_large_move": 191
+    },
+    "source_wins": {
+      "indicator": 406,
+      "btc_large_move": 128
+    },
+    "setup_trades": 472,
+    "setup_pnl": 981.22,
+    "setup_wr": 62.5,
+    "regular_trades": 388,
+    "regular_pnl": 496.62,
+    "regular_wr": 61.8,
+    "vol_anomaly_trades": 213,
+    "vol_anomaly_wr": 64.3,
+    "non_vol_trades": 647,
+    "non_vol_wr": 61.5
+  },
+  {
+    "name": "regime_adaptive|7x|TP3.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 7,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 507.41,
+    "profitable_pct": 100.0,
+    "avg_ending": 1214.83,
+    "avg_trades": 648,
+    "avg_wr": 63.4,
+    "avg_dd": 4.87,
+    "avg_sharpe": 7.636,
+    "regime_pnl": {
+      "trending_up": 264.14,
+      "choppy": 78.5,
+      "trending_down": 672.19
+    },
+    "regime_trades": {
+      "trending_up": 313,
+      "choppy": 32,
+      "trending_down": 303
+    },
+    "regime_wins": {
+      "trending_up": 198,
+      "choppy": 23,
+      "trending_down": 190
+    },
+    "source_pnl": {
+      "btc_large_move": 840.7,
+      "indicator": 174.13
+    },
+    "source_count": {
+      "btc_large_move": 369,
+      "indicator": 279
+    },
+    "source_wins": {
+      "btc_large_move": 244,
+      "indicator": 167
+    },
+    "setup_trades": 369,
+    "setup_pnl": 679.35,
+    "setup_wr": 63.3,
+    "regular_trades": 279,
+    "regular_pnl": 335.48,
+    "regular_wr": 63.5,
+    "vol_anomaly_trades": 167,
+    "vol_anomaly_wr": 65.8,
+    "non_vol_trades": 481,
+    "non_vol_wr": 62.6
+  },
+  {
+    "name": "regime_adaptive|7x|TP3.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 7,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 485.42,
+    "profitable_pct": 100.0,
+    "avg_ending": 1170.83,
+    "avg_trades": 619,
+    "avg_wr": 63.4,
+    "avg_dd": 4.32,
+    "avg_sharpe": 7.605,
+    "regime_pnl": {
+      "trending_up": 253.79,
+      "choppy": 76.3,
+      "trending_down": 640.74
+    },
+    "regime_trades": {
+      "trending_up": 285,
+      "choppy": 32,
+      "trending_down": 302
+    },
+    "regime_wins": {
+      "trending_up": 181,
+      "choppy": 23,
+      "trending_down": 188
+    },
+    "source_pnl": {
+      "btc_large_move": 832.97,
+      "indicator": 137.86
+    },
+    "source_count": {
+      "btc_large_move": 374,
+      "indicator": 245
+    },
+    "source_wins": {
+      "btc_large_move": 252,
+      "indicator": 140
+    },
+    "setup_trades": 335,
+    "setup_pnl": 649.01,
+    "setup_wr": 64.0,
+    "regular_trades": 284,
+    "regular_pnl": 321.81,
+    "regular_wr": 62.8,
+    "vol_anomaly_trades": 159,
+    "vol_anomaly_wr": 66.7,
+    "non_vol_trades": 460,
+    "non_vol_wr": 62.3
+  },
+  {
+    "name": "selective|7x|TP3.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 7,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 510.18,
+    "profitable_pct": 100.0,
+    "avg_ending": 1220.37,
+    "avg_trades": 695,
+    "avg_wr": 63.0,
+    "avg_dd": 6.23,
+    "avg_sharpe": 7.192,
+    "regime_pnl": {
+      "choppy": 82.29,
+      "trending_up": 242.13,
+      "trending_down": 695.95
+    },
+    "regime_trades": {
+      "choppy": 51,
+      "trending_up": 303,
+      "trending_down": 341
+    },
+    "regime_wins": {
+      "choppy": 31,
+      "trending_up": 190,
+      "trending_down": 217
+    },
+    "source_pnl": {
+      "indicator": 648.99,
+      "btc_large_move": 371.38
+    },
+    "source_count": {
+      "indicator": 512,
+      "btc_large_move": 183
+    },
+    "source_wins": {
+      "indicator": 312,
+      "btc_large_move": 126
+    },
+    "setup_trades": 385,
+    "setup_pnl": 670.79,
+    "setup_wr": 62.5,
+    "regular_trades": 309,
+    "regular_pnl": 349.58,
+    "regular_wr": 63.8,
+    "vol_anomaly_trades": 170,
+    "vol_anomaly_wr": 64.4,
+    "non_vol_trades": 525,
+    "non_vol_wr": 62.6
+  },
+  {
+    "name": "selective|7x|TP3.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 7,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 495.54,
+    "profitable_pct": 100.0,
+    "avg_ending": 1191.09,
+    "avg_trades": 680,
+    "avg_wr": 62.9,
+    "avg_dd": 6.22,
+    "avg_sharpe": 7.193,
+    "regime_pnl": {
+      "choppy": 79.4,
+      "trending_up": 230.29,
+      "trending_down": 681.39
+    },
+    "regime_trades": {
+      "choppy": 49,
+      "trending_up": 294,
+      "trending_down": 337
+    },
+    "regime_wins": {
+      "choppy": 30,
+      "trending_up": 184,
+      "trending_down": 214
+    },
+    "source_pnl": {
+      "indicator": 660.58,
+      "btc_large_move": 330.51
+    },
+    "source_count": {
+      "indicator": 510,
+      "btc_large_move": 170
+    },
+    "source_wins": {
+      "indicator": 312,
+      "btc_large_move": 115
+    },
+    "setup_trades": 385,
+    "setup_pnl": 656.61,
+    "setup_wr": 62.2,
+    "regular_trades": 294,
+    "regular_pnl": 334.48,
+    "regular_wr": 63.9,
+    "vol_anomaly_trades": 165,
+    "vol_anomaly_wr": 65.0,
+    "non_vol_trades": 515,
+    "non_vol_wr": 62.3
+  },
+  {
+    "name": "static_R7|10x|TP1.5|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 10,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 617.86,
+    "profitable_pct": 100.0,
+    "avg_ending": 1435.72,
+    "avg_trades": 2109,
+    "avg_wr": 51.7,
+    "avg_dd": 14.19,
+    "avg_sharpe": 5.061,
+    "regime_pnl": {
+      "choppy": 103.33,
+      "trending_up": 244.94,
+      "trending_down": 887.45
+    },
+    "regime_trades": {
+      "choppy": 144,
+      "trending_up": 937,
+      "trending_down": 1027
+    },
+    "regime_wins": {
+      "choppy": 76,
+      "trending_up": 483,
+      "trending_down": 531
+    },
+    "source_pnl": {
+      "indicator": 747.55,
+      "btc_large_move": 488.17
+    },
+    "source_count": {
+      "indicator": 1616,
+      "btc_large_move": 492
+    },
+    "source_wins": {
+      "indicator": 819,
+      "btc_large_move": 271
+    },
+    "setup_trades": 1187,
+    "setup_pnl": 822.42,
+    "setup_wr": 52.3,
+    "regular_trades": 922,
+    "regular_pnl": 413.29,
+    "regular_wr": 50.9,
+    "vol_anomaly_trades": 522,
+    "vol_anomaly_wr": 53.8,
+    "non_vol_trades": 1586,
+    "non_vol_wr": 51.0
+  },
+  {
+    "name": "static_R7|10x|TP1.5|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 10,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 662.88,
+    "profitable_pct": 100.0,
+    "avg_ending": 1525.76,
+    "avg_trades": 2130,
+    "avg_wr": 52.0,
+    "avg_dd": 13.72,
+    "avg_sharpe": 5.119,
+    "regime_pnl": {
+      "choppy": 113.06,
+      "trending_up": 254.21,
+      "trending_down": 958.49
+    },
+    "regime_trades": {
+      "choppy": 134,
+      "trending_up": 949,
+      "trending_down": 1047
+    },
+    "regime_wins": {
+      "choppy": 73,
+      "trending_up": 491,
+      "trending_down": 543
+    },
+    "source_pnl": {
+      "indicator": 879.57,
+      "btc_large_move": 446.18
+    },
+    "source_count": {
+      "indicator": 1638,
+      "btc_large_move": 491
+    },
+    "source_wins": {
+      "indicator": 840,
+      "btc_large_move": 267
+    },
+    "setup_trades": 1177,
+    "setup_pnl": 865.87,
+    "setup_wr": 52.4,
+    "regular_trades": 953,
+    "regular_pnl": 459.89,
+    "regular_wr": 51.4,
+    "vol_anomaly_trades": 529,
+    "vol_anomaly_wr": 54.4,
+    "non_vol_trades": 1601,
+    "non_vol_wr": 51.2
+  },
+  {
+    "name": "regime_adaptive|10x|TP1.5|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 10,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 470.62,
+    "profitable_pct": 100.0,
+    "avg_ending": 1141.24,
+    "avg_trades": 1553,
+    "avg_wr": 52.5,
+    "avg_dd": 13.73,
+    "avg_sharpe": 5.341,
+    "regime_pnl": {
+      "trending_up": 219.31,
+      "choppy": 70.33,
+      "trending_down": 651.6
+    },
+    "regime_trades": {
+      "trending_up": 733,
+      "choppy": 70,
+      "trending_down": 751
+    },
+    "regime_wins": {
+      "trending_up": 384,
+      "choppy": 38,
+      "trending_down": 393
+    },
+    "source_pnl": {
+      "btc_large_move": 834.06,
+      "indicator": 107.18
+    },
+    "source_count": {
+      "btc_large_move": 901,
+      "indicator": 652
+    },
+    "source_wins": {
+      "btc_large_move": 497,
+      "indicator": 319
+    },
+    "setup_trades": 889,
+    "setup_pnl": 602.85,
+    "setup_wr": 52.9,
+    "regular_trades": 664,
+    "regular_pnl": 338.39,
+    "regular_wr": 52.0,
+    "vol_anomaly_trades": 407,
+    "vol_anomaly_wr": 56.2,
+    "non_vol_trades": 1146,
+    "non_vol_wr": 51.2
+  },
+  {
+    "name": "regime_adaptive|10x|TP1.5|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 10,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 505.73,
+    "profitable_pct": 100.0,
+    "avg_ending": 1211.47,
+    "avg_trades": 1519,
+    "avg_wr": 53.0,
+    "avg_dd": 13.48,
+    "avg_sharpe": 5.517,
+    "regime_pnl": {
+      "trending_up": 253.38,
+      "choppy": 73.35,
+      "trending_down": 684.75
+    },
+    "regime_trades": {
+      "trending_up": 713,
+      "choppy": 70,
+      "trending_down": 736
+    },
+    "regime_wins": {
+      "trending_up": 382,
+      "choppy": 38,
+      "trending_down": 385
+    },
+    "source_pnl": {
+      "btc_large_move": 882.1,
+      "indicator": 129.38
+    },
+    "source_count": {
+      "btc_large_move": 884,
+      "indicator": 634
+    },
+    "source_wins": {
+      "btc_large_move": 484,
+      "indicator": 321
+    },
+    "setup_trades": 863,
+    "setup_pnl": 662.74,
+    "setup_wr": 53.9,
+    "regular_trades": 656,
+    "regular_pnl": 348.73,
+    "regular_wr": 51.9,
+    "vol_anomaly_trades": 398,
+    "vol_anomaly_wr": 57.1,
+    "non_vol_trades": 1121,
+    "non_vol_wr": 51.6
+  },
+  {
+    "name": "selective|10x|TP1.5|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 10,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 485.09,
+    "profitable_pct": 100.0,
+    "avg_ending": 1170.17,
+    "avg_trades": 1699,
+    "avg_wr": 52.3,
+    "avg_dd": 14.07,
+    "avg_sharpe": 4.958,
+    "regime_pnl": {
+      "choppy": 88.43,
+      "trending_up": 187.26,
+      "trending_down": 694.48
+    },
+    "regime_trades": {
+      "choppy": 109,
+      "trending_up": 733,
+      "trending_down": 856
+    },
+    "regime_wins": {
+      "choppy": 59,
+      "trending_up": 380,
+      "trending_down": 449
+    },
+    "source_pnl": {
+      "indicator": 548.76,
+      "btc_large_move": 421.41
+    },
+    "source_count": {
+      "indicator": 1293,
+      "btc_large_move": 406
+    },
+    "source_wins": {
+      "indicator": 663,
+      "btc_large_move": 224
+    },
+    "setup_trades": 980,
+    "setup_pnl": 621.15,
+    "setup_wr": 52.0,
+    "regular_trades": 719,
+    "regular_pnl": 349.03,
+    "regular_wr": 52.6,
+    "vol_anomaly_trades": 418,
+    "vol_anomaly_wr": 54.7,
+    "non_vol_trades": 1281,
+    "non_vol_wr": 51.5
+  },
+  {
+    "name": "selective|10x|TP1.5|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 10,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 489.97,
+    "profitable_pct": 100.0,
+    "avg_ending": 1179.94,
+    "avg_trades": 1688,
+    "avg_wr": 52.3,
+    "avg_dd": 14.07,
+    "avg_sharpe": 4.967,
+    "regime_pnl": {
+      "choppy": 100.41,
+      "trending_up": 191.92,
+      "trending_down": 687.61
+    },
+    "regime_trades": {
+      "choppy": 120,
+      "trending_up": 729,
+      "trending_down": 840
+    },
+    "regime_wins": {
+      "choppy": 66,
+      "trending_up": 378,
+      "trending_down": 440
+    },
+    "source_pnl": {
+      "indicator": 501.6,
+      "btc_large_move": 478.34
+    },
+    "source_count": {
+      "indicator": 1232,
+      "btc_large_move": 456
+    },
+    "source_wins": {
+      "indicator": 631,
+      "btc_large_move": 253
+    },
+    "setup_trades": 972,
+    "setup_pnl": 629.91,
+    "setup_wr": 52.5,
+    "regular_trades": 716,
+    "regular_pnl": 350.03,
+    "regular_wr": 52.1,
+    "vol_anomaly_trades": 410,
+    "vol_anomaly_wr": 54.7,
+    "non_vol_trades": 1278,
+    "non_vol_wr": 51.5
+  },
+  {
+    "name": "static_R7|10x|TP2.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 10,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 971.3,
+    "profitable_pct": 100.0,
+    "avg_ending": 2142.6,
+    "avg_trades": 1463,
+    "avg_wr": 54.6,
+    "avg_dd": 11.77,
+    "avg_sharpe": 5.717,
+    "regime_pnl": {
+      "choppy": 126.56,
+      "trending_up": 364.13,
+      "trending_down": 1451.92
+    },
+    "regime_trades": {
+      "choppy": 103,
+      "trending_up": 646,
+      "trending_down": 715
+    },
+    "regime_wins": {
+      "choppy": 56,
+      "trending_up": 360,
+      "trending_down": 383
+    },
+    "source_pnl": {
+      "indicator": 1238.08,
+      "btc_large_move": 704.51
+    },
+    "source_count": {
+      "indicator": 1134,
+      "btc_large_move": 329
+    },
+    "source_wins": {
+      "indicator": 605,
+      "btc_large_move": 194
+    },
+    "setup_trades": 835,
+    "setup_pnl": 1262.34,
+    "setup_wr": 54.5,
+    "regular_trades": 629,
+    "regular_pnl": 680.26,
+    "regular_wr": 54.7,
+    "vol_anomaly_trades": 361,
+    "vol_anomaly_wr": 54.5,
+    "non_vol_trades": 1102,
+    "non_vol_wr": 54.6
+  },
+  {
+    "name": "static_R7|10x|TP2.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 10,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 965.75,
+    "profitable_pct": 100.0,
+    "avg_ending": 2131.5,
+    "avg_trades": 1480,
+    "avg_wr": 54.3,
+    "avg_dd": 11.77,
+    "avg_sharpe": 5.733,
+    "regime_pnl": {
+      "choppy": 124.73,
+      "trending_up": 352.66,
+      "trending_down": 1454.11
+    },
+    "regime_trades": {
+      "choppy": 103,
+      "trending_up": 663,
+      "trending_down": 714
+    },
+    "regime_wins": {
+      "choppy": 54,
+      "trending_up": 368,
+      "trending_down": 382
+    },
+    "source_pnl": {
+      "indicator": 1227.65,
+      "btc_large_move": 703.85
+    },
+    "source_count": {
+      "indicator": 1134,
+      "btc_large_move": 347
+    },
+    "source_wins": {
+      "indicator": 600,
+      "btc_large_move": 204
+    },
+    "setup_trades": 834,
+    "setup_pnl": 1249.76,
+    "setup_wr": 54.4,
+    "regular_trades": 646,
+    "regular_pnl": 681.75,
+    "regular_wr": 54.1,
+    "vol_anomaly_trades": 365,
+    "vol_anomaly_wr": 54.3,
+    "non_vol_trades": 1115,
+    "non_vol_wr": 54.3
+  },
+  {
+    "name": "regime_adaptive|10x|TP2.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 10,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 723.91,
+    "profitable_pct": 100.0,
+    "avg_ending": 1647.81,
+    "avg_trades": 1083,
+    "avg_wr": 55.2,
+    "avg_dd": 10.03,
+    "avg_sharpe": 6.018,
+    "regime_pnl": {
+      "trending_up": 311.19,
+      "choppy": 106.31,
+      "trending_down": 1030.31
+    },
+    "regime_trades": {
+      "trending_up": 499,
+      "choppy": 55,
+      "trending_down": 529
+    },
+    "regime_wins": {
+      "trending_up": 286,
+      "choppy": 32,
+      "trending_down": 279
+    },
+    "source_pnl": {
+      "btc_large_move": 1304.77,
+      "indicator": 143.04
+    },
+    "source_count": {
+      "btc_large_move": 663,
+      "indicator": 420
+    },
+    "source_wins": {
+      "btc_large_move": 381,
+      "indicator": 216
+    },
+    "setup_trades": 628,
+    "setup_pnl": 931.42,
+    "setup_wr": 54.6,
+    "regular_trades": 455,
+    "regular_pnl": 516.39,
+    "regular_wr": 55.9,
+    "vol_anomaly_trades": 292,
+    "vol_anomaly_wr": 55.8,
+    "non_vol_trades": 791,
+    "non_vol_wr": 54.9
+  },
+  {
+    "name": "regime_adaptive|10x|TP2.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 10,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 667.07,
+    "profitable_pct": 100.0,
+    "avg_ending": 1534.14,
+    "avg_trades": 1077,
+    "avg_wr": 55.2,
+    "avg_dd": 14.47,
+    "avg_sharpe": 5.951,
+    "regime_pnl": {
+      "trending_up": 293.68,
+      "choppy": 85.42,
+      "trending_down": 955.05
+    },
+    "regime_trades": {
+      "trending_up": 480,
+      "choppy": 58,
+      "trending_down": 538
+    },
+    "regime_wins": {
+      "trending_up": 280,
+      "choppy": 31,
+      "trending_down": 284
+    },
+    "source_pnl": {
+      "btc_large_move": 1206.97,
+      "indicator": 127.17
+    },
+    "source_count": {
+      "btc_large_move": 649,
+      "indicator": 428
+    },
+    "source_wins": {
+      "btc_large_move": 372,
+      "indicator": 223
+    },
+    "setup_trades": 614,
+    "setup_pnl": 888.24,
+    "setup_wr": 55.6,
+    "regular_trades": 463,
+    "regular_pnl": 445.9,
+    "regular_wr": 54.8,
+    "vol_anomaly_trades": 289,
+    "vol_anomaly_wr": 56.4,
+    "non_vol_trades": 788,
+    "non_vol_wr": 54.8
+  },
+  {
+    "name": "selective|10x|TP2.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 10,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 691.47,
+    "profitable_pct": 100.0,
+    "avg_ending": 1582.94,
+    "avg_trades": 1172,
+    "avg_wr": 55.0,
+    "avg_dd": 11.18,
+    "avg_sharpe": 5.646,
+    "regime_pnl": {
+      "choppy": 106.88,
+      "trending_up": 253.02,
+      "trending_down": 1023.03
+    },
+    "regime_trades": {
+      "choppy": 87,
+      "trending_up": 490,
+      "trending_down": 595
+    },
+    "regime_wins": {
+      "choppy": 48,
+      "trending_up": 274,
+      "trending_down": 322
+    },
+    "source_pnl": {
+      "indicator": 743.57,
+      "btc_large_move": 639.36
+    },
+    "source_count": {
+      "indicator": 860,
+      "btc_large_move": 312
+    },
+    "source_wins": {
+      "indicator": 464,
+      "btc_large_move": 180
+    },
+    "setup_trades": 704,
+    "setup_pnl": 886.12,
+    "setup_wr": 54.3,
+    "regular_trades": 468,
+    "regular_pnl": 496.82,
+    "regular_wr": 55.9,
+    "vol_anomaly_trades": 291,
+    "vol_anomaly_wr": 53.8,
+    "non_vol_trades": 881,
+    "non_vol_wr": 55.3
+  },
+  {
+    "name": "selective|10x|TP2.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 10,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 627.62,
+    "profitable_pct": 100.0,
+    "avg_ending": 1455.24,
+    "avg_trades": 1150,
+    "avg_wr": 54.7,
+    "avg_dd": 11.08,
+    "avg_sharpe": 5.556,
+    "regime_pnl": {
+      "choppy": 94.56,
+      "trending_up": 230.26,
+      "trending_down": 930.42
+    },
+    "regime_trades": {
+      "choppy": 76,
+      "trending_up": 496,
+      "trending_down": 578
+    },
+    "regime_wins": {
+      "choppy": 42,
+      "trending_up": 274,
+      "trending_down": 313
+    },
+    "source_pnl": {
+      "indicator": 672.0,
+      "btc_large_move": 583.24
+    },
+    "source_count": {
+      "indicator": 850,
+      "btc_large_move": 301
+    },
+    "source_wins": {
+      "indicator": 456,
+      "btc_large_move": 173
+    },
+    "setup_trades": 676,
+    "setup_pnl": 793.31,
+    "setup_wr": 54.3,
+    "regular_trades": 474,
+    "regular_pnl": 461.93,
+    "regular_wr": 55.2,
+    "vol_anomaly_trades": 286,
+    "vol_anomaly_wr": 52.9,
+    "non_vol_trades": 864,
+    "non_vol_wr": 55.2
+  },
+  {
+    "name": "static_R7|10x|TP3.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 10,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1654.96,
+    "profitable_pct": 100.0,
+    "avg_ending": 3509.92,
+    "avg_trades": 859,
+    "avg_wr": 62.0,
+    "avg_dd": 10.2,
+    "avg_sharpe": 6.306,
+    "regime_pnl": {
+      "choppy": 232.57,
+      "trending_up": 631.97,
+      "trending_down": 2445.39
+    },
+    "regime_trades": {
+      "choppy": 61,
+      "trending_up": 394,
+      "trending_down": 405
+    },
+    "regime_wins": {
+      "choppy": 36,
+      "trending_up": 245,
+      "trending_down": 252
+    },
+    "source_pnl": {
+      "indicator": 2370.89,
+      "btc_large_move": 939.04
+    },
+    "source_count": {
+      "indicator": 664,
+      "btc_large_move": 195
+    },
+    "source_wins": {
+      "indicator": 402,
+      "btc_large_move": 131
+    },
+    "setup_trades": 465,
+    "setup_pnl": 2288.2,
+    "setup_wr": 62.5,
+    "regular_trades": 394,
+    "regular_pnl": 1021.72,
+    "regular_wr": 61.5,
+    "vol_anomaly_trades": 213,
+    "vol_anomaly_wr": 64.8,
+    "non_vol_trades": 646,
+    "non_vol_wr": 61.1
+  },
+  {
+    "name": "static_R7|10x|TP3.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 10,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1803.59,
+    "profitable_pct": 100.0,
+    "avg_ending": 3807.18,
+    "avg_trades": 841,
+    "avg_wr": 62.4,
+    "avg_dd": 9.03,
+    "avg_sharpe": 6.554,
+    "regime_pnl": {
+      "choppy": 253.5,
+      "trending_up": 676.08,
+      "trending_down": 2677.6
+    },
+    "regime_trades": {
+      "choppy": 56,
+      "trending_up": 385,
+      "trending_down": 400
+    },
+    "regime_wins": {
+      "choppy": 33,
+      "trending_up": 243,
+      "trending_down": 249
+    },
+    "source_pnl": {
+      "indicator": 2509.61,
+      "btc_large_move": 1097.57
+    },
+    "source_count": {
+      "indicator": 629,
+      "btc_large_move": 212
+    },
+    "source_wins": {
+      "indicator": 382,
+      "btc_large_move": 143
+    },
+    "setup_trades": 459,
+    "setup_pnl": 2448.73,
+    "setup_wr": 62.7,
+    "regular_trades": 382,
+    "regular_pnl": 1158.45,
+    "regular_wr": 62.2,
+    "vol_anomaly_trades": 209,
+    "vol_anomaly_wr": 64.9,
+    "non_vol_trades": 632,
+    "non_vol_wr": 61.6
+  },
+  {
+    "name": "regime_adaptive|10x|TP3.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 10,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1021.23,
+    "profitable_pct": 100.0,
+    "avg_ending": 2242.45,
+    "avg_trades": 642,
+    "avg_wr": 62.6,
+    "avg_dd": 8.12,
+    "avg_sharpe": 6.662,
+    "regime_pnl": {
+      "trending_up": 437.78,
+      "choppy": 160.91,
+      "trending_down": 1443.77
+    },
+    "regime_trades": {
+      "trending_up": 298,
+      "choppy": 32,
+      "trending_down": 312
+    },
+    "regime_wins": {
+      "trending_up": 187,
+      "choppy": 23,
+      "trending_down": 191
+    },
+    "source_pnl": {
+      "indicator": 263.42,
+      "btc_large_move": 1779.04
+    },
+    "source_count": {
+      "indicator": 272,
+      "btc_large_move": 370
+    },
+    "source_wins": {
+      "indicator": 156,
+      "btc_large_move": 245
+    },
+    "setup_trades": 351,
+    "setup_pnl": 1387.23,
+    "setup_wr": 62.8,
+    "regular_trades": 291,
+    "regular_pnl": 655.22,
+    "regular_wr": 62.3,
+    "vol_anomaly_trades": 162,
+    "vol_anomaly_wr": 66.3,
+    "non_vol_trades": 480,
+    "non_vol_wr": 61.3
+  },
+  {
+    "name": "regime_adaptive|10x|TP3.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 10,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1020.86,
+    "profitable_pct": 100.0,
+    "avg_ending": 2241.73,
+    "avg_trades": 634,
+    "avg_wr": 63.0,
+    "avg_dd": 7.48,
+    "avg_sharpe": 6.648,
+    "regime_pnl": {
+      "trending_up": 440.86,
+      "choppy": 151.96,
+      "trending_down": 1448.91
+    },
+    "regime_trades": {
+      "trending_up": 296,
+      "choppy": 34,
+      "trending_down": 304
+    },
+    "regime_wins": {
+      "trending_up": 189,
+      "choppy": 23,
+      "trending_down": 187
+    },
+    "source_pnl": {
+      "btc_large_move": 1770.76,
+      "indicator": 270.97
+    },
+    "source_count": {
+      "btc_large_move": 359,
+      "indicator": 274
+    },
+    "source_wins": {
+      "btc_large_move": 240,
+      "indicator": 159
+    },
+    "setup_trades": 351,
+    "setup_pnl": 1388.92,
+    "setup_wr": 63.4,
+    "regular_trades": 283,
+    "regular_pnl": 652.82,
+    "regular_wr": 62.5,
+    "vol_anomaly_trades": 165,
+    "vol_anomaly_wr": 65.6,
+    "non_vol_trades": 469,
+    "non_vol_wr": 62.1
+  },
+  {
+    "name": "selective|10x|TP3.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 10,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1097.34,
+    "profitable_pct": 100.0,
+    "avg_ending": 2394.68,
+    "avg_trades": 675,
+    "avg_wr": 63.0,
+    "avg_dd": 8.93,
+    "avg_sharpe": 6.438,
+    "regime_pnl": {
+      "choppy": 171.4,
+      "trending_up": 413.43,
+      "trending_down": 1609.85
+    },
+    "regime_trades": {
+      "choppy": 49,
+      "trending_up": 296,
+      "trending_down": 330
+    },
+    "regime_wins": {
+      "choppy": 30,
+      "trending_up": 185,
+      "trending_down": 210
+    },
+    "source_pnl": {
+      "indicator": 1482.67,
+      "btc_large_move": 712.01
+    },
+    "source_count": {
+      "indicator": 498,
+      "btc_large_move": 176
+    },
+    "source_wins": {
+      "indicator": 306,
+      "btc_large_move": 119
+    },
+    "setup_trades": 381,
+    "setup_pnl": 1492.01,
+    "setup_wr": 62.5,
+    "regular_trades": 294,
+    "regular_pnl": 702.67,
+    "regular_wr": 63.8,
+    "vol_anomaly_trades": 165,
+    "vol_anomaly_wr": 64.4,
+    "non_vol_trades": 510,
+    "non_vol_wr": 62.6
+  },
+  {
+    "name": "selective|10x|TP3.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 10,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1064.69,
+    "profitable_pct": 100.0,
+    "avg_ending": 2329.39,
+    "avg_trades": 682,
+    "avg_wr": 62.5,
+    "avg_dd": 8.02,
+    "avg_sharpe": 6.353,
+    "regime_pnl": {
+      "choppy": 173.32,
+      "trending_up": 421.26,
+      "trending_down": 1534.81
+    },
+    "regime_trades": {
+      "choppy": 49,
+      "trending_up": 303,
+      "trending_down": 329
+    },
+    "regime_wins": {
+      "choppy": 30,
+      "trending_up": 188,
+      "trending_down": 208
+    },
+    "source_pnl": {
+      "indicator": 1332.18,
+      "btc_large_move": 797.21
+    },
+    "source_count": {
+      "indicator": 506,
+      "btc_large_move": 175
+    },
+    "source_wins": {
+      "indicator": 307,
+      "btc_large_move": 119
+    },
+    "setup_trades": 393,
+    "setup_pnl": 1442.6,
+    "setup_wr": 62.2,
+    "regular_trades": 289,
+    "regular_pnl": 686.79,
+    "regular_wr": 63.0,
+    "vol_anomaly_trades": 165,
+    "vol_anomaly_wr": 64.7,
+    "non_vol_trades": 516,
+    "non_vol_wr": 61.9
+  },
+  {
+    "name": "static_R7|15x|TP1.5|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 15,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1090.2,
+    "profitable_pct": 100.0,
+    "avg_ending": 2380.39,
+    "avg_trades": 2090,
+    "avg_wr": 51.3,
+    "avg_dd": 24.33,
+    "avg_sharpe": 3.832,
+    "regime_pnl": {
+      "choppy": 213.59,
+      "trending_up": 397.41,
+      "trending_down": 1569.39
+    },
+    "regime_trades": {
+      "choppy": 137,
+      "trending_up": 946,
+      "trending_down": 1007
+    },
+    "regime_wins": {
+      "choppy": 75,
+      "trending_up": 485,
+      "trending_down": 513
+    },
+    "source_pnl": {
+      "indicator": 1225.09,
+      "btc_large_move": 955.3
+    },
+    "source_count": {
+      "indicator": 1598,
+      "btc_large_move": 492
+    },
+    "source_wins": {
+      "indicator": 804,
+      "btc_large_move": 269
+    },
+    "setup_trades": 1181,
+    "setup_pnl": 1596.24,
+    "setup_wr": 51.8,
+    "regular_trades": 909,
+    "regular_pnl": 584.16,
+    "regular_wr": 50.7,
+    "vol_anomaly_trades": 510,
+    "vol_anomaly_wr": 54.0,
+    "non_vol_trades": 1580,
+    "non_vol_wr": 50.5
+  },
+  {
+    "name": "static_R7|15x|TP1.5|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 15,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1205.74,
+    "profitable_pct": 100.0,
+    "avg_ending": 2611.48,
+    "avg_trades": 2104,
+    "avg_wr": 51.6,
+    "avg_dd": 22.16,
+    "avg_sharpe": 3.932,
+    "regime_pnl": {
+      "choppy": 225.16,
+      "trending_up": 376.04,
+      "trending_down": 1810.28
+    },
+    "regime_trades": {
+      "choppy": 134,
+      "trending_up": 954,
+      "trending_down": 1016
+    },
+    "regime_wins": {
+      "choppy": 73,
+      "trending_up": 490,
+      "trending_down": 521
+    },
+    "source_pnl": {
+      "indicator": 1482.53,
+      "btc_large_move": 928.95
+    },
+    "source_count": {
+      "indicator": 1626,
+      "btc_large_move": 477
+    },
+    "source_wins": {
+      "indicator": 826,
+      "btc_large_move": 259
+    },
+    "setup_trades": 1188,
+    "setup_pnl": 1679.78,
+    "setup_wr": 52.0,
+    "regular_trades": 915,
+    "regular_pnl": 731.7,
+    "regular_wr": 51.0,
+    "vol_anomaly_trades": 515,
+    "vol_anomaly_wr": 54.5,
+    "non_vol_trades": 1588,
+    "non_vol_wr": 50.6
+  },
+  {
+    "name": "regime_adaptive|15x|TP1.5|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 15,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 916.17,
+    "profitable_pct": 100.0,
+    "avg_ending": 2032.34,
+    "avg_trades": 1536,
+    "avg_wr": 52.1,
+    "avg_dd": 19.31,
+    "avg_sharpe": 4.403,
+    "regime_pnl": {
+      "trending_up": 307.36,
+      "choppy": 144.08,
+      "trending_down": 1380.9
+    },
+    "regime_trades": {
+      "trending_up": 709,
+      "choppy": 70,
+      "trending_down": 757
+    },
+    "regime_wins": {
+      "trending_up": 369,
+      "choppy": 38,
+      "trending_down": 393
+    },
+    "source_pnl": {
+      "btc_large_move": 1744.69,
+      "indicator": 87.65
+    },
+    "source_count": {
+      "btc_large_move": 923,
+      "indicator": 613
+    },
+    "source_wins": {
+      "btc_large_move": 504,
+      "indicator": 296
+    },
+    "setup_trades": 854,
+    "setup_pnl": 1182.63,
+    "setup_wr": 52.3,
+    "regular_trades": 681,
+    "regular_pnl": 649.7,
+    "regular_wr": 51.8,
+    "vol_anomaly_trades": 402,
+    "vol_anomaly_wr": 55.5,
+    "non_vol_trades": 1134,
+    "non_vol_wr": 50.9
+  },
+  {
+    "name": "regime_adaptive|15x|TP1.5|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 15,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1034.4,
+    "profitable_pct": 100.0,
+    "avg_ending": 2268.81,
+    "avg_trades": 1520,
+    "avg_wr": 52.5,
+    "avg_dd": 19.6,
+    "avg_sharpe": 4.477,
+    "regime_pnl": {
+      "trending_up": 410.98,
+      "choppy": 166.98,
+      "trending_down": 1490.85
+    },
+    "regime_trades": {
+      "trending_up": 699,
+      "choppy": 73,
+      "trending_down": 748
+    },
+    "regime_wins": {
+      "trending_up": 369,
+      "choppy": 40,
+      "trending_down": 388
+    },
+    "source_pnl": {
+      "btc_large_move": 1911.08,
+      "indicator": 157.73
+    },
+    "source_count": {
+      "btc_large_move": 907,
+      "indicator": 613
+    },
+    "source_wins": {
+      "btc_large_move": 497,
+      "indicator": 300
+    },
+    "setup_trades": 869,
+    "setup_pnl": 1308.23,
+    "setup_wr": 52.6,
+    "regular_trades": 651,
+    "regular_pnl": 760.57,
+    "regular_wr": 52.3,
+    "vol_anomaly_trades": 400,
+    "vol_anomaly_wr": 56.9,
+    "non_vol_trades": 1120,
+    "non_vol_wr": 50.8
+  },
+  {
+    "name": "selective|15x|TP1.5|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 15,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 817.82,
+    "profitable_pct": 100.0,
+    "avg_ending": 1835.64,
+    "avg_trades": 1677,
+    "avg_wr": 51.5,
+    "avg_dd": 21.53,
+    "avg_sharpe": 3.887,
+    "regime_pnl": {
+      "choppy": 168.14,
+      "trending_up": 282.42,
+      "trending_down": 1185.08
+    },
+    "regime_trades": {
+      "choppy": 111,
+      "trending_up": 742,
+      "trending_down": 824
+    },
+    "regime_wins": {
+      "choppy": 59,
+      "trending_up": 378,
+      "trending_down": 426
+    },
+    "source_pnl": {
+      "indicator": 796.08,
+      "btc_large_move": 839.55
+    },
+    "source_count": {
+      "indicator": 1260,
+      "btc_large_move": 417
+    },
+    "source_wins": {
+      "indicator": 636,
+      "btc_large_move": 228
+    },
+    "setup_trades": 979,
+    "setup_pnl": 1124.65,
+    "setup_wr": 51.4,
+    "regular_trades": 698,
+    "regular_pnl": 510.98,
+    "regular_wr": 51.7,
+    "vol_anomaly_trades": 399,
+    "vol_anomaly_wr": 53.6,
+    "non_vol_trades": 1278,
+    "non_vol_wr": 50.9
+  },
+  {
+    "name": "selective|15x|TP1.5|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 15,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 940.4,
+    "profitable_pct": 100.0,
+    "avg_ending": 2080.8,
+    "avg_trades": 1686,
+    "avg_wr": 51.9,
+    "avg_dd": 21.02,
+    "avg_sharpe": 3.973,
+    "regime_pnl": {
+      "choppy": 198.47,
+      "trending_up": 328.12,
+      "trending_down": 1354.21
+    },
+    "regime_trades": {
+      "choppy": 113,
+      "trending_up": 720,
+      "trending_down": 853
+    },
+    "regime_wins": {
+      "choppy": 62,
+      "trending_up": 372,
+      "trending_down": 441
+    },
+    "source_pnl": {
+      "indicator": 987.32,
+      "btc_large_move": 893.48
+    },
+    "source_count": {
+      "indicator": 1235,
+      "btc_large_move": 451
+    },
+    "source_wins": {
+      "indicator": 631,
+      "btc_large_move": 244
+    },
+    "setup_trades": 983,
+    "setup_pnl": 1290.76,
+    "setup_wr": 51.7,
+    "regular_trades": 704,
+    "regular_pnl": 590.03,
+    "regular_wr": 52.1,
+    "vol_anomaly_trades": 404,
+    "vol_anomaly_wr": 54.3,
+    "non_vol_trades": 1283,
+    "non_vol_wr": 51.1
+  },
+  {
+    "name": "static_R7|15x|TP2.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 15,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 2162.26,
+    "profitable_pct": 100.0,
+    "avg_ending": 4524.52,
+    "avg_trades": 1451,
+    "avg_wr": 54.0,
+    "avg_dd": 18.86,
+    "avg_sharpe": 4.508,
+    "regime_pnl": {
+      "choppy": 296.57,
+      "trending_up": 649.21,
+      "trending_down": 3378.73
+    },
+    "regime_trades": {
+      "choppy": 98,
+      "trending_up": 641,
+      "trending_down": 712
+    },
+    "regime_wins": {
+      "choppy": 53,
+      "trending_up": 354,
+      "trending_down": 377
+    },
+    "source_pnl": {
+      "indicator": 2753.25,
+      "btc_large_move": 1571.26
+    },
+    "source_count": {
+      "indicator": 1112,
+      "btc_large_move": 339
+    },
+    "source_wins": {
+      "indicator": 587,
+      "btc_large_move": 197
+    },
+    "setup_trades": 821,
+    "setup_pnl": 2973.43,
+    "setup_wr": 54.3,
+    "regular_trades": 630,
+    "regular_pnl": 1351.08,
+    "regular_wr": 53.6,
+    "vol_anomaly_trades": 359,
+    "vol_anomaly_wr": 54.1,
+    "non_vol_trades": 1091,
+    "non_vol_wr": 54.0
+  },
+  {
+    "name": "static_R7|15x|TP2.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 15,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 2003.84,
+    "profitable_pct": 100.0,
+    "avg_ending": 4207.68,
+    "avg_trades": 1440,
+    "avg_wr": 53.9,
+    "avg_dd": 21.35,
+    "avg_sharpe": 4.504,
+    "regime_pnl": {
+      "choppy": 287.76,
+      "trending_up": 640.16,
+      "trending_down": 3079.76
+    },
+    "regime_trades": {
+      "choppy": 98,
+      "trending_up": 635,
+      "trending_down": 708
+    },
+    "regime_wins": {
+      "choppy": 53,
+      "trending_up": 351,
+      "trending_down": 373
+    },
+    "source_pnl": {
+      "indicator": 2334.34,
+      "btc_large_move": 1673.34
+    },
+    "source_count": {
+      "indicator": 1113,
+      "btc_large_move": 327
+    },
+    "source_wins": {
+      "indicator": 585,
+      "btc_large_move": 191
+    },
+    "setup_trades": 819,
+    "setup_pnl": 2854.44,
+    "setup_wr": 54.4,
+    "regular_trades": 621,
+    "regular_pnl": 1153.24,
+    "regular_wr": 53.4,
+    "vol_anomaly_trades": 354,
+    "vol_anomaly_wr": 53.7,
+    "non_vol_trades": 1086,
+    "non_vol_wr": 54.0
+  },
+  {
+    "name": "regime_adaptive|15x|TP2.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 15,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1567.38,
+    "profitable_pct": 100.0,
+    "avg_ending": 3334.76,
+    "avg_trades": 1070,
+    "avg_wr": 54.5,
+    "avg_dd": 16.47,
+    "avg_sharpe": 4.794,
+    "regime_pnl": {
+      "trending_up": 522.06,
+      "choppy": 222.44,
+      "trending_down": 2390.26
+    },
+    "regime_trades": {
+      "trending_up": 488,
+      "choppy": 56,
+      "trending_down": 527
+    },
+    "regime_wins": {
+      "trending_up": 277,
+      "choppy": 31,
+      "trending_down": 276
+    },
+    "source_pnl": {
+      "indicator": 123.09,
+      "btc_large_move": 3011.67
+    },
+    "source_count": {
+      "indicator": 446,
+      "btc_large_move": 624
+    },
+    "source_wins": {
+      "indicator": 226,
+      "btc_large_move": 357
+    },
+    "setup_trades": 613,
+    "setup_pnl": 2160.18,
+    "setup_wr": 54.4,
+    "regular_trades": 458,
+    "regular_pnl": 974.58,
+    "regular_wr": 54.5,
+    "vol_anomaly_trades": 290,
+    "vol_anomaly_wr": 55.9,
+    "non_vol_trades": 780,
+    "non_vol_wr": 53.9
+  },
+  {
+    "name": "regime_adaptive|15x|TP2.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 15,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1673.87,
+    "profitable_pct": 100.0,
+    "avg_ending": 3547.74,
+    "avg_trades": 1091,
+    "avg_wr": 54.6,
+    "avg_dd": 17.52,
+    "avg_sharpe": 4.988,
+    "regime_pnl": {
+      "trending_up": 525.56,
+      "choppy": 242.79,
+      "trending_down": 2579.39
+    },
+    "regime_trades": {
+      "trending_up": 491,
+      "choppy": 55,
+      "trending_down": 545
+    },
+    "regime_wins": {
+      "trending_up": 280,
+      "choppy": 32,
+      "trending_down": 283
+    },
+    "source_pnl": {
+      "btc_large_move": 3035.13,
+      "indicator": 312.61
+    },
+    "source_count": {
+      "btc_large_move": 626,
+      "indicator": 465
+    },
+    "source_wins": {
+      "btc_large_move": 358,
+      "indicator": 237
+    },
+    "setup_trades": 633,
+    "setup_pnl": 2183.1,
+    "setup_wr": 54.3,
+    "regular_trades": 458,
+    "regular_pnl": 1164.64,
+    "regular_wr": 54.9,
+    "vol_anomaly_trades": 287,
+    "vol_anomaly_wr": 56.0,
+    "non_vol_trades": 804,
+    "non_vol_wr": 54.0
+  },
+  {
+    "name": "selective|15x|TP2.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 15,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1441.22,
+    "profitable_pct": 100.0,
+    "avg_ending": 3082.44,
+    "avg_trades": 1195,
+    "avg_wr": 54.0,
+    "avg_dd": 16.74,
+    "avg_sharpe": 4.576,
+    "regime_pnl": {
+      "choppy": 198.05,
+      "trending_up": 410.86,
+      "trending_down": 2273.53
+    },
+    "regime_trades": {
+      "choppy": 76,
+      "trending_up": 521,
+      "trending_down": 597
+    },
+    "regime_wins": {
+      "choppy": 41,
+      "trending_up": 286,
+      "trending_down": 318
+    },
+    "source_pnl": {
+      "indicator": 1472.18,
+      "btc_large_move": 1410.26
+    },
+    "source_count": {
+      "indicator": 878,
+      "btc_large_move": 317
+    },
+    "source_wins": {
+      "indicator": 462,
+      "btc_large_move": 183
+    },
+    "setup_trades": 701,
+    "setup_pnl": 1913.91,
+    "setup_wr": 53.4,
+    "regular_trades": 494,
+    "regular_pnl": 968.53,
+    "regular_wr": 54.8,
+    "vol_anomaly_trades": 300,
+    "vol_anomaly_wr": 53.0,
+    "non_vol_trades": 894,
+    "non_vol_wr": 54.3
+  },
+  {
+    "name": "selective|15x|TP2.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 15,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1401.77,
+    "profitable_pct": 100.0,
+    "avg_ending": 3003.55,
+    "avg_trades": 1153,
+    "avg_wr": 54.2,
+    "avg_dd": 16.08,
+    "avg_sharpe": 4.586,
+    "regime_pnl": {
+      "choppy": 203.69,
+      "trending_up": 404.93,
+      "trending_down": 2194.92
+    },
+    "regime_trades": {
+      "choppy": 76,
+      "trending_up": 485,
+      "trending_down": 592
+    },
+    "regime_wins": {
+      "choppy": 41,
+      "trending_up": 268,
+      "trending_down": 316
+    },
+    "source_pnl": {
+      "indicator": 1607.94,
+      "btc_large_move": 1195.61
+    },
+    "source_count": {
+      "indicator": 866,
+      "btc_large_move": 287
+    },
+    "source_wins": {
+      "indicator": 461,
+      "btc_large_move": 163
+    },
+    "setup_trades": 672,
+    "setup_pnl": 1881.22,
+    "setup_wr": 53.9,
+    "regular_trades": 481,
+    "regular_pnl": 922.33,
+    "regular_wr": 54.6,
+    "vol_anomaly_trades": 285,
+    "vol_anomaly_wr": 53.4,
+    "non_vol_trades": 869,
+    "non_vol_wr": 54.4
+  },
+  {
+    "name": "static_R7|15x|TP3.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 15,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 5095.87,
+    "profitable_pct": 100.0,
+    "avg_ending": 10391.75,
+    "avg_trades": 837,
+    "avg_wr": 61.4,
+    "avg_dd": 14.57,
+    "avg_sharpe": 5.119,
+    "regime_pnl": {
+      "choppy": 731.39,
+      "trending_up": 1540.6,
+      "trending_down": 7919.77
+    },
+    "regime_trades": {
+      "choppy": 57,
+      "trending_up": 389,
+      "trending_down": 390
+    },
+    "regime_wins": {
+      "choppy": 33,
+      "trending_up": 241,
+      "trending_down": 239
+    },
+    "source_pnl": {
+      "indicator": 7103.68,
+      "btc_large_move": 3088.07
+    },
+    "source_count": {
+      "indicator": 644,
+      "btc_large_move": 193
+    },
+    "source_wins": {
+      "indicator": 384,
+      "btc_large_move": 130
+    },
+    "setup_trades": 454,
+    "setup_pnl": 7310.21,
+    "setup_wr": 61.8,
+    "regular_trades": 382,
+    "regular_pnl": 2881.54,
+    "regular_wr": 61.0,
+    "vol_anomaly_trades": 205,
+    "vol_anomaly_wr": 63.6,
+    "non_vol_trades": 631,
+    "non_vol_wr": 60.7
+  },
+  {
+    "name": "static_R7|15x|TP3.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 15,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 5132.19,
+    "profitable_pct": 100.0,
+    "avg_ending": 10464.39,
+    "avg_trades": 852,
+    "avg_wr": 60.9,
+    "avg_dd": 16.63,
+    "avg_sharpe": 5.197,
+    "regime_pnl": {
+      "choppy": 721.93,
+      "trending_up": 1537.73,
+      "trending_down": 8004.72
+    },
+    "regime_trades": {
+      "choppy": 55,
+      "trending_up": 388,
+      "trending_down": 409
+    },
+    "regime_wins": {
+      "choppy": 32,
+      "trending_up": 240,
+      "trending_down": 248
+    },
+    "source_pnl": {
+      "indicator": 7384.12,
+      "btc_large_move": 2880.27
+    },
+    "source_count": {
+      "indicator": 658,
+      "btc_large_move": 194
+    },
+    "source_wins": {
+      "indicator": 390,
+      "btc_large_move": 129
+    },
+    "setup_trades": 460,
+    "setup_pnl": 7246.72,
+    "setup_wr": 61.7,
+    "regular_trades": 392,
+    "regular_pnl": 3017.67,
+    "regular_wr": 60.1,
+    "vol_anomaly_trades": 211,
+    "vol_anomaly_wr": 63.3,
+    "non_vol_trades": 641,
+    "non_vol_wr": 60.2
+  },
+  {
+    "name": "regime_adaptive|15x|TP3.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 15,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 3307.63,
+    "profitable_pct": 100.0,
+    "avg_ending": 6815.25,
+    "avg_trades": 630,
+    "avg_wr": 62.7,
+    "avg_dd": 11.19,
+    "avg_sharpe": 5.581,
+    "regime_pnl": {
+      "trending_up": 1090.22,
+      "choppy": 490.39,
+      "trending_down": 5034.64
+    },
+    "regime_trades": {
+      "trending_up": 297,
+      "choppy": 33,
+      "trending_down": 301
+    },
+    "regime_wins": {
+      "trending_up": 186,
+      "choppy": 22,
+      "trending_down": 187
+    },
+    "source_pnl": {
+      "indicator": 773.67,
+      "btc_large_move": 5841.59
+    },
+    "source_count": {
+      "indicator": 261,
+      "btc_large_move": 369
+    },
+    "source_wins": {
+      "indicator": 150,
+      "btc_large_move": 246
+    },
+    "setup_trades": 343,
+    "setup_pnl": 4604.44,
+    "setup_wr": 63.0,
+    "regular_trades": 287,
+    "regular_pnl": 2010.82,
+    "regular_wr": 62.4,
+    "vol_anomaly_trades": 164,
+    "vol_anomaly_wr": 64.7,
+    "non_vol_trades": 466,
+    "non_vol_wr": 62.0
+  },
+  {
+    "name": "regime_adaptive|15x|TP3.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 15,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 3167.54,
+    "profitable_pct": 100.0,
+    "avg_ending": 6535.09,
+    "avg_trades": 619,
+    "avg_wr": 63.3,
+    "avg_dd": 9.39,
+    "avg_sharpe": 5.566,
+    "regime_pnl": {
+      "trending_up": 1013.97,
+      "choppy": 489.01,
+      "trending_down": 4832.1
+    },
+    "regime_trades": {
+      "trending_up": 282,
+      "choppy": 34,
+      "trending_down": 303
+    },
+    "regime_wins": {
+      "trending_up": 179,
+      "choppy": 24,
+      "trending_down": 189
+    },
+    "source_pnl": {
+      "btc_large_move": 5636.15,
+      "indicator": 698.93
+    },
+    "source_count": {
+      "btc_large_move": 357,
+      "indicator": 262
+    },
+    "source_wins": {
+      "btc_large_move": 236,
+      "indicator": 155
+    },
+    "setup_trades": 331,
+    "setup_pnl": 4407.19,
+    "setup_wr": 63.9,
+    "regular_trades": 288,
+    "regular_pnl": 1927.9,
+    "regular_wr": 62.6,
+    "vol_anomaly_trades": 153,
+    "vol_anomaly_wr": 66.4,
+    "non_vol_trades": 466,
+    "non_vol_wr": 62.3
+  },
+  {
+    "name": "selective|15x|TP3.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 15,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 3075.97,
+    "profitable_pct": 100.0,
+    "avg_ending": 6351.94,
+    "avg_trades": 688,
+    "avg_wr": 62.7,
+    "avg_dd": 13.63,
+    "avg_sharpe": 5.175,
+    "regime_pnl": {
+      "choppy": 478.61,
+      "trending_up": 979.84,
+      "trending_down": 4693.49
+    },
+    "regime_trades": {
+      "choppy": 49,
+      "trending_up": 303,
+      "trending_down": 336
+    },
+    "regime_wins": {
+      "choppy": 29,
+      "trending_up": 189,
+      "trending_down": 212
+    },
+    "source_pnl": {
+      "indicator": 4014.94,
+      "btc_large_move": 2137.0
+    },
+    "source_count": {
+      "indicator": 522,
+      "btc_large_move": 166
+    },
+    "source_wins": {
+      "indicator": 317,
+      "btc_large_move": 114
+    },
+    "setup_trades": 382,
+    "setup_pnl": 4310.12,
+    "setup_wr": 62.4,
+    "regular_trades": 306,
+    "regular_pnl": 1841.82,
+    "regular_wr": 63.0,
+    "vol_anomaly_trades": 165,
+    "vol_anomaly_wr": 64.2,
+    "non_vol_trades": 523,
+    "non_vol_wr": 62.2
+  },
+  {
+    "name": "selective|15x|TP3.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 15,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 3281.49,
+    "profitable_pct": 100.0,
+    "avg_ending": 6762.99,
+    "avg_trades": 687,
+    "avg_wr": 62.5,
+    "avg_dd": 13.65,
+    "avg_sharpe": 5.188,
+    "regime_pnl": {
+      "choppy": 492.68,
+      "trending_up": 961.61,
+      "trending_down": 5108.69
+    },
+    "regime_trades": {
+      "choppy": 45,
+      "trending_up": 300,
+      "trending_down": 341
+    },
+    "regime_wins": {
+      "choppy": 28,
+      "trending_up": 187,
+      "trending_down": 214
+    },
+    "source_pnl": {
+      "indicator": 3762.17,
+      "btc_large_move": 2800.81
+    },
+    "source_count": {
+      "indicator": 518,
+      "btc_large_move": 169
+    },
+    "source_wins": {
+      "indicator": 314,
+      "btc_large_move": 115
+    },
+    "setup_trades": 397,
+    "setup_pnl": 4618.09,
+    "setup_wr": 62.0,
+    "regular_trades": 290,
+    "regular_pnl": 1944.89,
+    "regular_wr": 63.1,
+    "vol_anomaly_trades": 169,
+    "vol_anomaly_wr": 63.7,
+    "non_vol_trades": 517,
+    "non_vol_wr": 62.1
+  },
+  {
+    "name": "static_R7|20x|TP1.5|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 20,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1690.01,
+    "profitable_pct": 100.0,
+    "avg_ending": 3580.02,
+    "avg_trades": 2045,
+    "avg_wr": 51.2,
+    "avg_dd": 27.83,
+    "avg_sharpe": 3.162,
+    "regime_pnl": {
+      "choppy": 382.14,
+      "trending_up": 420.59,
+      "trending_down": 2577.29
+    },
+    "regime_trades": {
+      "choppy": 126,
+      "trending_up": 934,
+      "trending_down": 985
+    },
+    "regime_wins": {
+      "choppy": 69,
+      "trending_up": 479,
+      "trending_down": 500
+    },
+    "source_pnl": {
+      "indicator": 1772.82,
+      "btc_large_move": 1607.2
+    },
+    "source_count": {
+      "indicator": 1545,
+      "btc_large_move": 501
+    },
+    "source_wins": {
+      "indicator": 779,
+      "btc_large_move": 269
+    },
+    "setup_trades": 1166,
+    "setup_pnl": 2434.59,
+    "setup_wr": 51.7,
+    "regular_trades": 879,
+    "regular_pnl": 945.43,
+    "regular_wr": 50.5,
+    "vol_anomaly_trades": 502,
+    "vol_anomaly_wr": 53.8,
+    "non_vol_trades": 1544,
+    "non_vol_wr": 50.4
+  },
+  {
+    "name": "static_R7|20x|TP1.5|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 20,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1616.85,
+    "profitable_pct": 100.0,
+    "avg_ending": 3433.69,
+    "avg_trades": 2079,
+    "avg_wr": 50.9,
+    "avg_dd": 27.29,
+    "avg_sharpe": 3.1,
+    "regime_pnl": {
+      "choppy": 332.73,
+      "trending_up": 471.68,
+      "trending_down": 2429.28
+    },
+    "regime_trades": {
+      "choppy": 137,
+      "trending_up": 945,
+      "trending_down": 997
+    },
+    "regime_wins": {
+      "choppy": 74,
+      "trending_up": 484,
+      "trending_down": 502
+    },
+    "source_pnl": {
+      "indicator": 1712.41,
+      "btc_large_move": 1521.28
+    },
+    "source_count": {
+      "indicator": 1586,
+      "btc_large_move": 493
+    },
+    "source_wins": {
+      "indicator": 797,
+      "btc_large_move": 262
+    },
+    "setup_trades": 1179,
+    "setup_pnl": 2406.66,
+    "setup_wr": 51.6,
+    "regular_trades": 901,
+    "regular_pnl": 827.04,
+    "regular_wr": 50.0,
+    "vol_anomaly_trades": 508,
+    "vol_anomaly_wr": 53.7,
+    "non_vol_trades": 1572,
+    "non_vol_wr": 50.0
+  },
+  {
+    "name": "regime_adaptive|20x|TP1.5|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 20,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1655.83,
+    "profitable_pct": 100.0,
+    "avg_ending": 3511.65,
+    "avg_trades": 1503,
+    "avg_wr": 52.2,
+    "avg_dd": 26.54,
+    "avg_sharpe": 3.622,
+    "regime_pnl": {
+      "trending_up": 453.43,
+      "choppy": 292.33,
+      "trending_down": 2565.9
+    },
+    "regime_trades": {
+      "trending_up": 690,
+      "choppy": 69,
+      "trending_down": 744
+    },
+    "regime_wins": {
+      "trending_up": 362,
+      "choppy": 38,
+      "trending_down": 386
+    },
+    "source_pnl": {
+      "btc_large_move": 3162.34,
+      "indicator": 149.31
+    },
+    "source_count": {
+      "btc_large_move": 911,
+      "indicator": 592
+    },
+    "source_wins": {
+      "btc_large_move": 493,
+      "indicator": 293
+    },
+    "setup_trades": 859,
+    "setup_pnl": 2105.28,
+    "setup_wr": 52.5,
+    "regular_trades": 644,
+    "regular_pnl": 1206.37,
+    "regular_wr": 52.0,
+    "vol_anomaly_trades": 393,
+    "vol_anomaly_wr": 56.5,
+    "non_vol_trades": 1110,
+    "non_vol_wr": 50.8
+  },
+  {
+    "name": "regime_adaptive|20x|TP1.5|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 20,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1423.28,
+    "profitable_pct": 100.0,
+    "avg_ending": 3046.55,
+    "avg_trades": 1523,
+    "avg_wr": 51.6,
+    "avg_dd": 25.1,
+    "avg_sharpe": 3.621,
+    "regime_pnl": {
+      "trending_up": 412.71,
+      "choppy": 235.97,
+      "trending_down": 2197.87
+    },
+    "regime_trades": {
+      "trending_up": 717,
+      "choppy": 70,
+      "trending_down": 736
+    },
+    "regime_wins": {
+      "trending_up": 372,
+      "choppy": 37,
+      "trending_down": 376
+    },
+    "source_pnl": {
+      "btc_large_move": 2844.92,
+      "indicator": 1.63
+    },
+    "source_count": {
+      "btc_large_move": 941,
+      "indicator": 581
+    },
+    "source_wins": {
+      "btc_large_move": 509,
+      "indicator": 276
+    },
+    "setup_trades": 883,
+    "setup_pnl": 1782.92,
+    "setup_wr": 51.6,
+    "regular_trades": 640,
+    "regular_pnl": 1063.63,
+    "regular_wr": 51.6,
+    "vol_anomaly_trades": 390,
+    "vol_anomaly_wr": 55.4,
+    "non_vol_trades": 1133,
+    "non_vol_wr": 50.3
+  },
+  {
+    "name": "selective|20x|TP1.5|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 20,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1347.01,
+    "profitable_pct": 100.0,
+    "avg_ending": 2894.04,
+    "avg_trades": 1692,
+    "avg_wr": 51.3,
+    "avg_dd": 25.52,
+    "avg_sharpe": 3.205,
+    "regime_pnl": {
+      "choppy": 289.06,
+      "trending_up": 385.65,
+      "trending_down": 2019.32
+    },
+    "regime_trades": {
+      "choppy": 106,
+      "trending_up": 745,
+      "trending_down": 841
+    },
+    "regime_wins": {
+      "choppy": 55,
+      "trending_up": 382,
+      "trending_down": 430
+    },
+    "source_pnl": {
+      "indicator": 1221.16,
+      "btc_large_move": 1472.88
+    },
+    "source_count": {
+      "indicator": 1268,
+      "btc_large_move": 425
+    },
+    "source_wins": {
+      "indicator": 638,
+      "btc_large_move": 229
+    },
+    "setup_trades": 994,
+    "setup_pnl": 1896.26,
+    "setup_wr": 51.3,
+    "regular_trades": 699,
+    "regular_pnl": 797.78,
+    "regular_wr": 51.1,
+    "vol_anomaly_trades": 412,
+    "vol_anomaly_wr": 54.2,
+    "non_vol_trades": 1280,
+    "non_vol_wr": 50.3
+  },
+  {
+    "name": "selective|20x|TP1.5|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 20,
+    "tp_pct": 1.5,
+    "sl_pct": 1.05,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1349.0,
+    "profitable_pct": 100.0,
+    "avg_ending": 2898.01,
+    "avg_trades": 1688,
+    "avg_wr": 51.2,
+    "avg_dd": 25.44,
+    "avg_sharpe": 3.159,
+    "regime_pnl": {
+      "choppy": 277.12,
+      "trending_up": 339.43,
+      "trending_down": 2081.45
+    },
+    "regime_trades": {
+      "choppy": 109,
+      "trending_up": 731,
+      "trending_down": 848
+    },
+    "regime_wins": {
+      "choppy": 57,
+      "trending_up": 373,
+      "trending_down": 434
+    },
+    "source_pnl": {
+      "indicator": 1227.57,
+      "btc_large_move": 1470.44
+    },
+    "source_count": {
+      "indicator": 1261,
+      "btc_large_move": 427
+    },
+    "source_wins": {
+      "indicator": 635,
+      "btc_large_move": 229
+    },
+    "setup_trades": 982,
+    "setup_pnl": 1894.34,
+    "setup_wr": 51.1,
+    "regular_trades": 706,
+    "regular_pnl": 803.67,
+    "regular_wr": 51.3,
+    "vol_anomaly_trades": 407,
+    "vol_anomaly_wr": 54.2,
+    "non_vol_trades": 1281,
+    "non_vol_wr": 50.3
+  },
+  {
+    "name": "static_R7|20x|TP2.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 20,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 2396.15,
+    "profitable_pct": 100.0,
+    "avg_ending": 4992.3,
+    "avg_trades": 1382,
+    "avg_wr": 53.6,
+    "avg_dd": 24.67,
+    "avg_sharpe": 3.387,
+    "regime_pnl": {
+      "choppy": 414.65,
+      "trending_up": 905.04,
+      "trending_down": 3472.61
+    },
+    "regime_trades": {
+      "choppy": 103,
+      "trending_up": 630,
+      "trending_down": 649
+    },
+    "regime_wins": {
+      "choppy": 56,
+      "trending_up": 345,
+      "trending_down": 339
+    },
+    "source_pnl": {
+      "indicator": 2200.78,
+      "btc_large_move": 2591.52
+    },
+    "source_count": {
+      "indicator": 1032,
+      "btc_large_move": 350
+    },
+    "source_wins": {
+      "indicator": 538,
+      "btc_large_move": 202
+    },
+    "setup_trades": 772,
+    "setup_pnl": 3223.65,
+    "setup_wr": 53.8,
+    "regular_trades": 609,
+    "regular_pnl": 1568.65,
+    "regular_wr": 53.4,
+    "vol_anomaly_trades": 331,
+    "vol_anomaly_wr": 53.6,
+    "non_vol_trades": 1051,
+    "non_vol_wr": 53.6
+  },
+  {
+    "name": "static_R7|20x|TP2.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 20,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 2688.87,
+    "profitable_pct": 100.0,
+    "avg_ending": 5577.74,
+    "avg_trades": 1395,
+    "avg_wr": 53.5,
+    "avg_dd": 24.75,
+    "avg_sharpe": 3.305,
+    "regime_pnl": {
+      "choppy": 443.19,
+      "trending_up": 956.79,
+      "trending_down": 3977.76
+    },
+    "regime_trades": {
+      "choppy": 100,
+      "trending_up": 640,
+      "trending_down": 655
+    },
+    "regime_wins": {
+      "choppy": 55,
+      "trending_up": 352,
+      "trending_down": 340
+    },
+    "source_pnl": {
+      "indicator": 2719.7,
+      "btc_large_move": 2658.04
+    },
+    "source_count": {
+      "indicator": 1066,
+      "btc_large_move": 329
+    },
+    "source_wins": {
+      "indicator": 558,
+      "btc_large_move": 190
+    },
+    "setup_trades": 780,
+    "setup_pnl": 3565.96,
+    "setup_wr": 53.7,
+    "regular_trades": 615,
+    "regular_pnl": 1811.77,
+    "regular_wr": 53.4,
+    "vol_anomaly_trades": 332,
+    "vol_anomaly_wr": 54.0,
+    "non_vol_trades": 1063,
+    "non_vol_wr": 53.4
+  },
+  {
+    "name": "regime_adaptive|20x|TP2.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 20,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 2091.29,
+    "profitable_pct": 100.0,
+    "avg_ending": 4382.58,
+    "avg_trades": 1085,
+    "avg_wr": 53.5,
+    "avg_dd": 24.75,
+    "avg_sharpe": 3.814,
+    "regime_pnl": {
+      "trending_up": 658.26,
+      "choppy": 371.68,
+      "trending_down": 3152.64
+    },
+    "regime_trades": {
+      "trending_up": 520,
+      "choppy": 56,
+      "trending_down": 509
+    },
+    "regime_wins": {
+      "trending_up": 293,
+      "choppy": 31,
+      "trending_down": 258
+    },
+    "source_pnl": {
+      "indicator": 226.01,
+      "btc_large_move": 3956.56
+    },
+    "source_count": {
+      "indicator": 484,
+      "btc_large_move": 602
+    },
+    "source_wins": {
+      "indicator": 243,
+      "btc_large_move": 338
+    },
+    "setup_trades": 617,
+    "setup_pnl": 2478.3,
+    "setup_wr": 53.1,
+    "regular_trades": 468,
+    "regular_pnl": 1704.28,
+    "regular_wr": 54.2,
+    "vol_anomaly_trades": 281,
+    "vol_anomaly_wr": 55.6,
+    "non_vol_trades": 804,
+    "non_vol_wr": 52.9
+  },
+  {
+    "name": "regime_adaptive|20x|TP2.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 20,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 2164.94,
+    "profitable_pct": 100.0,
+    "avg_ending": 4529.88,
+    "avg_trades": 1047,
+    "avg_wr": 53.8,
+    "avg_dd": 20.68,
+    "avg_sharpe": 3.785,
+    "regime_pnl": {
+      "trending_up": 717.14,
+      "choppy": 411.36,
+      "trending_down": 3201.38
+    },
+    "regime_trades": {
+      "trending_up": 485,
+      "choppy": 57,
+      "trending_down": 505
+    },
+    "regime_wins": {
+      "trending_up": 274,
+      "choppy": 33,
+      "trending_down": 256
+    },
+    "source_pnl": {
+      "btc_large_move": 4126.18,
+      "indicator": 203.7
+    },
+    "source_count": {
+      "btc_large_move": 607,
+      "indicator": 440
+    },
+    "source_wins": {
+      "btc_large_move": 341,
+      "indicator": 222
+    },
+    "setup_trades": 589,
+    "setup_pnl": 2521.3,
+    "setup_wr": 53.2,
+    "regular_trades": 458,
+    "regular_pnl": 1808.58,
+    "regular_wr": 54.5,
+    "vol_anomaly_trades": 275,
+    "vol_anomaly_wr": 55.7,
+    "non_vol_trades": 772,
+    "non_vol_wr": 53.1
+  },
+  {
+    "name": "selective|20x|TP2.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 20,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 1755.38,
+    "profitable_pct": 100.0,
+    "avg_ending": 3710.75,
+    "avg_trades": 1141,
+    "avg_wr": 53.8,
+    "avg_dd": 24.85,
+    "avg_sharpe": 3.402,
+    "regime_pnl": {
+      "choppy": 338.05,
+      "trending_up": 598.3,
+      "trending_down": 2574.41
+    },
+    "regime_trades": {
+      "choppy": 84,
+      "trending_up": 518,
+      "trending_down": 538
+    },
+    "regime_wins": {
+      "choppy": 46,
+      "trending_up": 283,
+      "trending_down": 284
+    },
+    "source_pnl": {
+      "indicator": 1015.44,
+      "btc_large_move": 2495.31
+    },
+    "source_count": {
+      "indicator": 815,
+      "btc_large_move": 325
+    },
+    "source_wins": {
+      "indicator": 427,
+      "btc_large_move": 187
+    },
+    "setup_trades": 666,
+    "setup_pnl": 2219.62,
+    "setup_wr": 53.1,
+    "regular_trades": 475,
+    "regular_pnl": 1291.13,
+    "regular_wr": 54.8,
+    "vol_anomaly_trades": 273,
+    "vol_anomaly_wr": 52.1,
+    "non_vol_trades": 868,
+    "non_vol_wr": 54.3
+  },
+  {
+    "name": "selective|20x|TP2.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 20,
+    "tp_pct": 2.0,
+    "sl_pct": 1.4,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 1789.79,
+    "profitable_pct": 100.0,
+    "avg_ending": 3779.57,
+    "avg_trades": 1138,
+    "avg_wr": 53.9,
+    "avg_dd": 23.76,
+    "avg_sharpe": 3.37,
+    "regime_pnl": {
+      "choppy": 390.36,
+      "trending_up": 602.29,
+      "trending_down": 2586.92
+    },
+    "regime_trades": {
+      "choppy": 87,
+      "trending_up": 495,
+      "trending_down": 556
+    },
+    "regime_wins": {
+      "choppy": 48,
+      "trending_up": 271,
+      "trending_down": 293
+    },
+    "source_pnl": {
+      "indicator": 1202.72,
+      "btc_large_move": 2376.85
+    },
+    "source_count": {
+      "indicator": 824,
+      "btc_large_move": 314
+    },
+    "source_wins": {
+      "indicator": 433,
+      "btc_large_move": 180
+    },
+    "setup_trades": 659,
+    "setup_pnl": 2314.25,
+    "setup_wr": 53.6,
+    "regular_trades": 479,
+    "regular_pnl": 1265.32,
+    "regular_wr": 54.3,
+    "vol_anomaly_trades": 271,
+    "vol_anomaly_wr": 53.1,
+    "non_vol_trades": 867,
+    "non_vol_wr": 54.1
+  },
+  {
+    "name": "static_R7|20x|TP3.0|maker|btcY|clevY",
+    "profile": "static_R7",
+    "leverage": 20,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 9367.44,
+    "profitable_pct": 100.0,
+    "avg_ending": 18934.87,
+    "avg_trades": 830,
+    "avg_wr": 60.2,
+    "avg_dd": 20.91,
+    "avg_sharpe": 4.172,
+    "regime_pnl": {
+      "choppy": 1486.2,
+      "trending_up": 2739.44,
+      "trending_down": 14509.23
+    },
+    "regime_trades": {
+      "choppy": 61,
+      "trending_up": 397,
+      "trending_down": 373
+    },
+    "regime_wins": {
+      "choppy": 34,
+      "trending_up": 242,
+      "trending_down": 224
+    },
+    "source_pnl": {
+      "indicator": 13080.33,
+      "btc_large_move": 5654.54
+    },
+    "source_count": {
+      "indicator": 637,
+      "btc_large_move": 194
+    },
+    "source_wins": {
+      "indicator": 373,
+      "btc_large_move": 127
+    },
+    "setup_trades": 450,
+    "setup_pnl": 13365.78,
+    "setup_wr": 61.4,
+    "regular_trades": 380,
+    "regular_pnl": 5369.09,
+    "regular_wr": 58.8,
+    "vol_anomaly_trades": 196,
+    "vol_anomaly_wr": 63.2,
+    "non_vol_trades": 634,
+    "non_vol_wr": 59.3
+  },
+  {
+    "name": "static_R7|20x|TP3.0|maker|btcY|clevN",
+    "profile": "static_R7",
+    "leverage": 20,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 9579.91,
+    "profitable_pct": 100.0,
+    "avg_ending": 19359.81,
+    "avg_trades": 826,
+    "avg_wr": 60.2,
+    "avg_dd": 20.3,
+    "avg_sharpe": 4.148,
+    "regime_pnl": {
+      "choppy": 1497.4,
+      "trending_up": 2704.68,
+      "trending_down": 14957.73
+    },
+    "regime_trades": {
+      "choppy": 57,
+      "trending_up": 388,
+      "trending_down": 381
+    },
+    "regime_wins": {
+      "choppy": 32,
+      "trending_up": 236,
+      "trending_down": 230
+    },
+    "source_pnl": {
+      "indicator": 12609.97,
+      "btc_large_move": 6549.84
+    },
+    "source_count": {
+      "indicator": 622,
+      "btc_large_move": 205
+    },
+    "source_wins": {
+      "indicator": 362,
+      "btc_large_move": 135
+    },
+    "setup_trades": 451,
+    "setup_pnl": 13474.62,
+    "setup_wr": 61.1,
+    "regular_trades": 375,
+    "regular_pnl": 5685.2,
+    "regular_wr": 59.2,
+    "vol_anomaly_trades": 196,
+    "vol_anomaly_wr": 62.5,
+    "non_vol_trades": 630,
+    "non_vol_wr": 59.5
+  },
+  {
+    "name": "regime_adaptive|20x|TP3.0|maker|btcY|clevY",
+    "profile": "regime_adaptive",
+    "leverage": 20,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 5529.03,
+    "profitable_pct": 100.0,
+    "avg_ending": 11258.06,
+    "avg_trades": 609,
+    "avg_wr": 61.8,
+    "avg_dd": 16.15,
+    "avg_sharpe": 4.666,
+    "regime_pnl": {
+      "trending_up": 1590.81,
+      "choppy": 899.88,
+      "trending_down": 8567.37
+    },
+    "regime_trades": {
+      "trending_up": 299,
+      "choppy": 33,
+      "trending_down": 277
+    },
+    "regime_wins": {
+      "trending_up": 183,
+      "choppy": 20,
+      "trending_down": 173
+    },
+    "source_pnl": {
+      "btc_large_move": 10022.55,
+      "indicator": 1035.5
+    },
+    "source_count": {
+      "btc_large_move": 349,
+      "indicator": 260
+    },
+    "source_wins": {
+      "btc_large_move": 231,
+      "indicator": 146
+    },
+    "setup_trades": 326,
+    "setup_pnl": 7577.85,
+    "setup_wr": 62.4,
+    "regular_trades": 283,
+    "regular_pnl": 3480.21,
+    "regular_wr": 61.1,
+    "vol_anomaly_trades": 153,
+    "vol_anomaly_wr": 65.8,
+    "non_vol_trades": 456,
+    "non_vol_wr": 60.5
+  },
+  {
+    "name": "regime_adaptive|20x|TP3.0|maker|btcY|clevN",
+    "profile": "regime_adaptive",
+    "leverage": 20,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 6210.58,
+    "profitable_pct": 100.0,
+    "avg_ending": 12621.16,
+    "avg_trades": 626,
+    "avg_wr": 61.8,
+    "avg_dd": 16.13,
+    "avg_sharpe": 4.643,
+    "regime_pnl": {
+      "trending_up": 1827.46,
+      "choppy": 1028.36,
+      "trending_down": 9565.34
+    },
+    "regime_trades": {
+      "trending_up": 294,
+      "choppy": 36,
+      "trending_down": 296
+    },
+    "regime_wins": {
+      "trending_up": 184,
+      "choppy": 22,
+      "trending_down": 181
+    },
+    "source_pnl": {
+      "btc_large_move": 11236.08,
+      "indicator": 1185.08
+    },
+    "source_count": {
+      "btc_large_move": 353,
+      "indicator": 273
+    },
+    "source_wins": {
+      "btc_large_move": 232,
+      "indicator": 155
+    },
+    "setup_trades": 334,
+    "setup_pnl": 8528.4,
+    "setup_wr": 62.6,
+    "regular_trades": 293,
+    "regular_pnl": 3892.76,
+    "regular_wr": 60.7,
+    "vol_anomaly_trades": 158,
+    "vol_anomaly_wr": 65.4,
+    "non_vol_trades": 469,
+    "non_vol_wr": 60.5
+  },
+  {
+    "name": "selective|20x|TP3.0|maker|btcY|clevY",
+    "profile": "selective",
+    "leverage": 20,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": true,
+    "mean_pnl": 5374.19,
+    "profitable_pct": 100.0,
+    "avg_ending": 10948.38,
+    "avg_trades": 646,
+    "avg_wr": 61.3,
+    "avg_dd": 20.19,
+    "avg_sharpe": 4.224,
+    "regime_pnl": {
+      "choppy": 915.13,
+      "trending_up": 1558.38,
+      "trending_down": 8274.87
+    },
+    "regime_trades": {
+      "choppy": 51,
+      "trending_up": 285,
+      "trending_down": 310
+    },
+    "regime_wins": {
+      "choppy": 30,
+      "trending_up": 173,
+      "trending_down": 192
+    },
+    "source_pnl": {
+      "indicator": 6351.96,
+      "btc_large_move": 4396.42
+    },
+    "source_count": {
+      "indicator": 479,
+      "btc_large_move": 167
+    },
+    "source_wins": {
+      "indicator": 282,
+      "btc_large_move": 113
+    },
+    "setup_trades": 356,
+    "setup_pnl": 7815.46,
+    "setup_wr": 60.6,
+    "regular_trades": 290,
+    "regular_pnl": 2932.92,
+    "regular_wr": 62.1,
+    "vol_anomaly_trades": 152,
+    "vol_anomaly_wr": 62.2,
+    "non_vol_trades": 494,
+    "non_vol_wr": 60.9
+  },
+  {
+    "name": "selective|20x|TP3.0|maker|btcY|clevN",
+    "profile": "selective",
+    "leverage": 20,
+    "tp_pct": 3.0,
+    "sl_pct": 2.1,
+    "fee_rate": 0.0002,
+    "regime_gate": false,
+    "btc_edge": true,
+    "conf_lev": false,
+    "mean_pnl": 5759.28,
+    "profitable_pct": 100.0,
+    "avg_ending": 11718.55,
+    "avg_trades": 671,
+    "avg_wr": 61.4,
+    "avg_dd": 21.17,
+    "avg_sharpe": 4.415,
+    "regime_pnl": {
+      "trending_up": 1729.51,
+      "choppy": 975.95,
+      "trending_down": 8813.09
+    },
+    "regime_trades": {
+      "trending_up": 305,
+      "choppy": 50,
+      "trending_down": 316
+    },
+    "regime_wins": {
+      "trending_up": 187,
+      "choppy": 29,
+      "trending_down": 196
+    },
+    "source_pnl": {
+      "btc_large_move": 4199.67,
+      "indicator": 7318.89
+    },
+    "source_count": {
+      "btc_large_move": 174,
+      "indicator": 498
+    },
+    "source_wins": {
+      "btc_large_move": 118,
+      "indicator": 294
+    },
+    "setup_trades": 369,
+    "setup_pnl": 8355.31,
+    "setup_wr": 62.2,
+    "regular_trades": 302,
+    "regular_pnl": 3163.24,
+    "regular_wr": 60.5,
+    "vol_anomaly_trades": 158,
+    "vol_anomaly_wr": 63.2,
+    "non_vol_trades": 514,
+    "non_vol_wr": 60.9
+  }
+]

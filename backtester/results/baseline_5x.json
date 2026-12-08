@@ -1,0 +1,123 @@
+{
+  "mode": "both",
+  "scalper": {
+    "starting_capital": 50.0,
+    "ending_capital": 423.12,
+    "total_pnl_usd": 373.12,
+    "total_pnl_pct": 746.2,
+    "trades": 125,
+    "wins": 91,
+    "losses": 34,
+    "win_rate": 72.8,
+    "liquidations": 0,
+    "max_drawdown_pct": 13.6,
+    "total_fees": 47.88,
+    "total_funding": 5.67,
+    "total_slippage": 51.31,
+    "sharpe": 4.76,
+    "sortino": 4.3,
+    "gate_blocks": {
+      "regime_filter": 61,
+      "cooldown": 0,
+      "exhaustion": 46,
+      "daily_risk": 0
+    },
+    "regime_trades": {
+      "trending_up": {
+        "trades": 0,
+        "wins": 0,
+        "pnl": 0.0
+      },
+      "trending_down": {
+        "trades": 0,
+        "wins": 0,
+        "pnl": 0.0
+      },
+      "choppy": {
+        "trades": 0,
+        "wins": 0,
+        "pnl": 0.0
+      }
+    },
+    "profit_extracted": 0.0,
+    "lending_vault": 0.0,
+    "monthly_pnl": {
+      "2025-02": 11.26,
+      "2025-03": 18.08,
+      "2025-04": 20.75,
+      "2025-05": 21.48,
+      "2025-06": 1.45,
+      "2025-07": 31.84,
+      "2025-08": 66.47,
+      "2025-09": 107.03,
+      "2025-10": 31.15,
+      "2025-11": 16.84,
+      "2025-12": -8.71,
+      "2026-01": 50.24,
+      "2026-02": 5.26
+    }
+  },
+  "longterm": {
+    "starting_capital": 50.0,
+    "ending_capital": 210.91,
+    "total_pnl_usd": 160.91,
+    "total_pnl_pct": 321.8,
+    "trades": 51,
+    "wins": 30,
+    "losses": 21,
+    "win_rate": 58.8,
+    "liquidations": 0,
+    "max_drawdown_pct": 46.8,
+    "total_fees": 7.63,
+    "total_funding": 10.05,
+    "total_slippage": 7.04,
+    "sharpe": 2.15,
+    "sortino": 2.08,
+    "gate_blocks": {
+      "regime_filter": 34,
+      "cooldown": 1,
+      "exhaustion": 9,
+      "daily_risk": 0
+    },
+    "regime_trades": {
+      "trending_up": {
+        "trades": 0,
+        "wins": 0,
+        "pnl": 0.0
+      },
+      "trending_down": {
+        "trades": 0,
+        "wins": 0,
+        "pnl": 0.0
+      },
+      "choppy": {
+        "trades": 0,
+        "wins": 0,
+        "pnl": 0.0
+      }
+    },
+    "profit_extracted": 0.0,
+    "lending_vault": 0.0,
+    "monthly_pnl": {
+      "2025-02": 12.14,
+      "2025-03": 18.02,
+      "2025-04": 39.44,
+      "2025-05": 8.31,
+      "2025-06": -30.04,
+      "2025-07": -6.02,
+      "2025-08": 7.38,
+      "2025-09": 55.79,
+      "2025-10": -1.88,
+      "2025-11": 4.62,
+      "2025-12": 10.74,
+      "2026-01": 43.15,
+      "2026-02": -0.73
+    }
+  },
+  "combined_pnl": 534.04,
+  "combined_dd": 0.0,
+  "total_lending_vault": 0.0,
+  "days_simulated": 407,
+  "signals_generated": 501,
+  "signals_blocked": 151
+}

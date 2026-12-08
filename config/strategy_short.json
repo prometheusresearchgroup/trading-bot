@@ -1,0 +1,61 @@
+{
+  "_description": "Short-Term Fund \u2014 hourly/daily signals. Weights technical and DeFi-native data heavily. Macro indicators have minimal weight. Adjust values to tune strategy; they will be normalized to sum to 1.0.",
+  "_timeframe": "short",
+  "_trade_style": "momentum + mean-reversion on 1h-1d moves",
+  "weights": {
+    "technical": 0.0,
+    "derivatives": 0.154,
+    "rangefinder": 0.462,
+    "sentiment_grok": 0.077,
+    "drift_liquidations": 0.15,
+    "exchange_flows": 0.03,
+    "whale_activity": 0.05,
+    "stock_market": 0.0,
+    "qqq": 0.0,
+    "domestic_market": 0.077,
+    "geopolitical": 0.0,
+    "intl_relations": 0.0,
+    "intl_trade": 0.0,
+    "orderbook_imbalance": 0.0
+  },
+  "signal_thresholds": {
+    "strong_buy": 0.78,
+    "buy": 0.62,
+    "neutral_low": 0.42,
+    "sell": 0.28,
+    "strong_sell": 0.18
+  },
+  "position_sizing": {
+    "strong_buy_pct": 0.8,
+    "buy_pct": 0.5,
+    "strong_sell_pct": 0.8,
+    "sell_pct": 0.5,
+    "min_confidence": 0.4
+  },
+  "risk": {
+    "stop_loss_pct": 2.5,
+    "take_profit_pct": 5.0,
+    "max_leverage": 5,
+    "preferred_leverage": 2,
+    "liq_wall_buffer_pct": 1.5,
+    "max_trade_duration_hrs": 24
+  },
+  "_optimization_meta": {
+    "optimized_at": "2026-02-21T20:07:31.757171",
+    "optimized_for": "1d",
+    "on_asset": "SOL",
+    "accuracy_before": 0.4717,
+    "accuracy_after": 0.5346,
+    "improvement_pct": 6.29,
+    "n_tested": 64064,
+    "lead_alpha": 0.0
+  },
+  "_lead_alpha": 0.7,
+  "position_tiers": {
+    "scalp":    {"tp_pct": 0.5, "sl_pct": 0.3, "trail_trigger_pct": 0.25, "max_hold_min": 15,   "max_concurrent": 2, "min_confidence": 0.55},
+    "intraday": {"tp_pct": 3.0, "sl_pct": 1.5, "trail_trigger_pct": 1.50, "max_hold_min": 240,  "max_concurrent": 2, "min_confidence": 0.60},
+    "swing":    {"tp_pct": 8.0, "sl_pct": 4.0, "trail_trigger_pct": 4.00, "max_hold_min": 4320, "max_concurrent": 1, "min_confidence": 0.68}
+  },
+  "kelly_fraction": 0.5,
+  "max_portfolio_risk_pct": 0.50
+}

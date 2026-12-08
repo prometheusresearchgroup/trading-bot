@@ -1,0 +1,634 @@
+{
+  "regime_distribution": {
+    "trending_down": {
+      "days": 220,
+      "pct": 53.8
+    },
+    "trending_up": {
+      "days": 170,
+      "pct": 41.6
+    },
+    "choppy": {
+      "days": 19,
+      "pct": 4.6
+    }
+  },
+  "accuracy_by_regime": {
+    "trending_up": {
+      "SOL/short": {
+        "n": 170,
+        "1d": {
+          "correct": 78,
+          "wrong": 54,
+          "inconclusive": 38,
+          "total": 170,
+          "decisive": 132,
+          "accuracy_pct": 59.1,
+          "inconclusive_pct": 22.4
+        },
+        "3d": {
+          "correct": 83,
+          "wrong": 68,
+          "inconclusive": 19,
+          "total": 170,
+          "decisive": 151,
+          "accuracy_pct": 55.0,
+          "inconclusive_pct": 11.2
+        },
+        "7d": {
+          "correct": 98,
+          "wrong": 62,
+          "inconclusive": 10,
+          "total": 170,
+          "decisive": 160,
+          "accuracy_pct": 61.3,
+          "inconclusive_pct": 5.9
+        }
+      },
+      "SOL/long": {
+        "n": 170,
+        "1d": {
+          "correct": 75,
+          "wrong": 57,
+          "inconclusive": 38,
+          "total": 170,
+          "decisive": 132,
+          "accuracy_pct": 56.8,
+          "inconclusive_pct": 22.4
+        },
+        "3d": {
+          "correct": 92,
+          "wrong": 59,
+          "inconclusive": 19,
+          "total": 170,
+          "decisive": 151,
+          "accuracy_pct": 60.9,
+          "inconclusive_pct": 11.2
+        },
+        "7d": {
+          "correct": 101,
+          "wrong": 59,
+          "inconclusive": 10,
+          "total": 170,
+          "decisive": 160,
+          "accuracy_pct": 63.1,
+          "inconclusive_pct": 5.9
+        }
+      },
+      "BTC/short": {
+        "n": 170,
+        "1d": {
+          "correct": 44,
+          "wrong": 44,
+          "inconclusive": 82,
+          "total": 170,
+          "decisive": 88,
+          "accuracy_pct": 50.0,
+          "inconclusive_pct": 48.2
+        },
+        "3d": {
+          "correct": 67,
+          "wrong": 56,
+          "inconclusive": 47,
+          "total": 170,
+          "decisive": 123,
+          "accuracy_pct": 54.5,
+          "inconclusive_pct": 27.6
+        },
+        "7d": {
+          "correct": 77,
+          "wrong": 58,
+          "inconclusive": 35,
+          "total": 170,
+          "decisive": 135,
+          "accuracy_pct": 57.0,
+          "inconclusive_pct": 20.6
+        }
+      },
+      "BTC/long": {
+        "n": 170,
+        "1d": {
+          "correct": 55,
+          "wrong": 33,
+          "inconclusive": 82,
+          "total": 170,
+          "decisive": 88,
+          "accuracy_pct": 62.5,
+          "inconclusive_pct": 48.2
+        },
+        "3d": {
+          "correct": 75,
+          "wrong": 48,
+          "inconclusive": 47,
+          "total": 170,
+          "decisive": 123,
+          "accuracy_pct": 61.0,
+          "inconclusive_pct": 27.6
+        },
+        "7d": {
+          "correct": 94,
+          "wrong": 41,
+          "inconclusive": 35,
+          "total": 170,
+          "decisive": 135,
+          "accuracy_pct": 69.6,
+          "inconclusive_pct": 20.6
+        }
+      }
+    },
+    "trending_down": {
+      "SOL/short": {
+        "n": 220,
+        "1d": {
+          "correct": 71,
+          "wrong": 98,
+          "inconclusive": 51,
+          "total": 220,
+          "decisive": 169,
+          "accuracy_pct": 42.0,
+          "inconclusive_pct": 23.2
+        },
+        "3d": {
+          "correct": 83,
+          "wrong": 111,
+          "inconclusive": 26,
+          "total": 220,
+          "decisive": 194,
+          "accuracy_pct": 42.8,
+          "inconclusive_pct": 11.8
+        },
+        "7d": {
+          "correct": 77,
+          "wrong": 117,
+          "inconclusive": 26,
+          "total": 220,
+          "decisive": 194,
+          "accuracy_pct": 39.7,
+          "inconclusive_pct": 11.8
+        }
+      },
+      "SOL/long": {
+        "n": 220,
+        "1d": {
+          "correct": 80,
+          "wrong": 89,
+          "inconclusive": 51,
+          "total": 220,
+          "decisive": 169,
+          "accuracy_pct": 47.3,
+          "inconclusive_pct": 23.2
+        },
+        "3d": {
+          "correct": 96,
+          "wrong": 98,
+          "inconclusive": 26,
+          "total": 220,
+          "decisive": 194,
+          "accuracy_pct": 49.5,
+          "inconclusive_pct": 11.8
+        },
+        "7d": {
+          "correct": 91,
+          "wrong": 103,
+          "inconclusive": 26,
+          "total": 220,
+          "decisive": 194,
+          "accuracy_pct": 46.9,
+          "inconclusive_pct": 11.8
+        }
+      },
+      "BTC/short": {
+        "n": 220,
+        "1d": {
+          "correct": 66,
+          "wrong": 66,
+          "inconclusive": 88,
+          "total": 220,
+          "decisive": 132,
+          "accuracy_pct": 50.0,
+          "inconclusive_pct": 40.0
+        },
+        "3d": {
+          "correct": 78,
+          "wrong": 88,
+          "inconclusive": 54,
+          "total": 220,
+          "decisive": 166,
+          "accuracy_pct": 47.0,
+          "inconclusive_pct": 24.5
+        },
+        "7d": {
+          "correct": 84,
+          "wrong": 97,
+          "inconclusive": 39,
+          "total": 220,
+          "decisive": 181,
+          "accuracy_pct": 46.4,
+          "inconclusive_pct": 17.7
+        }
+      },
+      "BTC/long": {
+        "n": 220,
+        "1d": {
+          "correct": 64,
+          "wrong": 68,
+          "inconclusive": 88,
+          "total": 220,
+          "decisive": 132,
+          "accuracy_pct": 48.5,
+          "inconclusive_pct": 40.0
+        },
+        "3d": {
+          "correct": 79,
+          "wrong": 87,
+          "inconclusive": 54,
+          "total": 220,
+          "decisive": 166,
+          "accuracy_pct": 47.6,
+          "inconclusive_pct": 24.5
+        },
+        "7d": {
+          "correct": 87,
+          "wrong": 94,
+          "inconclusive": 39,
+          "total": 220,
+          "decisive": 181,
+          "accuracy_pct": 48.1,
+          "inconclusive_pct": 17.7
+        }
+      }
+    },
+    "choppy": {
+      "SOL/short": {
+        "n": 19,
+        "1d": {
+          "correct": 7,
+          "wrong": 10,
+          "inconclusive": 2,
+          "total": 19,
+          "decisive": 17,
+          "accuracy_pct": 41.2,
+          "inconclusive_pct": 10.5
+        },
+        "3d": {
+          "correct": 6,
+          "wrong": 10,
+          "inconclusive": 3,
+          "total": 19,
+          "decisive": 16,
+          "accuracy_pct": 37.5,
+          "inconclusive_pct": 15.8
+        },
+        "7d": {
+          "correct": 9,
+          "wrong": 10,
+          "inconclusive": 0,
+          "total": 19,
+          "decisive": 19,
+          "accuracy_pct": 47.4,
+          "inconclusive_pct": 0.0
+        }
+      },
+      "SOL/long": {
+        "n": 19,
+        "1d": {
+          "correct": 9,
+          "wrong": 8,
+          "inconclusive": 2,
+          "total": 19,
+          "decisive": 17,
+          "accuracy_pct": 52.9,
+          "inconclusive_pct": 10.5
+        },
+        "3d": {
+          "correct": 4,
+          "wrong": 12,
+          "inconclusive": 3,
+          "total": 19,
+          "decisive": 16,
+          "accuracy_pct": 25.0,
+          "inconclusive_pct": 15.8
+        },
+        "7d": {
+          "correct": 9,
+          "wrong": 10,
+          "inconclusive": 0,
+          "total": 19,
+          "decisive": 19,
+          "accuracy_pct": 47.4,
+          "inconclusive_pct": 0.0
+        }
+      },
+      "BTC/short": {
+        "n": 19,
+        "1d": {
+          "correct": 2,
+          "wrong": 6,
+          "inconclusive": 11,
+          "total": 19,
+          "decisive": 8,
+          "accuracy_pct": 25.0,
+          "inconclusive_pct": 57.9
+        },
+        "3d": {
+          "correct": 3,
+          "wrong": 7,
+          "inconclusive": 9,
+          "total": 19,
+          "decisive": 10,
+          "accuracy_pct": 30.0,
+          "inconclusive_pct": 47.4
+        },
+        "7d": {
+          "correct": 3,
+          "wrong": 13,
+          "inconclusive": 3,
+          "total": 19,
+          "decisive": 16,
+          "accuracy_pct": 18.8,
+          "inconclusive_pct": 15.8
+        }
+      },
+      "BTC/long": {
+        "n": 19,
+        "1d": {
+          "correct": 5,
+          "wrong": 3,
+          "inconclusive": 11,
+          "total": 19,
+          "decisive": 8,
+          "accuracy_pct": 62.5,
+          "inconclusive_pct": 57.9
+        },
+        "3d": {
+          "correct": 4,
+          "wrong": 6,
+          "inconclusive": 9,
+          "total": 19,
+          "decisive": 10,
+          "accuracy_pct": 40.0,
+          "inconclusive_pct": 47.4
+        },
+        "7d": {
+          "correct": 6,
+          "wrong": 10,
+          "inconclusive": 3,
+          "total": 19,
+          "decisive": 16,
+          "accuracy_pct": 37.5,
+          "inconclusive_pct": 15.8
+        }
+      }
+    }
+  },
+  "indicator_credit_by_regime": {
+    "trending_up": {
+      "rangefinder": {
+        "net_credit": 6.269,
+        "appearances": 220,
+        "avg_credit": 0.0285
+      },
+      "technical": {
+        "net_credit": 5.544,
+        "appearances": 220,
+        "avg_credit": 0.0252
+      },
+      "qqq": {
+        "net_credit": 1.716,
+        "appearances": 220,
+        "avg_credit": 0.0078
+      },
+      "derivatives": {
+        "net_credit": 1.67,
+        "appearances": 440,
+        "avg_credit": 0.0038
+      },
+      "sentiment_grok": {
+        "net_credit": 0.795,
+        "appearances": 220,
+        "avg_credit": 0.0036
+      }
+    },
+    "trending_down": {
+      "sentiment_grok": {
+        "net_credit": -0.255,
+        "appearances": 301,
+        "avg_credit": -0.0008
+      },
+      "derivatives": {
+        "net_credit": -0.332,
+        "appearances": 602,
+        "avg_credit": -0.0006
+      },
+      "qqq": {
+        "net_credit": -1.93,
+        "appearances": 301,
+        "avg_credit": -0.0064
+      },
+      "rangefinder": {
+        "net_credit": -6.043,
+        "appearances": 301,
+        "avg_credit": -0.0201
+      },
+      "technical": {
+        "net_credit": -6.178,
+        "appearances": 301,
+        "avg_credit": -0.0205
+      }
+    },
+    "choppy": {
+      "derivatives": {
+        "net_credit": 0.226,
+        "appearances": 50,
+        "avg_credit": 0.0045
+      },
+      "sentiment_grok": {
+        "net_credit": 0.059,
+        "appearances": 25,
+        "avg_credit": 0.0024
+      },
+      "qqq": {
+        "net_credit": -0.5,
+        "appearances": 25,
+        "avg_credit": -0.02
+      },
+      "technical": {
+        "net_credit": -1.617,
+        "appearances": 25,
+        "avg_credit": -0.0647
+      },
+      "rangefinder": {
+        "net_credit": -2.005,
+        "appearances": 25,
+        "avg_credit": -0.0802
+      }
+    }
+  },
+  "regime_transitions": [
+    {
+      "date": "2025-01-21",
+      "from": "trending_down",
+      "to": "choppy"
+    },
+    {
+      "date": "2025-01-23",
+      "from": "choppy",
+      "to": "trending_up"
+    },
+    {
+      "date": "2025-02-14",
+      "from": "trending_up",
+      "to": "choppy"
+    },
+    {
+      "date": "2025-02-16",
+      "from": "choppy",
+      "to": "trending_down"
+    },
+    {
+      "date": "2025-04-25",
+      "from": "trending_down",
+      "to": "choppy"
+    },
+    {
+      "date": "2025-04-27",
+      "from": "choppy",
+      "to": "trending_up"
+    },
+    {
+      "date": "2025-06-12",
+      "from": "trending_up",
+      "to": "choppy"
+    },
+    {
+      "date": "2025-06-15",
+      "from": "choppy",
+      "to": "trending_down"
+    },
+    {
+      "date": "2025-07-14",
+      "from": "trending_down",
+      "to": "choppy"
+    },
+    {
+      "date": "2025-07-17",
+      "from": "choppy",
+      "to": "trending_up"
+    },
+    {
+      "date": "2025-10-11",
+      "from": "trending_up",
+      "to": "choppy"
+    },
+    {
+      "date": "2025-10-13",
+      "from": "choppy",
+      "to": "trending_down"
+    },
+    {
+      "date": "2026-01-13",
+      "from": "trending_down",
+      "to": "choppy"
+    },
+    {
+      "date": "2026-01-16",
+      "from": "choppy",
+      "to": "trending_up"
+    },
+    {
+      "date": "2026-02-01",
+      "from": "trending_up",
+      "to": "choppy"
+    },
+    {
+      "date": "2026-02-03",
+      "from": "choppy",
+      "to": "trending_down"
+    }
+  ],
+  "best_indicators_per_regime": {
+    "trending_up": [
+      {
+        "indicator": "rangefinder",
+        "avg_credit": 0.0285,
+        "n": 220
+      },
+      {
+        "indicator": "technical",
+        "avg_credit": 0.0252,
+        "n": 220
+      },
+      {
+        "indicator": "qqq",
+        "avg_credit": 0.0078,
+        "n": 220
+      },
+      {
+        "indicator": "derivatives",
+        "avg_credit": 0.0038,
+        "n": 440
+      },
+      {
+        "indicator": "sentiment_grok",
+        "avg_credit": 0.0036,
+        "n": 220
+      }
+    ],
+    "trending_down": [
+      {
+        "indicator": "derivatives",
+        "avg_credit": -0.0006,
+        "n": 602
+      },
+      {
+        "indicator": "sentiment_grok",
+        "avg_credit": -0.0008,
+        "n": 301
+      },
+      {
+        "indicator": "qqq",
+        "avg_credit": -0.0064,
+        "n": 301
+      },
+      {
+        "indicator": "rangefinder",
+        "avg_credit": -0.0201,
+        "n": 301
+      },
+      {
+        "indicator": "technical",
+        "avg_credit": -0.0205,
+        "n": 301
+      }
+    ],
+    "choppy": [
+      {
+        "indicator": "derivatives",
+        "avg_credit": 0.0045,
+        "n": 50
+      },
+      {
+        "indicator": "sentiment_grok",
+        "avg_credit": 0.0024,
+        "n": 25
+      },
+      {
+        "indicator": "qqq",
+        "avg_credit": -0.02,
+        "n": 25
+      },
+      {
+        "indicator": "technical",
+        "avg_credit": -0.0647,
+        "n": 25
+      },
+      {
+        "indicator": "rangefinder",
+        "avg_credit": -0.0802,
+        "n": 25
+      }
+    ]
+  },
+  "date_range": "2025-01-01 \u2192 2026-02-13",
+  "total_days": 409
+}

@@ -1,0 +1,36 @@
+{
+  "short": {
+    "best_weights": {
+      "technical": 0.0,
+      "stock_market": 0.0,
+      "qqq": 0.0,
+      "sentiment_grok": 0.1,
+      "domestic_market": 0.1,
+      "derivatives": 0.2,
+      "rangefinder": 0.6
+    },
+    "best_accuracy": 0.5346,
+    "baseline_accuracy": 0.4717,
+    "improvement_pct": 6.29,
+    "target_window": "1d",
+    "n_combinations": 64064,
+    "best_lead_alpha": 0.0
+  },
+  "long": {
+    "best_weights": {
+      "technical": 0.0,
+      "stock_market": 0.0,
+      "qqq": 0.0,
+      "sentiment_grok": 0.09999999999999999,
+      "domestic_market": 0.0,
+      "derivatives": 0.9,
+      "rangefinder": 0.0
+    },
+    "best_accuracy": 0.5389,
+    "baseline_accuracy": 0.5389,
+    "improvement_pct": 0.0,
+    "target_window": "7d",
+    "n_combinations": 8008,
+    "best_lead_alpha": 0.0
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "date_range": "2025-01-01 \u2192 2026-02-13",
+  "total_predictions": 1636,
+  "accuracy_by_asset_fund": {
+    "SOL/short": {
+      "1d": {
+        "correct": 156,
+        "wrong": 162,
+        "inconclusive": 91,
+        "total": 409,
+        "decisive": 318,
+        "accuracy_pct": 49.1,
+        "inconclusive_pct": 22.2
+      },
+      "3d": {
+        "correct": 172,
+        "wrong": 189,
+        "inconclusive": 48,
+        "total": 409,
+        "decisive": 361,
+        "accuracy_pct": 47.6,
+        "inconclusive_pct": 11.7
+      },
+      "7d": {
+        "correct": 184,
+        "wrong": 189,
+        "inconclusive": 36,
+        "total": 409,
+        "decisive": 373,
+        "accuracy_pct": 49.3,
+        "inconclusive_pct": 8.8
+      },
+      "n": 409
+    },
+    "SOL/long": {
+      "1d": {
+        "correct": 164,
+        "wrong": 154,
+        "inconclusive": 91,
+        "total": 409,
+        "decisive": 318,
+        "accuracy_pct": 51.6,
+        "inconclusive_pct": 22.2
+      },
+      "3d": {
+        "correct": 192,
+        "wrong": 169,
+        "inconclusive": 48,
+        "total": 409,
+        "decisive": 361,
+        "accuracy_pct": 53.2,
+        "inconclusive_pct": 11.7
+      },
+      "7d": {
+        "correct": 201,
+        "wrong": 172,
+        "inconclusive": 36,
+        "total": 409,
+        "decisive": 373,
+        "accuracy_pct": 53.9,
+        "inconclusive_pct": 8.8
+      },
+      "n": 409
+    },
+    "BTC/short": {
+      "1d": {
+        "correct": 112,
+        "wrong": 116,
+        "inconclusive": 181,
+        "total": 409,
+        "decisive": 228,
+        "accuracy_pct": 49.1,
+        "inconclusive_pct": 44.3
+      },
+      "3d": {
+        "correct": 148,
+        "wrong": 151,
+        "inconclusive": 110,
+        "total": 409,
+        "decisive": 299,
+        "accuracy_pct": 49.5,
+        "inconclusive_pct": 26.9
+      },
+      "7d": {
+        "correct": 164,
+        "wrong": 168,
+        "inconclusive": 77,
+        "total": 409,
+        "decisive": 332,
+        "accuracy_pct": 49.4,
+        "inconclusive_pct": 18.8
+      },
+      "n": 409
+    },
+    "BTC/long": {
+      "1d": {
+        "correct": 124,
+        "wrong": 104,
+        "inconclusive": 181,
+        "total": 409,
+        "decisive": 228,
+        "accuracy_pct": 54.4,
+        "inconclusive_pct": 44.3
+      },
+      "3d": {
+        "correct": 158,
+        "wrong": 141,
+        "inconclusive": 110,
+        "total": 409,
+        "decisive": 299,
+        "accuracy_pct": 52.8,
+        "inconclusive_pct": 26.9
+      },
+      "7d": {
+        "correct": 187,
+        "wrong": 145,
+        "inconclusive": 77,
+        "total": 409,
+        "decisive": 332,
+        "accuracy_pct": 56.3,
+        "inconclusive_pct": 18.8
+      },
+      "n": 409
+    }
+  },
+  "confident_vs_guess": {
+    "SOL/short": {
+      "confident": {
+        "n": 409,
+        "1d": {
+          "correct": 156,
+          "wrong": 162,
+          "inconclusive": 91,
+          "total": 409,
+          "decisive": 318,
+          "accuracy_pct": 49.1,
+          "inconclusive_pct": 22.2
+        },
+        "3d": {
+          "correct": 172,
+          "wrong": 189,
+          "inconclusive": 48,
+          "total": 409,
+          "decisive": 361,
+          "accuracy_pct": 47.6,
+          "inconclusive_pct": 11.7
+        },
+        "7d": {
+          "correct": 184,
+          "wrong": 189,
+          "inconclusive": 36,
+          "total": 409,
+          "decisive": 373,
+          "accuracy_pct": 49.3,
+          "inconclusive_pct": 8.8
+        }
+      },
+      "guess": {
+        "n": 0,
+        "1d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "3d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "7d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        }
+      }
+    },
+    "SOL/long": {
+      "confident": {
+        "n": 409,
+        "1d": {
+          "correct": 164,
+          "wrong": 154,
+          "inconclusive": 91,
+          "total": 409,
+          "decisive": 318,
+          "accuracy_pct": 51.6,
+          "inconclusive_pct": 22.2
+        },
+        "3d": {
+          "correct": 192,
+          "wrong": 169,
+          "inconclusive": 48,
+          "total": 409,
+          "decisive": 361,
+          "accuracy_pct": 53.2,
+          "inconclusive_pct": 11.7
+        },
+        "7d": {
+          "correct": 201,
+          "wrong": 172,
+          "inconclusive": 36,
+          "total": 409,
+          "decisive": 373,
+          "accuracy_pct": 53.9,
+          "inconclusive_pct": 8.8
+        }
+      },
+      "guess": {
+        "n": 0,
+        "1d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "3d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "7d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        }
+      }
+    },
+    "BTC/short": {
+      "confident": {
+        "n": 409,
+        "1d": {
+          "correct": 112,
+          "wrong": 116,
+          "inconclusive": 181,
+          "total": 409,
+          "decisive": 228,
+          "accuracy_pct": 49.1,
+          "inconclusive_pct": 44.3
+        },
+        "3d": {
+          "correct": 148,
+          "wrong": 151,
+          "inconclusive": 110,
+          "total": 409,
+          "decisive": 299,
+          "accuracy_pct": 49.5,
+          "inconclusive_pct": 26.9
+        },
+        "7d": {
+          "correct": 164,
+          "wrong": 168,
+          "inconclusive": 77,
+          "total": 409,
+          "decisive": 332,
+          "accuracy_pct": 49.4,
+          "inconclusive_pct": 18.8
+        }
+      },
+      "guess": {
+        "n": 0,
+        "1d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "3d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "7d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        }
+      }
+    },
+    "BTC/long": {
+      "confident": {
+        "n": 409,
+        "1d": {
+          "correct": 124,
+          "wrong": 104,
+          "inconclusive": 181,
+          "total": 409,
+          "decisive": 228,
+          "accuracy_pct": 54.4,
+          "inconclusive_pct": 44.3
+        },
+        "3d": {
+          "correct": 158,
+          "wrong": 141,
+          "inconclusive": 110,
+          "total": 409,
+          "decisive": 299,
+          "accuracy_pct": 52.8,
+          "inconclusive_pct": 26.9
+        },
+        "7d": {
+          "correct": 187,
+          "wrong": 145,
+          "inconclusive": 77,
+          "total": 409,
+          "decisive": 332,
+          "accuracy_pct": 56.3,
+          "inconclusive_pct": 18.8
+        }
+      },
+      "guess": {
+        "n": 0,
+        "1d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "3d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        },
+        "7d": {
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 0,
+          "total": 0,
+          "decisive": 0,
+          "accuracy_pct": null,
+          "inconclusive_pct": null
+        }
+      }
+    }
+  },
+  "calibration": {
+    "< 0.30": {
+      "n": 0,
+      "1d": {
+        "correct": 0,
+        "wrong": 0,
+        "inconclusive": 0,
+        "total": 0,
+        "decisive": 0,
+        "accuracy_pct": null,
+        "inconclusive_pct": null
+      }
+    },
+    "0.30-0.50": {
+      "n": 0,
+      "1d": {
+        "correct": 0,
+        "wrong": 0,
+        "inconclusive": 0,
+        "total": 0,
+        "decisive": 0,
+        "accuracy_pct": null,
+        "inconclusive_pct": null
+      }
+    },
+    "0.50-0.65": {
+      "n": 774,
+      "1d": {
+        "correct": 268,
+        "wrong": 244,
+        "inconclusive": 262,
+        "total": 774,
+        "decisive": 512,
+        "accuracy_pct": 52.3,
+        "inconclusive_pct": 33.9
+      }
+    },
+    "0.65-0.80": {
+      "n": 49,
+      "1d": {
+        "correct": 21,
+        "wrong": 16,
+        "inconclusive": 12,
+        "total": 49,
+        "decisive": 37,
+        "accuracy_pct": 56.8,
+        "inconclusive_pct": 24.5
+      }
+    },
+    "> 0.80": {
+      "n": 813,
+      "1d": {
+        "correct": 267,
+        "wrong": 276,
+        "inconclusive": 270,
+        "total": 813,
+        "decisive": 543,
+        "accuracy_pct": 49.2,
+        "inconclusive_pct": 33.2
+      }
+    }
+  },
+  "indicator_credit": {
+    "derivatives": {
+      "net_credit": 1.563,
+      "appearances": 1092,
+      "avg_credit": 0.0014
+    },
+    "sentiment_grok": {
+      "net_credit": 0.599,
+      "appearances": 546,
+      "avg_credit": 0.0011
+    },
+    "qqq": {
+      "net_credit": -0.715,
+      "appearances": 546,
+      "avg_credit": -0.0013
+    },
+    "rangefinder": {
+      "net_credit": -1.778,
+      "appearances": 546,
+      "avg_credit": -0.0033
+    },
+    "technical": {
+      "net_credit": -2.251,
+      "appearances": 546,
+      "avg_credit": -0.0041
+    }
+  },
+  "btc_sol_lead_lag": {
+    "btc_predicts_sol_next_day_accuracy_pct": 48.3,
+    "n": 634,
+    "interpretation": "BTC does not reliably lead SOL in this period"
+  },
+  "worst_periods": [
+    {
+      "week": "2025-W29",
+      "accuracy_pct": 0.0
+    },
+    {
+      "week": "2025-W46",
+      "accuracy_pct": 0.0
+    },
+    {
+      "week": "2025-W07",
+      "accuracy_pct": 16.7
+    },
+    {
+      "week": "2025-W14",
+      "accuracy_pct": 16.7
+    },
+    {
+      "week": "2025-W15",
+      "accuracy_pct": 16.7
+    }
+  ]
+}

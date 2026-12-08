@@ -1,0 +1,39 @@
+# ============================================================
+# Trading Bot — Python Dependencies
+# Install: pip install -r requirements.txt
+# Python >= 3.11 recommended
+# ============================================================
+
+# --- Solana & DeFi ---
+solana>=0.34.0              # Solana Python SDK
+driftpy>=0.8.0              # Drift Protocol SDK
+anchorpy>=0.20.0            # Anchor framework (Drift dependency)
+based58>=0.1.1              # Base58 encoding for wallet keys
+
+# --- HTTP & Async ---
+aiohttp>=3.9.0              # Async HTTP client
+requests>=2.31.0            # Sync HTTP (FRED, fallbacks)
+httpx>=0.27.0               # Modern async HTTP
+
+# --- Data & Math ---
+pandas>=2.2.0               # Data manipulation
+numpy>=1.26.0               # Numerical operations
+yfinance>=0.2.40            # Yahoo Finance (QQQ, S&P, VIX)
+
+# --- AI APIs ---
+openai>=1.30.0              # Grok API (xAI is OpenAI-compatible)
+google-generativeai>=0.7.0  # Gemini API
+anthropic>=0.28.0           # Claude API
+
+# --- Environment & Config ---
+python-dotenv>=1.0.0        # Load .env files
+
+# --- Scheduling ---
+apscheduler>=3.10.0         # Cron-style job scheduling
+
+# --- Web Dashboard (for iOS app connection) ---
+fastapi>=0.111.0            # REST API server
+uvicorn>=0.30.0             # ASGI server
+
+# --- Logging ---
+loguru>=0.7.2               # Structured logging
